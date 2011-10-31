@@ -1,1 +1,1 @@
-Welcome to the DataFAQs wiki!
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/DataFAQs.png" alt="DataFAQs logo"/>
