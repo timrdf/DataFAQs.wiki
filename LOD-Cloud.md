@@ -1,1 +1,1 @@
-The LOD Cloud is listed at thttp://thedatahub.org/group/lodcloud.
+The LOD Cloud is listed at http://thedatahub.org/group/lodcloud.
