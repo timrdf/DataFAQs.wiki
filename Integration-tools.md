@@ -2,3 +2,4 @@ Regardless of which method you use to create linked data, the quality of your re
 
 * [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki)
 * [LDIF – Linked Data Integration Framework](http://www4.wiwiss.fu-berlin.de/bizer/ldif/)
+* [DataLift](http://www.mondeca.com/Research/Projects/DataLift-Projet-ANR-Contint-National-Research-Agency-2010-2013)
