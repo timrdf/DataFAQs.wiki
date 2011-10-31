@@ -2,6 +2,10 @@
 
 http://validator.linkeddata.org/vapour
 
+### LOD Cloud validator 
+
+The [CKAN LOD Validator](http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/validate.php) checks that the description of your data set is complete. 
+
 ### Other listings
 
 http://pedantic-web.org/tools.html
