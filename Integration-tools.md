@@ -1,4 +1,4 @@
-Regardless of which method you use to create linked data, the quality of your results can vary. This page lists a few tools available to created linked data. DataFAQs can be used to evaluate the output of any of these tools.
+Regardless of which method you use to create linked data, the quality of your results can vary. This page lists a few tools available to created linked data from less structured sources. DataFAQs can be used to evaluate the output of any of these tools.
 
 * [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki)
 * [LDIF – Linked Data Integration Framework](http://www4.wiwiss.fu-berlin.de/bizer/ldif/)
