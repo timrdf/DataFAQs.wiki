@@ -1,1 +1,1 @@
-The LOD Cloud is listed at http://thedatahub.org/group/lodcloud.
+While "LOD cloud" describes all data connected according to [the LOD principles](http://www.w3.org/DesignIssues/LinkedData.html), the LOD Cloud is the subset listed at http://thedatahub.org/group/lodcloud and described at http://www4.wiwiss.fu-berlin.de/lodcloud/state.
