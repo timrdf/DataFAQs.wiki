@@ -12,5 +12,7 @@ bug Jim on http://code.google.com/p/sadi/issues/list with "sadi.py" problems.
 
 tell it's getting turtle "Content-Type" "application/x-turtle" "text/turtle"
 
+http://packages.python.org/SuRF/plugins/sparql_protocol.html
+
 ### Identified Resource -> SameAs Resource 
 
