@@ -2,6 +2,8 @@ When [developing an example SADI service](SADI) in python, we deployed it tempor
 
 As an example, we'll show how we deployed [services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy) on one of [TWC](http://tw.rpi.edu/)'s machines, http://sparql.tw.rpi.edu.
 
+Step 1: First, we'll get DataFAQs' source code, putting it in `/opt`:
+
 ```
 cd /opt
 sudo git clone git://github.com/timrdf/DataFAQs.git
