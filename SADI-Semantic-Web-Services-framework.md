@@ -33,12 +33,12 @@ Jim McCusker created a python API that can be used to create a SADI service. Thi
 Installing Jim's python API:
 
 * sadi.googlecode.com
-* <http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg>
-* `sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg`
+* <http://sadi.googlecode.com/files/sadi-0.1.3-py2.6.egg>
+* `sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.3-py2.6.egg`
 
 ### SURF
 
-SURF- http://code.google.com/p/surfrdf/
+SURF- a [Google Code](http://code.google.com/p/surfrdf/) project, but is documented at http://packages.python.org/SuRF/.
 
 
 
@@ -66,7 +66,11 @@ The following error message can appear if the following code is used. To resolve
                             writer          =   "sparql_protocol",
                             endpoint        =   "http://logd.tw.rpi.edu:8890/sparql")
 ```
+http://packages.python.org/SuRF/install.html#installing-surf-plugins
 
+```
+easy_install -U surf.sparql_protocol
+```
 
 ### rdflib
 
