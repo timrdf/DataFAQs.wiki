@@ -14,5 +14,9 @@ tell it's getting turtle "Content-Type" "application/x-turtle" "text/turtle"
 
 http://packages.python.org/SuRF/plugins/sparql_protocol.html
 
+http://code.google.com/p/surfrdf/w/list
+
+http://packages.python.org/SuRF/plugins/sparql_protocol.html
+
 ### Identified Resource -> SameAs Resource 
 
