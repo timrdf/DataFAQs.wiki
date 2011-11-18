@@ -9,5 +9,5 @@ piggy-back on /twc-lobd/twc-lobd-read-only/twc-lobd/services/sadi/services's twi
 
 ```
 /twc-lobd/twc-lobd-read-only/twc-lobd/services/sadi/services/frbr/frbrget.rpy is available on the web at
-                           http://sparql.tw.rpi.edu/services/frbr/frbrget.
+                           http://sparql.tw.rpi.edu/services/frbr/frbrget
 ```
