@@ -78,15 +78,15 @@ curl -O https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-
 curl -H "Content-Type: text/turtle" @myPa.ttl http://localhost:9090/ContextualInverseFunctional
 ```
 
-### What's next?
-
-Check out [[Sample FAqT deployment]] to get our finished SADI service on the web so others can use it.
-
 ### Other example SADI services
 
 Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
 
 http://sadiframework.org/registry/ allows others to submit SADI service URIs, whose descriptions are available from a [SPARQL endpoint](http://sadiframework.org/registry/sparql/). These are listed under the [Resources](http://sadiframework.org/content/links-and-docs/) tab of their homepage.
+
+### What's next?
+
+Check out [[Sample FAqT deployment]] to get our finished SADI service on the web so others can use it.
 
 ### (INCOMPLETE) Example SADI Service: HomologeneClusterConsistency
 
