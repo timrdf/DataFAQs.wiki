@@ -69,7 +69,7 @@ running [services/sadi/contextual-inverse-functional/contextual-inverse-function
 python contextual-inverse-functional.rpy
 ```
 
-Will launch the service at http://localhost:9090/ContextualInverseFunctional
+Will launch the service at <http://localhost:9090/ContextualInverseFunctional>
 
 Calling the service with [one of its examples](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/sample-inputs/myPa.ttl):
 
