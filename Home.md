@@ -9,4 +9,4 @@ An asynchronous, automated Linked Data quality evaluation framework.
 * Validation tools
 * [[SADI Semantic Web Services framework]]
 * [[Sample FAqT deployment]]
-* [[FAqT Service]]
+* [[FAqT Service]] and [vocabulary](FAqT Vocabulary)
