@@ -78,7 +78,7 @@ curl -O https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-
 curl -H "Content-Type: text/turtle" @myPa.ttl http://localhost:9090/ContextualInverseFunctional
 ```
 
-will return owl:sameAs triples to instances from a [query against LOGD's SPARQL endpoint](http://logd.tw.rpi.edu:8890/sparql?default-graph-uri=&query=SELECT++%3Fs+++WHERE+%7B++%3Fs+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2Fidentifier%3E+%22PA%22++%7D&debug=on&timeout=&format=text%2Fhtml&save=display&fname=).
+will return owl:sameAs triples to instances from a [query against LOGD's SPARQL endpoint](http://logd.tw.rpi.edu:8890/sparql?default-graph-uri=&query=SELECT++%3Fs+++WHERE+%7B++%3Fs+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2Fidentifier%3E+%22PA%22++%7D&debug=on&timeout=&format=text%2Fhtml&save=display&fname=). A few commented lines show an alternative way to draw from the Turtle file http://homepages.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl instead.
 
 ### Other example SADI services
 
