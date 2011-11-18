@@ -28,6 +28,14 @@ cd sadi.python
 python setup.py bdist_egg
 ```
 
+Jim McCusker created a python API that can be used to create a SADI service. This adds a third language to the two that already exist (Java and Perl).
+
+Installing Jim's python API:
+
+* sadi.googlecode.com
+* <http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg>
+* `sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg`
+
 ### SURF
 
 SURF- http://code.google.com/p/surfrdf/
@@ -50,7 +58,17 @@ http://packages.python.org/SuRF/plugins/sparql_protocol.html
 <class 'surf.plugin.manager.PluginNotFoundException'>: The <sparql_protocol> READER plugin was not found
 ```
 
-### Identified Resource -> SameAs Resource 
+### rdflib
+
+sadi.py and SURF build on top of rdflib, an RDF api for python.
+
+Some python += rdf references:
+
+* http://code.google.com/p/rdflib/wiki/Learning
+* http://diveintopython.org/
+* http://en.wikipedia.org/wiki/RDFLib
+
+### Example SADI Service: Identified Resource -> SameAs Resource 
 
 running [services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy):
 
@@ -64,22 +82,15 @@ Will launch the service at http://localhost:9090/ContextualInverseFunctional
 
 Check out [[Sample FAqT deployment]] to get our finished SADI service on the web so others can use it.
 
+### Other example SADI services
 
-### Notes on SADI for LOBD with Jim McC
+Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
 
-Jim McCusker created a python API that can be used to create a SADI service. This adds a third language to the two that already exist (Java and Perl).
+Listing of SADI services with a [SPARQL endpoint](http://sadiframework.org/registry/sparql/): http://sadiframework.org/registry/ (NOT easy to find from their [home page](http://sadiframework.org/registry/validate/)).
 
-Installing Jim's python API:
+### Example SADI Service: HomologeneClusterConsistency
 
-* sadi.googlecode.com
-* <http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg>
-* `sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg`
-
-Some python += rdf references:
-
-* http://code.google.com/p/rdflib/wiki/Learning
-* http://diveintopython.org/
-* http://en.wikipedia.org/wiki/RDFLib
+(Notes on SADI for LOBD with Jim McCusker)
 
 protege's SADI plugin or [curl to POST](http://groups.google.com/group/sadi-discuss/browse_thread/thread/feab9db673108d68/e28d4d0e7538cb43?lnk=gst&q=curl#e28d4d0e7538cb43) an RDF file to it.
 
@@ -127,8 +138,6 @@ It will return an RDF description that cites the owl:Class of instances it input
     a ns1:organisation .
 ```
 
-Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
-
 So stitch together a `post-me.ttl.rdf`:
 
 ```
@@ -144,13 +153,4 @@ and HTTP POST it to the service:
 curl -d @post-me.ttl.rdf http://localhost:9090/HomologeneClusterConsistency
 ```
 
-Listing of SADI services with a [SPARQL endpoint](http://sadiframework.org/registry/sparql/): http://sadiframework.org/registry/ (NOT easy to find from their [home page](http://sadiframework.org/registry/validate/)).
-
-### Attempt 1: Homologene cluster SADI service
-
 http://localhost:9090/HomologeneClusterConsistency
-
-### TODOs
-
-* wrap prefix.cc?
-* expose PMM
