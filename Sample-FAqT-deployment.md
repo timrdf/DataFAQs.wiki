@@ -11,9 +11,9 @@ sudo git clone git://github.com/timrdf/DataFAQs.git
 
 ### Piggy-back on an existing twisted configuration
 
-[Twisted](http://twistedmatrix.com/trac/) provides an "application container" type functionality for a directory of python scripts.
+[Twisted](http://twistedmatrix.com/trac/) provides an "application container" (in J2EE speak) functionality for a directory of python scripts.
 
-[LOBD](code.google.com/p/twc-lobd/) uses this [Twisted configuration](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/services/conf/lobd.tac) to provide an "application container" (in J2EE speak) for the [SADI services in LOBD](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/services/#services%2Fsadi%2Fservices).
+[LOBD](code.google.com/p/twc-lobd/) uses this [Twisted configuration](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/services/conf/lobd.tac) to provide an "application container" for the [SADI services in LOBD](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/services/#services%2Fsadi%2Fservices).
 
 Until we can setup on our own, we'll save some time and deploy within that.
 
