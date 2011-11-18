@@ -1,5 +1,7 @@
 Notes also at https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework
 
+The following technologies are stacked together to create your sadi.py service:
+
 * your sadi.py service
 * sadi.py
 * SURF
