@@ -28,41 +28,29 @@ cd sadi.python
 python setup.py bdist_egg
 ```
 
-### SURF
-
-SURF- a [Google Code](http://code.google.com/p/surfrdf/) project, but is documented at http://packages.python.org/SuRF/.
-
-
-
-examples in http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices
-
-bug Jim on http://code.google.com/p/sadi/issues/list with "sadi.py" problems.
+Bug Jim on http://code.google.com/p/sadi/issues/list with "sadi.py" problems.
 
 To tell a sadi.py service that you are sending it getting turtle, use HTTP request header "Content-Type" values `text/turtle` (preferred) `application/x-turtle` (will work)
 
-http://packages.python.org/SuRF/plugins/sparql_protocol.html
+### SURF
 
-http://code.google.com/p/surfrdf/w/list
+SURF is an object mapping library that lets you work with RDF data as if they were Python objects. SURF has a [Google Code](http://code.google.com/p/surfrdf/) project and [list](http://code.google.com/p/surfrdf/w/list), but is documented at http://packages.python.org/SuRF/.
 
-http://packages.python.org/SuRF/plugins/sparql_protocol.html
-
-
-The following error message can appear if the following code is used. To resolve the problem, run `TODO`.
-
-```
-<class 'surf.plugin.manager.PluginNotFoundException'>: The <sparql_protocol> READER plugin was not found
-```
+One [essential plug in](http://packages.python.org/SuRF/plugins/sparql_protocol.html) for SURF is one that fulfills the SPARQL Protocol. If you start using it with code like:
 
 ```
         self.logd = Store(  reader          =   "sparql_protocol",
                             writer          =   "sparql_protocol",
                             endpoint        =   "http://logd.tw.rpi.edu:8890/sparql")
 ```
-http://packages.python.org/SuRF/install.html#installing-surf-plugins
+
+you might get the error:
 
 ```
-easy_install -U surf.sparql_protocol
+<class 'surf.plugin.manager.PluginNotFoundException'>: The <sparql_protocol> READER plugin was not found
 ```
+
+To resolve it, run `sudo easy_install -U surf.sparql_protocol` [their doc](http://packages.python.org/SuRF/install.html#installing-surf-plugins):
 
 ### rdflib
 
