@@ -1,4 +1,4 @@
-SADI, the Semantic Web-Services framework is ''web services done right'', and we're excited to incorporate it as a fundamental paradigm in [DataFAQ](https://github.com/timrdf/DataFAQs/wiki)s. This page provides some information about how to set up your own SADI service, and thus a FAqT service in DataFAQs.
+SADI, the Semantic Web-Services framework is _web services done right_, and we're excited to incorporate it as a fundamental paradigm in [DataFAQ](https://github.com/timrdf/DataFAQs/wiki)s. This page provides some information about how to set up your own SADI service, and thus a FAqT service in DataFAQs.
 
 For a walk through on how to talk to an existing SADI service, see the [page on csv2rdf4lod's wiki](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework).
 
