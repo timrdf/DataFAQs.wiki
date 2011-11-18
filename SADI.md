@@ -10,7 +10,7 @@ examples in http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-l
 
 bug Jim on http://code.google.com/p/sadi/issues/list with "sadi.py" problems.
 
-tell it's getting turtle "Content-Type" "application/x-turtle" "text/turtle"
+To tell a sadi.py service that you are sending it getting turtle, use HTTP request header "Content-Type" values `text/turtle` (preferred) `application/x-turtle` (will work)
 
 http://packages.python.org/SuRF/plugins/sparql_protocol.html
 
