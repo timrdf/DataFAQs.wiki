@@ -86,7 +86,7 @@ Check out [[Sample FAqT deployment]] to get our finished SADI service on the web
 
 Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
 
-Listing of SADI services with a [SPARQL endpoint](http://sadiframework.org/registry/sparql/): http://sadiframework.org/registry/ (NOT easy to find from their [home page](http://sadiframework.org/registry/validate/)).
+http://sadiframework.org/registry/ allows others to submit SADI service URIs, whose descriptions are available from a [SPARQL endpoint](http://sadiframework.org/registry/sparql/). These are listed under the [Resources](http://sadiframework.org/content/links-and-docs/) tab of their homepage.
 
 ### Example SADI Service: HomologeneClusterConsistency
 
