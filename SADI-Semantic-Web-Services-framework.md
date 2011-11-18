@@ -74,7 +74,7 @@ Will launch the service at <http://localhost:9090/ContextualInverseFunctional>
 Calling the service with [one of its examples](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/sample-inputs/myPa.ttl):
 
 ```
-curl -O https://raw.github.com/timrdf/DataFAQs/master/services/sadi/contextual-inverse-functional/sample-inputs/myPa.ttl
+curl -LO https://raw.github.com/timrdf/DataFAQs/master/services/sadi/contextual-inverse-functional/sample-inputs/myPa.ttl
 curl -H "Content-Type: text/turtle" -d @myPa.ttl http://localhost:9090/ContextualInverseFunctional
 ```
 
