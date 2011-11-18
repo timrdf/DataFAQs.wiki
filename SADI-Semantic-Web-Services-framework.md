@@ -88,7 +88,7 @@ Jim started a collection of services for LOBD in its [google code svn](http://co
 
 http://sadiframework.org/registry/ allows others to submit SADI service URIs, whose descriptions are available from a [SPARQL endpoint](http://sadiframework.org/registry/sparql/). These are listed under the [Resources](http://sadiframework.org/content/links-and-docs/) tab of their homepage.
 
-### Example SADI Service: HomologeneClusterConsistency
+### (INCOMPLETE) Example SADI Service: HomologeneClusterConsistency
 
 (Notes on SADI for LOBD with Jim McCusker)
 
