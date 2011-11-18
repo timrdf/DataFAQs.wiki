@@ -12,6 +12,8 @@ The following technologies are stacked together to create your sadi.py service:
 
 ### sadi.py
 
+Jim McCusker contributed a python implementation to the [SADI code base](http://code.google.com/p/sadi/source/checkout), adding to the Java and Perl implementations.
+
 The following command will add Jim McCusker's sadi.py into your Python installation:
 
 ```
@@ -43,6 +45,10 @@ http://packages.python.org/SuRF/plugins/sparql_protocol.html
 http://code.google.com/p/surfrdf/w/list
 
 http://packages.python.org/SuRF/plugins/sparql_protocol.html
+
+```
+<class 'surf.plugin.manager.PluginNotFoundException'>: The <sparql_protocol> READER plugin was not found
+```
 
 ### Identified Resource -> SameAs Resource 
 
