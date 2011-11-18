@@ -6,7 +6,7 @@ The following technologies are stacked together to create your sadi.py service:
 
 * your sadi.py service
 * sadi.py
-* SURF
+* SuRF
 * rdflib
 * python
 
@@ -32,11 +32,11 @@ Bug Jim on http://code.google.com/p/sadi/issues/list with "sadi.py" problems.
 
 To tell a sadi.py service that you are sending it getting turtle, use HTTP request header "Content-Type" values `text/turtle` (preferred) `application/x-turtle` (will work)
 
-### SURF
+### SuRF
 
-SURF is an object mapping library that lets you work with RDF data as if they were Python objects. SURF has a [Google Code](http://code.google.com/p/surfrdf/) project and [list](http://code.google.com/p/surfrdf/w/list), but is documented at http://packages.python.org/SuRF/.
+SuRF is an object mapping library that lets you work with RDF data as if they were Python objects. SuRF has a [Google Code](http://code.google.com/p/surfrdf/) project and [list](http://code.google.com/p/surfrdf/w/list), but is documented at http://packages.python.org/SuRF/.
 
-One [essential plug in](http://packages.python.org/SuRF/plugins/sparql_protocol.html) for SURF is one that fulfills the [SPARQL Protocol](http://www.w3.org/TR/rdf-sparql-protocol/). If you start using it with code like:
+One [essential plug in](http://packages.python.org/SuRF/plugins/sparql_protocol.html) for SuRF is one that fulfills the [SPARQL Protocol](http://www.w3.org/TR/rdf-sparql-protocol/). If you start using it with code like:
 
 ```
         self.logd = Store(  reader          =   "sparql_protocol",
