@@ -50,7 +50,7 @@ you might get the error:
 <class 'surf.plugin.manager.PluginNotFoundException'>: The <sparql_protocol> READER plugin was not found
 ```
 
-To resolve it, run `sudo easy_install -U surf.sparql_protocol` [their doc](http://packages.python.org/SuRF/install.html#installing-surf-plugins):
+To resolve it, run `sudo easy_install -U surf.sparql_protocol` (according to their [docs](http://packages.python.org/SuRF/install.html#installing-surf-plugins)):
 
 ### rdflib
 
