@@ -1,4 +1,4 @@
-Notes also at https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework
+For a walk through on how to talk to an existing SADI service, see the [page on csv2rdf4lod's wiki](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework).
 
 The following technologies are stacked together to create your sadi.py service:
 
