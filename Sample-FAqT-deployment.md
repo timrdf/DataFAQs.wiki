@@ -54,3 +54,10 @@ This will expose the service available on the web at:
                /opt/DataFAQs/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy
 http://sparql.tw.rpi.edu/services/datafaqs/contextual-inverse-functional/contextual-inverse-functional
 ```
+
+We can use the same curl commands as when we were [developing the SADI service](SADI Semantic Web Services framework):
+
+```
+curl -LO https://raw.github.com/timrdf/DataFAQs/master/services/sadi/contextual-inverse-functional/sample-inputs/myPa.ttl
+curl -H "Content-Type: text/turtle" -d @myPa.ttl http://sparql.tw.rpi.edu/services/datafaqs/contextual-inverse-functional/contextual-inverse-functional
+```
