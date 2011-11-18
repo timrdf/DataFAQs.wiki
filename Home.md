@@ -1,6 +1,6 @@
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/DataFAQs.png" alt="DataFAQs logo"/>
 
-<center>An asynchronous, automated Linked Data quality evaluation framework. _Because [5 stars](http://www.w3.org/DesignIssues/LinkedData.html) aren't enough._</center>
+<center>An asynchronous, automated Linked Data quality evaluation framework. __Because [5 stars](http://www.w3.org/DesignIssues/LinkedData.html) aren't enough.__</center>
 
 To realize its value, Linked Data must be _used_. But how _good_ is any part of the linked data cloud? Does it suit best practices? Is it complete for a given application? Is it accurate, connected, consistent? The DataFAQs linked data evaluation framework is being designed to provide automated, asynchronous feedback to Publishers, Curators, and Consumers about relevant portions of the cloud. Let's accelerate the overall _health_ of Linked Data.
 
