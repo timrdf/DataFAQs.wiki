@@ -1,4 +1,4 @@
- https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework
+Notes also at https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework
 
 SURF- http://code.google.com/p/surfrdf/
 
