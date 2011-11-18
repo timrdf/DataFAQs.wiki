@@ -63,3 +63,94 @@ Will launch the service at http://localhost:9090/ContextualInverseFunctional
 ### What's next?
 
 Check out [[Sample FAqT deployment]] to get our finished SADI service on the web so others can use it.
+
+
+### Notes on SADI for LOBD with Jim McC
+
+Jim McCusker created a python API that can be used to create a SADI service. This adds a third language to the two that already exist (Java and Perl).
+
+Installing Jim's python API:
+
+* sadi.googlecode.com
+* <http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg>
+* `sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg`
+
+Some python += rdf references:
+
+* http://code.google.com/p/rdflib/wiki/Learning
+* http://diveintopython.org/
+* http://en.wikipedia.org/wiki/RDFLib
+
+protege's SADI plugin or [curl to POST](http://groups.google.com/group/sadi-discuss/browse_thread/thread/feab9db673108d68/e28d4d0e7538cb43?lnk=gst&q=curl#e28d4d0e7538cb43) an RDF file to it.
+
+To find out what the service does, request the service directly:
+
+```
+curl http://localhost:9090/HomologeneClusterConsistency > HomologeneClusterConsistency.rdf 
+```
+
+It will return an RDF description that cites the owl:Class of instances it inputs, and another for the instances it outputs:
+
+```
+@base <http://localhost:9090/HomologeneClusterConsistency> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix ns1: <http://www.mygrid.org.uk/mygrid-moby-service#> .
+@prefix ns2: <http://protege.stanford.edu/plugins/owl/dc/protege-dc.owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<>
+    ns1:hasOperation <#operation> ;
+    ns1:hasServiceDescriptionText "Compute the correlation of gene membership for a particular Homologene" ;
+    ns1:hasServiceNameText "Homologene Cluster Consistency Service" ;
+    ns1:providedBy <http://tw.rpi.edu> ;
+    a ns1:serviceDescription ;
+    rdfs:comment "Homologenes" ;
+    rdfs:label "Homologene Cluster Consistency" .
+
+<#input>
+    ns1:objectType <http://logd.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/homologene/vocab/HomologyCluster> ;
+    a ns1:parameter .
+
+<#operation>
+    ns1:inputParameter <#input> ;
+    ns1:outputParameter <#output> ;
+    a ns1:operation .
+
+<#output>
+    ns1:objectType 
+    <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/homologene-consistency/vocab/CorrelatedHomologyCluster> ;
+    a ns1:parameter .
+
+<http://tw.rpi.edu>
+    ns2:creator "l..@rpi.edu" ;
+    ns1:authoritative true ;
+    a ns1:organisation .
+```
+
+Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
+
+So stitch together a `post-me.ttl.rdf`:
+
+```
+@prefix homologene:       <http://logd.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/homologene/version/build65/> .
+@prefix homologene_vocab: <http://logd.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/homologene/vocab/> .
+
+homologene:homologyCluster_3 a homologene_vocab:HomologyCluster .
+```
+
+and HTTP POST it to the service:
+
+```
+curl -d @post-me.ttl.rdf http://localhost:9090/HomologeneClusterConsistency
+```
+
+Listing of SADI services with a [SPARQL endpoint](http://sadiframework.org/registry/sparql/): http://sadiframework.org/registry/ (NOT easy to find from their [home page](http://sadiframework.org/registry/validate/)).
+
+### Attempt 1: Homologene cluster SADI service
+
+http://localhost:9090/HomologeneClusterConsistency
+
+### TODOs
+
+* wrap prefix.cc?
+* expose PMM
