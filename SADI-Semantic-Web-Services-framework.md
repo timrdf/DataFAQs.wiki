@@ -54,11 +54,10 @@ To resolve it, run `sudo easy_install -U surf.sparql_protocol` (according to the
 
 ### rdflib
 
-sadi.py and SURF build on top of rdflib, an RDF api for python.
+sadi.py and SURF build on top of rdflib, an RDF api for python. See http://code.google.com/p/rdflib/wiki/Learning
 
-Some python += rdf references:
+### Python
 
-* http://code.google.com/p/rdflib/wiki/Learning
 * http://diveintopython.org/
 * http://en.wikipedia.org/wiki/RDFLib
 
