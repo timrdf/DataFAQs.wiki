@@ -53,3 +53,7 @@ python contextual-inverse-functional.rpy
 ```
 
 Will launch the service at http://localhost:9090/ContextualInverseFunctional
+
+### What's next?
+
+Check out [[Sample FAqT deployment]] to get our finished SADI service on the web so others can use it.
