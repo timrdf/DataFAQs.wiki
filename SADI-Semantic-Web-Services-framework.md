@@ -36,7 +36,7 @@ To tell a sadi.py service that you are sending it getting turtle, use HTTP reque
 
 SURF is an object mapping library that lets you work with RDF data as if they were Python objects. SURF has a [Google Code](http://code.google.com/p/surfrdf/) project and [list](http://code.google.com/p/surfrdf/w/list), but is documented at http://packages.python.org/SuRF/.
 
-One [essential plug in](http://packages.python.org/SuRF/plugins/sparql_protocol.html) for SURF is one that fulfills the SPARQL Protocol. If you start using it with code like:
+One [essential plug in](http://packages.python.org/SuRF/plugins/sparql_protocol.html) for SURF is one that fulfills the [SPARQL Protocol](http://www.w3.org/TR/rdf-sparql-protocol/). If you start using it with code like:
 
 ```
         self.logd = Store(  reader          =   "sparql_protocol",
