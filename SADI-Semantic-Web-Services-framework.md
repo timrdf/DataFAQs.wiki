@@ -54,9 +54,19 @@ http://code.google.com/p/surfrdf/w/list
 
 http://packages.python.org/SuRF/plugins/sparql_protocol.html
 
+
+The following error message can appear if the following code is used. To resolve the problem, run `TODO`.
+
 ```
 <class 'surf.plugin.manager.PluginNotFoundException'>: The <sparql_protocol> READER plugin was not found
 ```
+
+```
+        self.logd = Store(  reader          =   "sparql_protocol",
+                            writer          =   "sparql_protocol",
+                            endpoint        =   "http://logd.tw.rpi.edu:8890/sparql")
+```
+
 
 ### rdflib
 
