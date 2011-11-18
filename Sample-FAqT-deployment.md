@@ -13,7 +13,23 @@ sudo git clone git://github.com/timrdf/DataFAQs.git
 
 [Twisted](http://twistedmatrix.com/trac/) provides an "application container" (in J2EE speak) functionality for a directory of python scripts.
 
-[LOBD](code.google.com/p/twc-lobd/) uses [this Twisted configuration](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/services/conf/lobd.tac) to provide an "application container" for the [SADI services in LOBD](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/services/#services%2Fsadi%2Fservices). Twisted is started using the following command:
+[LOBD](code.google.com/p/twc-lobd/) uses [this Twisted configuration](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/services/conf/lobd.tac) to provide an "application container" for the [SADI services in LOBD](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/services/#services%2Fsadi%2Fservices):
+
+```
+from twisted.application import internet, service
+from twisted.web import static, server, script
+
+root = static.File("/twc-lobd/twc-lobd-read-only/twc-lobd/services")
+root.ignoreExt(".rpy")
+root.processors = {'.rpy': script.ResourceScript}
+application = service.Application('web')
+sc = service.IServiceCollection(application)
+site = server.Site(root)
+i = internet.TCPServer(8080, site)
+i.setServiceParent(sc)
+```
+
+The above configuration is used to start Twisted like this:
 
 ```
 twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
