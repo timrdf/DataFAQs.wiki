@@ -83,36 +83,37 @@ will return owl:sameAs triples to instances from a [query against LOGD's SPARQL 
 ```
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 
-<http://example.org/id/myPA#myPA> a <http://purl.org/twc/ontology/cif.owl#SameResource>;
-    owl:sameAs 
-    <http://dbpedia.org/resource/Pennsylvania>,
-    <http://logd.tw.rpi.edu/id/us/state/Pennsylvania>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1146/value-of/state_abbrv/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1148/value-of/state_abbrv/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1149/value-of/state_abbrv/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1292/value-of/lstate09/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1292/value-of/mstate09/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1330/District-size-order/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/typed/state_abbreviation/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1536/typed/state/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1930/typed/state/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/1930/value-of/candidate_state/PA>,
-    <http://logd.tw.rpi.edu/source/data-gov/dataset/353/typed/state/PA>,
-    <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/fossil_fuel_consumption/2001_2007_final/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/fossil_fuel_consumption/2008_final/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/fossil_fuel_consumption/2009_2010_preliminary/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/net_generation/2003_2004_final/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/net_generation/2005_2007_final/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/net_generation/2008_final/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/net_generation/2009_2010_preliminary/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/epa-gov/dataset/crn-stations/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/ncdc-noaa-gov/dataset/us-climate-reference-network/value-of/state/PA>,
-    <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/tobacco-law-coverage/table1-anrf-zt/typed/state/PA>,
-    <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/tobacco-law-coverage/table2-anrf/typed/state/PA>,
-    <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/tobacco-law-coverage/table3-anrf/typed/state/PA>,
-    <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/nsf_awards/typed/state/PA>,
-    <http://sws.geonames.org/6254927/>,
-    <http://www.rdfabout.com/rdf/usgov/geo/us/PA> .
+<http://example.org/id/myPA#myPA> 
+  a <http://purl.org/twc/ontology/cif.owl#SameResource>;
+  owl:sameAs 
+  <http://dbpedia.org/resource/Pennsylvania>,
+  <http://logd.tw.rpi.edu/id/us/state/Pennsylvania>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1146/value-of/state_abbrv/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1148/value-of/state_abbrv/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1149/value-of/state_abbrv/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1292/value-of/lstate09/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1292/value-of/mstate09/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1330/District-size-order/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/typed/state_abbreviation/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1536/typed/state/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1930/typed/state/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/1930/value-of/candidate_state/PA>,
+  <http://logd.tw.rpi.edu/source/data-gov/dataset/353/typed/state/PA>,
+  <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/fossil_fuel_consumption/2001_2007_final/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/fossil_fuel_consumption/2008_final/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/fossil_fuel_consumption/2009_2010_preliminary/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/net_generation/2003_2004_final/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/net_generation/2005_2007_final/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/net_generation/2008_final/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/eia-doe-gov/dataset/net_generation/2009_2010_preliminary/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/epa-gov/dataset/crn-stations/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/ncdc-noaa-gov/dataset/us-climate-reference-network/value-of/state/PA>,
+  <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/tobacco-law-coverage/table1-anrf-zt/typed/state/PA>,
+  <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/tobacco-law-coverage/table2-anrf/typed/state/PA>,
+  <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/tobacco-law-coverage/table3-anrf/typed/state/PA>,
+  <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/nsf_awards/typed/state/PA>,
+  <http://sws.geonames.org/6254927/>,
+  <http://www.rdfabout.com/rdf/usgov/geo/us/PA> .
 ```
 
 ### Other example SADI services
