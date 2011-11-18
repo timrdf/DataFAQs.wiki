@@ -1,10 +1,32 @@
 Notes also at https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework
 
+* your sadi.py service
+* sadi.py
+* SURF
+* rdflib
+* python
+
+### sadi.py
+
+The following command will add Jim McCusker's sadi.py into your Python installation:
+
+```
+sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.2-py2.6.egg
+```
+
+If you want to build sadi.py yourself, use:
+
+```
+svn checkout http://sadi.googlecode.com/svn/trunk/python/sadi.python sadi.python
+cd sadi.python
+python setup.py bdist_egg
+```
+
+### SURF
+
 SURF- http://code.google.com/p/surfrdf/
 
-sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.2-py2.6.egg
 
-svn checkout http://sadi.googlecode.com/svn/trunk/python/sadi.python sadi.python
 
 examples in http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices
 
