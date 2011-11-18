@@ -29,7 +29,7 @@ i = internet.TCPServer(8080, site)
 i.setServiceParent(sc)
 ```
 
-The above configuration is used to start Twisted like this:
+Step 2: The above configuration is used to start Twisted like this:
 
 ```
 twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
@@ -55,7 +55,7 @@ This will expose the service available on the web at:
 http://sparql.tw.rpi.edu/services/datafaqs/contextual-inverse-functional/contextual-inverse-functional
 ```
 
-We can use the same curl commands as when we were [developing the SADI service](SADI Semantic Web Services framework):
+Step 3: Use it! We can use the same curl commands as when we were [developing the SADI service](SADI Semantic Web Services framework):
 
 ```
 curl -LO https://raw.github.com/timrdf/DataFAQs/master/services/sadi/contextual-inverse-functional/sample-inputs/myPa.ttl
