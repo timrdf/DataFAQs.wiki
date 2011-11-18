@@ -9,3 +9,4 @@ While this project gets set up, check the [page listing](https://github.com/timr
 * [[CKAN]]
 * [[SADI Semantic Web Services framework]]
 * [[Sample FAqT deployment]]
+* [[FAqT Service]]
