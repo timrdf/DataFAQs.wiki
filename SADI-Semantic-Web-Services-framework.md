@@ -30,7 +30,7 @@ python setup.py bdist_egg
 
 Bug Jim on http://code.google.com/p/sadi/issues/list with "sadi.py" problems.
 
-To tell a sadi.py service that you are sending it getting turtle, use HTTP request header "Content-Type" values `text/turtle` (preferred) `application/x-turtle` (will work)
+To tell a sadi.py service that you are sending it getting turtle, use HTTP request header "Content-Type" values `text/turtle` ([preferred](http://www.iana.org/assignments/media-types/text/turtle)) `application/x-turtle` (will work)
 
 ### SuRF
 
