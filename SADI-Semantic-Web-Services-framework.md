@@ -12,12 +12,12 @@ The following technologies are stacked together to create your sadi.py service:
 
 ### sadi.py
 
-Jim McCusker contributed a python implementation to the [SADI code base](http://code.google.com/p/sadi/source/checkout), adding to the Java and Perl implementations.
+Jim McCusker contributed a python implementation to the [SADI code base](http://code.google.com/p/sadi/source/checkout), adding a third to the two that already exist (Java and Perl).
 
 The following command will add Jim McCusker's sadi.py into your Python installation:
 
 ```
-sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.2-py2.6.egg
+sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.3-py2.6.egg
 ```
 
 If you want to build sadi.py yourself, use:
@@ -27,14 +27,6 @@ svn checkout http://sadi.googlecode.com/svn/trunk/python/sadi.python sadi.python
 cd sadi.python
 python setup.py bdist_egg
 ```
-
-Jim McCusker created a python API that can be used to create a SADI service. This adds a third language to the two that already exist (Java and Perl).
-
-Installing Jim's python API:
-
-* sadi.googlecode.com
-* <http://sadi.googlecode.com/files/sadi-0.1.3-py2.6.egg>
-* `sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.3-py2.6.egg`
 
 ### SURF
 
