@@ -1,4 +1,4 @@
-When [developing an example SADI service](SADI) in python, we deployed it temporarily by invoking the script from the command line. Although this is really convenient for development, it is not suitable for long-term public deployment. This page describes how to make a finished SADI service implementation available on the web for others to use.
+When [developing an example SADI service](SADI) in python, we deployed it temporarily by invoking the script from the command line, which put it on localhost on port 9090. Although this is really convenient for development, it is not suitable for long-term public deployment. This page describes how to make a finished SADI service implementation available on the web for others to use.
 
 ```
 cd /opt
