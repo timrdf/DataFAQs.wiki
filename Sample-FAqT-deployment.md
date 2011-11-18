@@ -42,7 +42,7 @@ which exposes the following local script onto the web at the following URL:
                            http://sparql.tw.rpi.edu/services/frbr/frbrget
 ```
 
-Until we can setup on our own, we'll save some time and deploy within that by linking our directory of services into the one Twisted is already looking for:
+Step 3: Until we can setup on our own, we'll save some time and deploy within that by linking our directory of services into the one Twisted is already looking for:
 
 ```
 sudo ln -s /opt/DataFAQs/services/sadi/ /twc-lobd/twc-lobd-read-only/twc-lobd/services/sadi/services/datafaqs
@@ -55,7 +55,7 @@ This will expose the service available on the web at:
 http://sparql.tw.rpi.edu/services/datafaqs/contextual-inverse-functional/contextual-inverse-functional
 ```
 
-Step 3: Use it! We can use the same curl commands as when we were [developing the SADI service](SADI Semantic Web Services framework):
+Step 4: Use it! We can use the same curl commands as when we were [developing the SADI service](SADI Semantic Web Services framework):
 
 ```
 curl -LO https://raw.github.com/timrdf/DataFAQs/master/services/sadi/contextual-inverse-functional/sample-inputs/myPa.ttl
