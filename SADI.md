@@ -20,3 +20,10 @@ http://packages.python.org/SuRF/plugins/sparql_protocol.html
 
 ### Identified Resource -> SameAs Resource 
 
+running [services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy):
+
+```
+python contextual-inverse-functional.rpy
+```
+
+Will launch the service at http://localhost:9090/ContextualInverseFunctional
