@@ -35,17 +35,22 @@ The above configuration is used to start Twisted like this:
 twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
 ```
 
-Until we can setup on our own, we'll save some time and deploy within that.
+which exposes the following local script onto the web at the following URL:
 
 ```
 /twc-lobd/twc-lobd-read-only/twc-lobd/services/sadi/services/frbr/frbrget.rpy is available on the web at
                            http://sparql.tw.rpi.edu/services/frbr/frbrget
 ```
 
+Until we can setup on our own, we'll save some time and deploy within that by linking our directory of services into the one Twisted is already looking for:
+
 ```
 sudo ln -s /opt/DataFAQs/services/sadi/ /twc-lobd/twc-lobd-read-only/twc-lobd/services/sadi/services/datafaqs
 ```
 
-gives us the service available on the web at:
+This will expose the service available on the web at:
 
+```
+               /opt/DataFAQs/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy
 http://sparql.tw.rpi.edu/services/datafaqs/contextual-inverse-functional/contextual-inverse-functional
+```
