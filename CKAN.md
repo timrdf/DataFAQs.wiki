@@ -30,6 +30,19 @@ The 2nd option is to provide the link of your service (http://dbpedia.org/sparql
 ### Automatically publish dataset on CKAN
 
 There are full bunch of APIs available to access CKAN datahub with your program and they are all on RESTful request basically. The link to the description of the APIs are here http://wiki.ckan.org/API . The API clients available are PHP, Javascript, Python, Perl and command-line. 
-  
+
+Here is the javascript version tutorials on reading and writing data on CKAN. 
+
+http://wiki.ckan.org/Using_the_API_with_Javascript
+
+
 ### Characteristics of dataset on CKAN
+
+* Metadata
+
+Author, contact Info, description of the content of the data provide data consumer a basic idea of what the dataset is about. 
+
+* Basic Data Quality Preview
+
+Number of links to the open dataset, ontology give the data consumer a basic confidence in using the data. 
 
