@@ -16,9 +16,9 @@ Then the page will be directed to add additional information. Additional informa
 4. Get the core dataset appeared online
 There are 3 options to provide your data to the public. 
 
-* Link to URL
-* Link to API
-* Upload a file
+* * Link to URL
+* * Link to API
+* * Upload a file
 
 As we can see from the name, the 1st option is to provide the link to your data which is already existed somewhere online. 
 The 2nd option is to provide the link of your service (http://dbpedia.org/sparql). The 3rd is quite obvious, where you upload the data to CKAN such that they can take care of it. 
