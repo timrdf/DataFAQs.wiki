@@ -4,19 +4,19 @@ How to list a version of https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lo
 
 ### Manually publish dataset on CKAN
 
-I. Go to http://thedatahub.org/ and setup your account on datahub
+_I._ Go to http://thedatahub.org/ and setup your account on datahub
 
 You might either create an account directly on CKAN or log in with your "open id", e.g. Google. Along with that, you will obtain an API key which helps retrieves and update data at CKAN automatically from program. 
 
-II. Have a name for your dataset
+_II._ Have a name for your dataset
 
 A description of the dataset should be provided, as well as the URL for your dataset on CKAN. The URL follows http://thedatahub.org/dataset/<your-dataset-name>. Click "Add Dataset" as you done with the basic information. 
 
-III. Provide some additional information 
+_III._ Provide some additional information 
 
 Then the page will be directed to add additional information. Additional information such as author, maintainer, contact info of the two as well as the link of the dataset should be provided. It is also preferred that data formate(.ttl,.nt. or .rdf), namespaces(http://www.myData.org/), ontology(Dublin Core, FOAF), links to open dataset(num of links to DBpedia, freebase) and basic statistical information(total num of triples) are also given by the author to give a thorough view of your dataset. 
 
-IV. Get the core dataset appeared online
+_IV._ Get the core dataset appeared online
 
 There are 3 options to provide your data to the public. 
 
