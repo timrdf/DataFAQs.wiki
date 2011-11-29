@@ -9,9 +9,17 @@ __I.__ Go to http://thedatahub.org and create an account.
 * You can create an account directly on CKAN, or use an Open ID, e.g. Google. 
 * After logging in, the Data Hub will show your API key, which can be used to retrieve and update CKAN data programmatically.
 
-__II.__ Have a name for your dataset
+__II.__ Review and accept the Open Database License
+
+http://opendatacommons.org/licenses/odbl/1.0/
+
+__II.__ Add a dataset
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/add-dataset.png" alt="add dataset link"/>
+
+__II.__ Have a name for your dataset
+
+
 
 A description of the dataset should be provided, as well as the URL for your dataset on CKAN. The URL follows http://thedatahub.org/dataset/<your-dataset-name>. Click "Add Dataset" as you done with the basic information. 
 
