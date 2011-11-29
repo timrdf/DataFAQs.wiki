@@ -17,7 +17,7 @@ __II.__ Add a dataset
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/add-dataset.png" alt="screenshot: add dataset link"/>
 
-__II.__ Have a name for your dataset
+__III.__ Have a name for your dataset
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/title-dataset.png" alt="screenshot: add a title for the dataset"/>
 
@@ -29,13 +29,13 @@ A description of the dataset should be provided, as well as the URL for your dat
 
 *(Note, the offer to "Upload or link some data now" only appears once, but it links to the "Edit : Resources" section of the dataset page, so you can get there yourself.)*
 
-__III.__ Provide some additional information 
+__IV.__ Provide some additional information 
 
 Then the page will be directed to add additional information. Additional information such as author, maintainer, contact info of the two as well as the link of the dataset should be provided. It is also preferred that data format (.ttl,.nt. or .rdf), namespaces (http://www.myData.org/), ontology (Dublin Core, FOAF), links to open dataset (number of links to DBpedia, freebase) and basic statistical information (total num of triples) are also given by the author to give a thorough view of your dataset. 
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/add-dataset-resources.png" alt="screenshot: add a resource to the dataset by linking to a file, API, or uploading the file itself"/>
 
-__IV.__ Get the core dataset appeared online
+__V.__ Get the core dataset appeared online
 
 There are 3 options to provide your data to the public. 
 
