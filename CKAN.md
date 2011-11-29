@@ -15,11 +15,11 @@ http://opendatacommons.org/licenses/odbl/1.0/
 
 __II.__ Add a dataset
 
-<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/add-dataset.png" alt="add dataset link"/>
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/add-dataset.png" alt="screenshot: add dataset link"/>
 
 __II.__ Have a name for your dataset
 
-
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/title-dataset.png" alt="screenshot: add a title for the dataset"/>
 
 A description of the dataset should be provided, as well as the URL for your dataset on CKAN. The URL follows http://thedatahub.org/dataset/<your-dataset-name>. Click "Add Dataset" as you done with the basic information. 
 
