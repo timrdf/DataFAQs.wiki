@@ -4,9 +4,10 @@ How to list a version of https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lo
 
 ### Manually publish a dataset on CKAN
 
-__I.__ Go to http://thedatahub.org/ and setup your account on datahub
+__I.__ Go to http://thedatahub.org and create an account.
 
-You might either create an account directly on CKAN or log in with your "open id", e.g. Google. Along with that, you will obtain an API key which helps retrieves and update data at CKAN automatically from program. 
+* You can create an account directly on CKAN, or use an Open ID, e.g. Google. 
+* After logging in, the Data Hub will show your API key, which can be used to retrieve and update CKAN data programmatically.
 
 __II.__ Have a name for your dataset
 
