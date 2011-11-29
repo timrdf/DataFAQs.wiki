@@ -43,8 +43,17 @@ There are 3 options to provide your data to the public.
 * Link to API
 * Upload a file
 
-As we can see from the name, the 1st option is to provide the link to your data which is already existed somewhere online. 
-The 2nd option is to provide the link of your service (http://dbpedia.org/sparql). The 3rd is quite obvious, where you upload the data to CKAN such that they can take care of it. 
+The first option requests a link to your data that is already available on the web. The second option is to provide the link of your service (http://dbpedia.org/sparql). Finally, you may upload your data to CKAN so that they can take care of it.
+
+----
+
+When providing a Link to URL, the following metadata is requested:
+
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/resource-metadata.png" alt="screenshot: link to a URL metadata requested"/>
+
+----
+
+----
 
 ### Automatically publish dataset on CKAN
 
