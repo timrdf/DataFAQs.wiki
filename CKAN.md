@@ -47,13 +47,11 @@ The first option requests a link to your data that is already available on the w
 
 ----
 
-When providing a Link to URL, the following metadata is requested:
+When providing a *Link to URL*, the following metadata is requested:
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/resource-metadata.png" alt="screenshot: link to a URL metadata requested"/>
 
-----
-
-----
+The same metadata is requested when submitting a *Link to API*; though, most fields do not suit.
 
 ### Automatically publish dataset on CKAN
 
