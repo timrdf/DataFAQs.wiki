@@ -4,6 +4,7 @@ How will the dataset evaluation service describe its result? The following model
 * RDF Data Cube
 * Measurement Unit Ontology
 * Linked Open (LODQ) 
+* subjective opinions expressed on the web (MARL)
 
 ### Data Quality Ontology
 
@@ -31,3 +32,7 @@ http://forge.morfeo-project.org/wiki_en/index.php/Units_of_measurement_ontology
 ### Linked Open Data Quality
 
 http://logd.tw.rpi.edu/lodq
+
+### MARL 
+
+http://marl.gi2mo.org/?page_id=1
