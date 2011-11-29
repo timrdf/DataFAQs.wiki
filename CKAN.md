@@ -70,3 +70,9 @@ Author, contact Info, description of the content of the data provide data consum
 
 Number of links to the open dataset, ontology give the data consumer a basic confidence in using the data. 
 
+### Beyond data hub - and onto LOD
+
+The Data Hub can be used for any kind of dataset, and the [LOD Cloud](http://thedatahub.org/group/lodcloud) is just one group that focuses on the LOD cloud. So, there are additional hurdles that a Linked Data publisher must jump through in addition to listing it on Data Hub.
+
+* Describe your dataset according to [Guidelines for Collecting Metadata on Linked Datasets in CKAN](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
+* Please tag newly added data sets with **lod** [1](http://thedatahub.org/group/lodcloud)
