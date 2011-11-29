@@ -7,7 +7,7 @@ How to list a version of https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lo
 __I.__ Go to http://thedatahub.org and create an account.
 
 * You can create an account directly on CKAN, or use an Open ID, e.g. Google. 
-* After logging in, the Data Hub will show your API key, which can be used to retrieve and update CKAN data programmatically.
+* After logging in, the Data Hub will show your API key, which can be used to programmatically retrieve and update CKAN data.
 
 __II.__ Review and accept the Open Database License
 
