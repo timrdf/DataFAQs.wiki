@@ -77,7 +77,7 @@ The Data Hub can be used for any kind of dataset, and the [LOD Cloud](http://the
 * URIs must dereference ([Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation))
 * Must cite (or be cited) 50 or more URIs in other datasets ([Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
 * Describe your dataset according to [Guidelines for Collecting Metadata on Linked Datasets in CKAN](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
-* Please tag newly added data sets with **lod** [1](http://thedatahub.org/group/lodcloud)
+* Tag newly added data sets with **lod** ([lodcloud group](http://thedatahub.org/group/lodcloud), [Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
 
 ### An overview hypermap
 
