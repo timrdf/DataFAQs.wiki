@@ -11,6 +11,8 @@ __I.__ Go to http://thedatahub.org and create an account.
 
 __II.__ Have a name for your dataset
 
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/add-dataset.png" alt="add dataset link"/>
+
 A description of the dataset should be provided, as well as the URL for your dataset on CKAN. The URL follows http://thedatahub.org/dataset/<your-dataset-name>. Click "Add Dataset" as you done with the basic information. 
 
 __III.__ Provide some additional information 
