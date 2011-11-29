@@ -6,6 +6,8 @@ How will the dataset evaluation service describe its result? The following model
 * Linked Open (LODQ) 
 * subjective opinions expressed on the web (MARL)
 
+(TODO: make diagrams for these)
+
 ### Data Quality Ontology
 
 Current location in svn, this will likely be moved into its own subdirectory of public/ontologies/SESF/DQ at some point in the near future
