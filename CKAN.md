@@ -60,6 +60,7 @@ Here is the javascript version tutorials on reading and writing data on CKAN.
 http://wiki.ckan.org/Using_the_API_with_Javascript
 
 And the Python API :
+
 http://pypi.python.org/pypi/ckanclient
 
 ### Characteristics of dataset on CKAN
