@@ -5,3 +5,5 @@
 http://dsi.lod-cloud.net/ shows query of RDF describing lodcloud [email to public-lod](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0000.html)
 
 There's an RDFization that takes most of [2](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation) into account at http://semantic.ckan.net/ [[cygri email](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html)].
+
+https://bitbucket.org/ww/ckanrdf/overview
