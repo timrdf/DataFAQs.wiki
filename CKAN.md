@@ -93,7 +93,23 @@ http://wiki.ckan.org/API
 
 http://wiki.ckan.org/Using_the_API
 
-http://thedatahub.org/api/rest/package/farmers-markets-geographic-data-united-states (from [example](http://wiki.ckan.org/Using_the_API#Get_package)).
+Dataset's web page has the "package id" in its URL:
+http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
+
+Change the base to get to the API:
+http://thedatahub.org/api/rest/package/farmers-markets-geographic-data-united-states
+
+Group's web page has its id in its URL:
+http://thedatahub.org/group/datafaqs
+
+Change the base to get to the API:
+http://thedatahub.org/api/rest/group/datafaqs
+
+returns
+
+```
+{"display_name":"DataFAQs", "description":"", "title":"DataFAQs", "created":"2011-11-29T20:49:42.445597", "state":"active", "extras": {},"revision_id":"d9d3eca9-1a06-4d14-b269-5db44951a427", "packages":["congresspeople","farmers-markets-geographic-data-united-states","white-house-visitor-access-records"], "id":"3c5f8753-6f42-45ca-a2be-9dd53eb679b8", "name":"datafaqs"}
+```
 
 List all datasets in a group?
 
