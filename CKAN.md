@@ -319,6 +319,8 @@ The example from the [CKAN tutorial](http://wiki.ckan.org/Using_the_API):
 $ curl http://test.ckan.net/api/rest/package/test -d '{"name":"test", "title":"Changed Test package"}' -H "Authorization:your-api-key"
 ```
 
+**When you update an object, fields that you don’t supply will remain as they were before.** ([Model Formats](http://docs.ckan.org/en/latest/api.html#model-formats))
+
 We need to write the *entire* record, not a specific attribute. So we need to GET the whole thing, tweak it, then POST it back. Let's fall down to the command line.
 
 ```
