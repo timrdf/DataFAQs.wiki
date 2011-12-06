@@ -93,13 +93,11 @@ Going through the effort to list a dataset in CKAN has several advantages.
 
 * CKAN provides a framework to maintain and publish information about your dataset, translating to less work for you.
 * Your dataset can be discovered by those looking at CKAN
-* Your RDF dataset can be listed in the lodcloud group, and thus become part of [The Diagram](http://richard.cyganiak.de/2007/10/lod/)
 * You can add and modify your dataset listing yourself using a web browser
 * You can add and modify your dataset listing programmatically (using REST!)
+* Your RDF dataset can be listed in the lodcloud group, and thus become part of [The Diagram](http://richard.cyganiak.de/2007/10/lod/)
 
-http://wiki.ckan.org/API
-
-http://wiki.ckan.org/Using_the_API
+So far, this page has described how to list your dataset manually. Now we'll turn to how to access that information programmatically. Then, we'll look at submitting new datasets programmatically using the CKAN API, which is described at http://wiki.ckan.org/API with a tutorial at http://wiki.ckan.org/Using_the_API.
 
 **Q:** The attributes of a dataset listing?
 
