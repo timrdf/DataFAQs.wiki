@@ -95,6 +95,7 @@ http://wiki.ckan.org/Using_the_API
 
 http://thedatahub.org/api/rest/package/farmers-markets-geographic-data-united-states (from [example](http://wiki.ckan.org/Using_the_API#Get_package)).
 
+List all datasets in a group?
 
 ### An overview hypermap
 
