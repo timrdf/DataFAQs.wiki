@@ -357,3 +357,9 @@ Send it back up :
 $ curl http://thedatahub.org/api/rest/package/white-house-visitor-access-records -d @white-house-visitor-access-records -H "Authorization:Aa8...Bb2"
 "Access denied" :-(
 ```
+
+also denied:
+
+```
+curl http://thedatahub.org/api/rest/package/white-house-visitor-access-records --data-urlencode @white-house-visitor-access-records -H "Authorization:Aa8...Bb2"
+```
