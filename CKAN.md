@@ -87,6 +87,15 @@ After you validate to level three, cygri or Anja need to add it to the lodcloud 
 * If you write an email to me or Anja, then we add it as soon as we get around to it.
 * If you don't write an email, then it will be added whenever we do the next update of the diagram.
 
+### Getting back what you put in
+
+http://wiki.ckan.org/API
+
+http://wiki.ckan.org/Using_the_API
+
+http://thedatahub.org/api/rest/package/farmers-markets-geographic-data-united-states (from [example](http://wiki.ckan.org/Using_the_API#Get_package)).
+
+
 ### An overview hypermap
 
 The following figure illustrates the major resources that can be used to figure out how to publish a Linked Data set to the lodcloud group. Clicking on the image will lead to a higher resolution PDF version with links.
