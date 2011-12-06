@@ -106,7 +106,7 @@ Going through the effort to list a dataset in CKAN has several advantages.
 
 So far, this page has described how to list your dataset manually. Now we'll turn to how to access that information programmatically. Then, we'll look at submitting new datasets programmatically using the CKAN API, which is described at http://wiki.ckan.org/API with a tutorial at http://wiki.ckan.org/Using_the_API.
 
-We'll use the [Farmers Markets](http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states) dataset as an example, since we listed a lot of its metadata and it is listed in lodcloud.
+We'll use the [Farmers Markets](http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states) dataset as an example, since we listed a lot of its metadata and it is listed in lodcloud. First, we'll start with reading and writing at the CKAN api level, then move on to how CKAN has been interpreted as RDF by [Will Waites](http://river.styx.org/ww) and [Keith Alexander](http://keithalexander.co.uk/).
 
 **Q:** The attributes of a dataset listing?
 
