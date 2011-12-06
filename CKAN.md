@@ -93,7 +93,7 @@ http://wiki.ckan.org/API
 
 http://wiki.ckan.org/Using_the_API
 
-'''Q:''' The attributes of a dataset listing?
+**Q:** The attributes of a dataset listing?
 
 Dataset's web page has the "package id" in its URL:
 http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
@@ -260,7 +260,7 @@ http://thedatahub.org/api/rest/package/farmers-markets-geographic-data-united-st
 }
 ```
 
-'''Q:''' List all datasets in a group?
+**Q:** List all datasets in a group?
 
 Group's web page has its id in its URL:
 http://thedatahub.org/group/datafaqs
