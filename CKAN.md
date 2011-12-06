@@ -93,7 +93,9 @@ Going through the effort to list a dataset in CKAN has several advantages.
 
 * CKAN provides a framework to maintain and publish information about your dataset, translating to less work for you.
 * Your dataset can be discovered by those looking at CKAN
-* Your dataset can be listed in the lodcloud group, and thus become part of [The Diagram](http://richard.cyganiak.de/2007/10/lod/)
+* Your RDF dataset can be listed in the lodcloud group, and thus become part of [The Diagram](http://richard.cyganiak.de/2007/10/lod/)
+* You can add and modify your dataset listing yourself using a web browser
+* You can add and modify your dataset listing programmatically (using REST!)
 
 http://wiki.ckan.org/API
 
