@@ -108,7 +108,24 @@ http://thedatahub.org/api/rest/group/datafaqs
 returns
 
 ```
-{"display_name":"DataFAQs", "description":"", "title":"DataFAQs", "created":"2011-11-29T20:49:42.445597", "state":"active", "extras": {},"revision_id":"d9d3eca9-1a06-4d14-b269-5db44951a427", "packages":["congresspeople","farmers-markets-geographic-data-united-states","white-house-visitor-access-records"], "id":"3c5f8753-6f42-45ca-a2be-9dd53eb679b8", "name":"datafaqs"}
+{
+   "display_name":"DataFAQs",
+   "description":"",
+   "title":"DataFAQs",
+   "created":"2011-11-29T20:49:42.445597",
+   "state":"active",
+   "extras":{
+
+   },
+   "revision_id":"d9d3eca9-1a06-4d14-b269-5db44951a427",
+   "packages":[
+      "congresspeople",
+      "farmers-markets-geographic-data-united-states",
+      "white-house-visitor-access-records"
+   ],
+   "id":"3c5f8753-6f42-45ca-a2be-9dd53eb679b8",
+   "name":"datafaqs"
+}
 ```
 
 List all datasets in a group?
