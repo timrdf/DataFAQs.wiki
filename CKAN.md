@@ -93,11 +93,174 @@ http://wiki.ckan.org/API
 
 http://wiki.ckan.org/Using_the_API
 
+'''Q:''' The attributes of a dataset listing?
+
 Dataset's web page has the "package id" in its URL:
 http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
 
 Change the base to get to the API:
 http://thedatahub.org/api/rest/package/farmers-markets-geographic-data-united-states
+
+```
+{
+   "maintainer":"",
+   "maintainer_email":"",
+   "id":"91d2c0de-75a4-4bb6-b260-bc2946e1be8b",
+   "metadata_created":"2007-04-10T21:19:38",
+   "relationships":[
+
+   ],
+   "metadata_modified":"2011-12-05T11:35:55.419895",
+   "author":"Tim Lebo",
+   "author_email":"lebot@rpi.edu",
+   "download_url":"http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.ttl",
+   "state":"active",
+   "version":"2011-Nov-29",
+   "license_id":"cc-by",
+   "resources":[
+      {
+         "mimetype":"text/turtle",
+         "resource_group_id":"3bb8f6c7-25dc-4533-b4e5-0c84a984638e",
+         "hash":"",
+         "description":"Farmers Markets Geographic Data (United States) Version 2011-Nov-29, Enhancement 1",
+         "format":"text/turtle",
+         "url":"http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.ttl",
+         "cache_url":null,
+         "webstore_url":null,
+         "cache_last_updated":null,
+         "package_id":"91d2c0de-75a4-4bb6-b260-bc2946e1be8b",
+         "mimetype_inner":"text/turtle",
+         "webstore_last_updated":null,
+         "last_modified":"2011-11-29T11:40:00",
+         "position":0,
+         "size":"5772173",
+         "id":"99fce83a-f0c2-4efa-8421-59eac9fc4531",
+         "resource_type":"file",
+         "name":"Farmers Markets Geographic Data (United States) Version 2011-Nov-29, Enhancement 1"
+      },
+      {
+         "mimetype":"",
+         "resource_group_id":"3bb8f6c7-25dc-4533-b4e5-0c84a984638e",
+         "hash":"",
+         "description":"Rensselaer LOGD SPARQL Endpoint",
+         "format":"api/sparql",
+         "url":"http://logd.tw.rpi.edu/sparql",
+         "cache_url":null,
+         "webstore_url":null,
+         "cache_last_updated":null,
+         "package_id":"91d2c0de-75a4-4bb6-b260-bc2946e1be8b",
+         "mimetype_inner":"",
+         "webstore_last_updated":null,
+         "last_modified":null,
+         "position":1,
+         "size":null,
+         "id":"c71c409f-2da1-4ec4-983c-63494963fdb6",
+         "resource_type":"api",
+         "name":"Rensselaer LOGD SPARQL Endpoint"
+      },
+      {
+         "mimetype":"text/turtle",
+         "resource_group_id":"3bb8f6c7-25dc-4533-b4e5-0c84a984638e",
+         "hash":"",
+         "description":"voiD description",
+         "format":"meta/void",
+         "url":"http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.void.ttl",
+         "cache_url":null,
+         "webstore_url":null,
+         "cache_last_updated":null,
+         "package_id":"91d2c0de-75a4-4bb6-b260-bc2946e1be8b",
+         "mimetype_inner":"text/turtle",
+         "webstore_last_updated":null,
+         "last_modified":"2011-11-29T00:00:00",
+         "position":2,
+         "size":"183655",
+         "id":"8b29ea8f-c971-4c0a-a4bf-ae91d68f31bf",
+         "resource_type":"file",
+         "name":"voiD description"
+      },
+      {
+         "mimetype":"text/turtle",
+         "resource_group_id":"3bb8f6c7-25dc-4533-b4e5-0c84a984638e",
+         "hash":"",
+         "description":"RDF Schema",
+         "format":"meta/rdf-schema",
+         "url":"http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.void.ttl",
+         "cache_url":null,
+         "webstore_url":null,
+         "cache_last_updated":null,
+         "package_id":"91d2c0de-75a4-4bb6-b260-bc2946e1be8b",
+         "mimetype_inner":"text/turtle",
+         "webstore_last_updated":null,
+         "last_modified":"2011-11-29T00:00:00",
+         "position":3,
+         "size":"183655",
+         "id":"86d4c0d1-2418-4bae-80b3-d9bccd3337e4",
+         "resource_type":"file",
+         "name":"RDF Schema"
+      },
+      {
+         "mimetype":"text/turtle",
+         "resource_group_id":"3bb8f6c7-25dc-4533-b4e5-0c84a984638e",
+         "hash":"",
+         "description":"Turtle example link",
+         "format":"example/turtle",
+         "url":"http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.e1.sample.ttl",
+         "cache_url":null,
+         "webstore_url":null,
+         "cache_last_updated":null,
+         "package_id":"91d2c0de-75a4-4bb6-b260-bc2946e1be8b",
+         "mimetype_inner":"text/turtle",
+         "webstore_last_updated":null,
+         "last_modified":"2011-11-29T00:00:00",
+         "position":4,
+         "size":"183655",
+         "id":"c655d560-e174-474c-bd18-3a36ff9869e0",
+         "resource_type":"file",
+         "name":"Turtle example link"
+      }
+   ],
+   "tags":[
+      "format-con",
+      "format-conversion",
+      "format-dc",
+      "format-ov",
+      "format-owl",
+      "format-void",
+      "format-wgs",
+      "geographic",
+      "lod",
+      "no-deref-vocab",
+      "provenance-metadata",
+      "published-by-third-party",
+      "vocab-mappings"
+   ],
+   "groups":[
+      "lodcloud",
+      "datafaqs"
+   ],
+   "name":"farmers-markets-geographic-data-united-states",
+   "license":"OKD Compliant::Creative Commons Attribution",
+   "notes_rendered":"<p>Longitude and latitude, state, address, name, and zip code of Farmers Markets in the United States, converted to RDF format.\n</p>\n<p>References <a href=\"http://logd.tw.rpi.edu/sparql.php?query-option=text&amp;query=PREFIX+owl%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fexternal%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F4383%2Fversion%2F2011-Nov-29%3E++%7B%0D%0A++++%3Flocal+owl%3AsameAs+%3Fexternal%0D%0A++%7D%0D%0A%7D%0D%0Aorder+by+%3Fexternal&amp;service-uri=&amp;output=html&amp;callback=&amp;tqx=&amp;tp=\">154 URIs</a> in DBPedia, GovTrack, and Geonames.\n</p>\n<p><a href=\"http://logd.tw.rpi.edu/sparql.php?query-option=text&amp;query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0APREFIX+ds4383_vocab%3A+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F4383%2Fvocab%2F%3E%0D%0ASELECT+distinct+%3Fmarket%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F4383%2Fversion%2F2011-Nov-29%3E+%7B%0D%0A++++%3Fmarket+a+ds4383_vocab%3AFarmersMarket+%0D%0A++%7D%0D%0A%7Dorder+by+%3Fmarket&amp;service-uri=&amp;output=html&amp;callback=&amp;tqx=&amp;tp=\">7,223 farmers market URIs</a> dereference to RDF/XML (e.g., see <a href=\"http://validator.linkeddata.org/vapour?vocabUri=http%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F4383%2Fversion%2F2011-Nov-29%2FfarmersMarket_1019&amp;classUri=http%3A%2F%2F&amp;propertyUri=http%3A%2F%2F&amp;instanceUri=http%3A%2F%2F&amp;defaultResponse=dontmind&amp;userAgent=vapour.sourceforge.net\">vapour report</a> for <a href=\"http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29/farmersMarket_1019\">farmersMarket_1019</a>).\n</p>",
+   "url":"http://explore.data.gov/Agriculture/Farmers-Markets-Geographic-Data/wfna-38ey",
+   "ckan_url":"http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states",
+   "notes":"Longitude and latitude, state, address, name, and zip code of Farmers Markets in the United States, converted to RDF format.\r\n\r\nReferences [154 URIs](http://logd.tw.rpi.edu/sparql.php?query-option=text&query=PREFIX+owl%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fexternal%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F4383%2Fversion%2F2011-Nov-29%3E++%7B%0D%0A++++%3Flocal+owl%3AsameAs+%3Fexternal%0D%0A++%7D%0D%0A%7D%0D%0Aorder+by+%3Fexternal&service-uri=&output=html&callback=&tqx=&tp=) in DBPedia, GovTrack, and Geonames.\r\n\r\n[7,223 farmers market URIs](http://logd.tw.rpi.edu/sparql.php?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0APREFIX+ds4383_vocab%3A+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F4383%2Fvocab%2F%3E%0D%0ASELECT+distinct+%3Fmarket%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F4383%2Fversion%2F2011-Nov-29%3E+%7B%0D%0A++++%3Fmarket+a+ds4383_vocab%3AFarmersMarket+%0D%0A++%7D%0D%0A%7Dorder+by+%3Fmarket&service-uri=&output=html&callback=&tqx=&tp=) dereference to RDF/XML (e.g., see [vapour report](http://validator.linkeddata.org/vapour?vocabUri=http%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F4383%2Fversion%2F2011-Nov-29%2FfarmersMarket_1019&classUri=http%3A%2F%2F&propertyUri=http%3A%2F%2F&instanceUri=http%3A%2F%2F&defaultResponse=dontmind&userAgent=vapour.sourceforge.net) for [farmersMarket_1019](http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29/farmersMarket_1019)).",
+   "title":"Farmers Markets Geographic Data (United States)",
+   "ratings_average":null,
+   "extras":{
+      "links:govtrack":"52",
+      "triples":"130005",
+      "namespace":"http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29/",
+      "links:geonames-semantic-web":"50",
+      "shortname":"Farmers Markets (US)",
+      "links:dbpedia":"52",
+      "sparql_graph_name":"http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29"
+   },
+   "ratings_count":0,
+   "revision_id":"9c2545b8-ebf1-42bf-ac92-633ff5ceba3f"
+}
+```
+
+'''Q:''' List all datasets in a group?
 
 Group's web page has its id in its URL:
 http://thedatahub.org/group/datafaqs
@@ -127,8 +290,6 @@ returns
    "name":"datafaqs"
 }
 ```
-
-List all datasets in a group?
 
 ### An overview hypermap
 
