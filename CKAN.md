@@ -308,9 +308,52 @@ returns
 
 **Q:** Add a tag to a dataset?
 
-To modify a dataset listing, you need an API key, which is listed in your user home page after you log in to CKAN.
+For example, tag http://thedatahub.org/dataset/white-house-visitor-access-records with "no-deref-vocab"
+
+To modify a dataset listing, you need an API key, which is listed in your user home page after you log in to CKAN. For POST operations, the API key must be the value of an `Authorization` request header.
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/your-api-key-is.png" alt="screenshot: logging into CKAN shows you your API key"/>
 
-Tag http://thedatahub.org/dataset/white-house-visitor-access-records with "no-deref-vocab"
+The example from the [CKAN tutorial](http://wiki.ckan.org/Using_the_API):
+```
+$ curl http://test.ckan.net/api/rest/package/test -d '{"name":"test", "title":"Changed Test package"}' -H "Authorization:your-api-key"
+```
 
+We need to write the *entire* record, not a specific attribute. So we need to GET the whole thing, tweak it, then POST it back. Let's fall down to the command line.
+
+```
+curl -O http://thedatahub.org/api/rest/package/white-house-visitor-access-records
+```
+
+```
+{   "maintainer":"",   "maintainer_email":"",   "id":"e59f5df0-05b4-40e5-99b1-f801c15e6e93",   "metadata_created":"2007-04-10T21:19:38",   "relationships":[   ],
+   "metadata_modified":"2011-11-29T14:02:44.873726",
+   "author":"",
+   "author_email":"",
+   "state":"active",
+   "version":"",
+   "license_id":"",
+   "resources":[
+
+   ],
+   "tags":[
+
+   ],
+...
+```
+
+tweak it to say:
+
+```
+   "tags":[
+      "no-deref-vocab"
+   ],
+...
+```
+
+Send it back up :
+
+```
+$ curl http://thedatahub.org/api/rest/package/white-house-visitor-access-records -d @white-house-visitor-access-records -H "Authorization:Aa8...Bb2"
+"Access denied" :-(
+```
