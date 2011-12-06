@@ -91,7 +91,7 @@ After you validate to level three, cygri or Anja need to add it to the lodcloud 
 
 Going through the effort to list a dataset in CKAN has several advantages.
 
-* It provides a framework to maintain and publish information about your dataset, translating to less work for you.
+* CKAN provides a framework to maintain and publish information about your dataset, translating to less work for you.
 * Your dataset can be discovered by those looking at CKAN
 * Your dataset can be listed in the lodcloud group, and thus become part of [The Diagram](http://richard.cyganiak.de/2007/10/lod/)
 
