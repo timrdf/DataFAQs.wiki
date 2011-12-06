@@ -363,3 +363,5 @@ also denied:
 ```
 curl http://thedatahub.org/api/rest/package/white-house-visitor-access-records --data-urlencode @white-house-visitor-access-records -H "Authorization:Aa8...Bb2"
 ```
+
+http://test.ckan.net/dataset/9f825e18-0e0c-40f6-8895-b5392c1ac18a
