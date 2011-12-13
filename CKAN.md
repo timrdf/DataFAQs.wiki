@@ -51,19 +51,7 @@ When providing a *Link to URL*, the following metadata is requested:
 
 The same metadata is requested when submitting a *Link to API*; though, most fields do not suit.
 
-### Automatically publish dataset on CKAN
-
-There are full bunch of APIs available to access CKAN datahub with your program and they are all on RESTful request basically. The link to the description of the APIs are here http://wiki.ckan.org/API . The API clients available are PHP, Javascript, Python, Perl and command-line. 
-
-Here is the javascript version tutorials on reading and writing data on CKAN. 
-
-http://wiki.ckan.org/Using_the_API_with_Javascript
-
-And the Python API :
-
-http://pypi.python.org/pypi/ckanclient
-
-### Characteristics of dataset on CKAN
+### Characteristics of datasets on CKAN
 
 * Metadata
 
@@ -367,3 +355,7 @@ curl http://thedatahub.org/api/rest/package/white-house-visitor-access-records -
 ```
 
 http://test.ckan.net/dataset/9f825e18-0e0c-40f6-8895-b5392c1ac18a
+
+### Automatically publish dataset on CKAN
+
+Now that we've covered how to use the core CKAN REST API to access and modify what we manually added, we can add the [python API](http://pypi.python.org/pypi/ckanclient) to do the same operations with a little more ease in Python. Although there are [CKAN APIs](http://wiki.ckan.org/API) for PHP, [Javascript](http://wiki.ckan.org/Using_the_API_with_Javascript), Python, Perl and command-line, we focus here on Python because we are headed to making SADI services in Python. Each language-specific API provides a wrapper to the foundational REST API calls.
