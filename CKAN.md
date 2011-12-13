@@ -363,3 +363,9 @@ http://test.ckan.net/dataset/9f825e18-0e0c-40f6-8895-b5392c1ac18a
 Now that we've covered how to use the core CKAN REST API to access and modify the metadata that we added manually, we can see how the [python API](http://pypi.python.org/pypi/ckanclient) can be used to perform the same operations. Although there are [CKAN APIs](http://wiki.ckan.org/API) for PHP, [Javascript](http://wiki.ckan.org/Using_the_API_with_Javascript), Python, Perl and command-line, we focus here on Python because we are headed to making SADI services in Python. Each language-specific API provides a wrapper to the foundational REST API calls.
 
 As an example, we'll tag e59f5df0-05b4-40e5-99b1-f801c15e6e93 / white-house-visitor-access-records with 'government' using CKAN's Python api.
+
+First, we need to install the [CKAN Python API](http://pypi.python.org/pypi/ckanclient#downloads):
+
+```
+sudo easy_install http://pypi.python.org/packages/source/c/ckanclient/ckanclient-0.9.tar.gz#md5=cb6d09eb2e60a01bce60c82c6c3a0c85
+```
