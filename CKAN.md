@@ -298,6 +298,8 @@ returns
 
 For example, tag http://thedatahub.org/dataset/white-house-visitor-access-records with "no-deref-vocab"
 
+(the steps here work when changing "package" to "dataset" and using request header `X-CKAN-API-Key` instead of `Authorization`).
+
 To modify a dataset listing, you need an API key, which is listed in your user home page after you log in to CKAN. For POST operations, the API key must be the value of an `Authorization` request header.
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/your-api-key-is.png" alt="screenshot: logging into CKAN shows you your API key"/>
