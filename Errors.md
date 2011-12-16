@@ -16,7 +16,7 @@ sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.3-py2.6.egg
 ```
 
 
-### ckan python client not installed
+### CKAN python client not installed
 
 ```
 $ python tag-dataset.rpy 
