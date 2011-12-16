@@ -116,6 +116,8 @@ will return owl:sameAs triples to instances from a [query against LOGD's SPARQL 
 <http://www.rdfabout.com/rdf/usgov/geo/us/PA> .
 ```
 
+[[Sample FAqT deployment]] describes how to deploy this service using twistd.
+
 ### Other example python SADI services
 
 Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
