@@ -386,3 +386,10 @@ class TagCKANDataset(sadi.Service):
 ```
 
 Service will be available at: <http://localhost:9090/TagCKANDataset>
+
+Dumb down Turtle to RDF/XML to avoid bad python turtle parsers, and HTTP POST the RDF to the service:
+
+```
+$ rapper -g -o rdfxml sample-inputs/congresspeople-tagged-government.ttl > b.rdf
+$ curl -H "Content-Type: application/rdf+xml" -d @b.rdf http://localhost:9090/TagCKANDataset
+```
