@@ -61,3 +61,11 @@ http://sparql.tw.rpi.edu/services/datafaqs/contextual-inverse-functional/context
 curl -LO https://raw.github.com/timrdf/DataFAQs/master/services/sadi/contextual-inverse-functional/sample-inputs/myPa.ttl
 curl -H "Content-Type: text/turtle" -d @myPa.ttl http://sparql.tw.rpi.edu/services/datafaqs/contextual-inverse-functional/contextual-inverse-functional
 ```
+
+**Step 5:** Restart twisted
+
+```
+$ sudo kill -9 `cat /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/twistd.pid`
+$ cd /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/
+$ twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
+```
