@@ -2,7 +2,7 @@ When [developing an example SADI service](SADI Semantic Web Services framework) 
 
 As an example, we'll show how we deployed [services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy) on one of [TWC](http://tw.rpi.edu/)'s machines, http://sparql.tw.rpi.edu.
 
-Step 1: First, we'll get DataFAQs' source code, putting it in `/opt`:
+**Step 1**: First, we'll get DataFAQs' source code, putting it in `/opt`:
 
 ```
 cd /opt
@@ -29,7 +29,7 @@ i = internet.TCPServer(8080, site)
 i.setServiceParent(sc)
 ```
 
-Step 2: The above configuration is used to start Twisted like this:
+**Step 2**: The above configuration is used to start Twisted like this:
 
 ```
 twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
@@ -42,7 +42,7 @@ which exposes the following local script onto the web at the following URL:
                            http://sparql.tw.rpi.edu/services/frbr/frbrget
 ```
 
-Step 3: Until we can setup on our own, we'll save some time and deploy within that by linking our directory of services into the one Twisted is already looking for:
+**Step 3**: Until we can setup on our own, we'll save some time and deploy within that by linking our directory of services into the one Twisted is already looking for:
 
 ```
 sudo ln -s /opt/DataFAQs/services/sadi/ /twc-lobd/twc-lobd-read-only/twc-lobd/services/sadi/services/datafaqs
