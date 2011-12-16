@@ -116,11 +116,14 @@ will return owl:sameAs triples to instances from a [query against LOGD's SPARQL 
 <http://www.rdfabout.com/rdf/usgov/geo/us/PA> .
 ```
 
-### Other example SADI services
+### Other example python SADI services
 
 Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
 
 http://sadiframework.org/registry/ allows others to submit SADI service URIs, whose descriptions are available from a [SPARQL endpoint](http://sadiframework.org/registry/sparql/). These are listed under the [Resources](http://sadiframework.org/content/links-and-docs/) tab of their homepage.
+
+### SADI using Java
+
 
 ### What's next?
 
