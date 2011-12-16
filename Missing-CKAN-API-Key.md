@@ -1,7 +1,7 @@
-[[CKAN]] requires an API key to register and modify dataset listings. DataFAQs SADI services access this key from the environment variable `DATAFAQS_CKAN_API_KEY`, which can be set by:
+[[CKAN]] requires an API key to register and modify dataset listings. DataFAQs SADI services access this key from the environment variable `X-CKAN-API-Key`, which can be set by:
 
 ```
-export DATAFAQS_CKAN_API_KEY="YOUR API KEY"
+export X-CKAN-API-Key="YOUR API KEY"
 ```
 
 For more on CKAN API keys, see their pages:
