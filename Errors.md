@@ -32,3 +32,38 @@ See CKAN for the command to install CKAN's python client:
 ```
 sudo easy_install http://pypi.python.org/packages/source/c/ckanclient/ckanclient-0.9.tar.gz#md5=cb6d09eb2e60a01bce60c82c6c3a0c85
 ```
+
+```
+*/*
+*/*
+text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+application/x-www-form-urlencoded
+Traceback (most recent call last):
+  File "/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/web/http.py", line 1402, in rawDataReceived
+    self._finishRequestBody(data[self.length:])
+  File "/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/web/http.py", line 1337, in _finishRequestBody
+    self.allContentReceived()
+  File "/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/web/http.py", line 1391, in allContentReceived
+    req.requestReceived(command, path, version)
+  File "/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/web/http.py", line 714, in requestReceived
+    self.process()
+--- <exception caught here> ---
+  File "/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/web/server.py", line 150, in process
+    self.render(resrc)
+  File "/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/web/server.py", line 157, in render
+    body = resrc.render(self)
+  File "/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/web/resource.py", line 190, in render
+    return m(request)
+  File "/Library/Python/2.6/site-packages/sadi-0.1.3-py2.6.egg/sadi/sadi.py", line 257, in render_POST
+    graph = self.processGraph(content, request.getHeader("Content-Type"))
+  File "/Library/Python/2.6/site-packages/sadi-0.1.3-py2.6.egg/sadi/sadi.py", line 203, in processGraph
+    self.deserialize(inputStore.reader.graph, content, type)
+  File "/Library/Python/2.6/site-packages/sadi-0.1.3-py2.6.egg/sadi/sadi.py", line 127, in deserialize
+    format = self.getFormat(mimetype)
+  File "/Library/Python/2.6/site-packages/sadi-0.1.3-py2.6.egg/sadi/sadi.py", line 119, in getFormat
+    if type != None: return [type,self.contentTypes[type]]
+exceptions.KeyError: ''
+```
