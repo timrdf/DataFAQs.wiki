@@ -385,4 +385,4 @@ class TagCKANDataset(sadi.Service):
     name                   = 'TagCKANDataset'
 ```
 
-Service will be available at: http://localhost:9090/TagCKANDataset
+Service will be available at: <http://localhost:9090/TagCKANDataset>
