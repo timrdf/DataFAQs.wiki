@@ -404,3 +404,11 @@ Returns:
     dcterms:modified "2011-12-16T17:19:26.635183";
     rdfs:seeAlso <http://thedatahub.org/dataset/f4c2a8bb-6580-4919-98aa-617feb766b6c> .
 ```
+
+Useful regex b/c dcterms:identifier are uuids AND pretty names (for same thing):
+
+```
+    def is_id(self, id_string):
+        '''Tells the client if the string looks like an id or not'''
+        return bool(re.match('^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$', id_string))
+```
