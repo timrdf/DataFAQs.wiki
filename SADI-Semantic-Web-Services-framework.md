@@ -124,6 +124,8 @@ http://sadiframework.org/registry/ allows others to submit SADI service URIs, wh
 
 ### SADI using Java
 
+Tutorial for setting up sadi service on based on java:
+http://code.google.com/p/sadi/wiki/BuildingServicesInJava
 
 ### What's next?
 
