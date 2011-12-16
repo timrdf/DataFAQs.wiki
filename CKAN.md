@@ -393,3 +393,14 @@ Dumb down Turtle to RDF/XML to avoid bad python turtle parsers, and HTTP POST th
 $ rapper -g -o rdfxml sample-inputs/congresspeople-tagged-government.ttl > b.rdf
 $ curl -H "Content-Type: application/rdf+xml" -d @b.rdf http://localhost:9090/TagCKANDataset
 ```
+
+Returns:
+
+```
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://thedatahub.org/dataset/congresspeople> a <http://purl.org/twc/vocab/datafaqs#ModifiedCKANDataset>;
+    dcterms:modified "2011-12-16T17:19:26.635183";
+    rdfs:seeAlso <http://thedatahub.org/dataset/f4c2a8bb-6580-4919-98aa-617feb766b6c> .
+```
