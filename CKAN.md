@@ -369,3 +369,5 @@ First, we need to install the [CKAN Python API](http://pypi.python.org/pypi/ckan
 ```
 sudo easy_install http://pypi.python.org/packages/source/c/ckanclient/ckanclient-0.9.tar.gz#md5=cb6d09eb2e60a01bce60c82c6c3a0c85
 ```
+
+A SADI service to accept RDF-encoded tags and void, and submits it to CKAN: https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/tag-dataset.rpy
