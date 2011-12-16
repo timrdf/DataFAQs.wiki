@@ -371,3 +371,14 @@ sudo easy_install http://pypi.python.org/packages/source/c/ckanclient/ckanclient
 ```
 
 A SADI service to accept RDF-encoded tags and void, and submits it to CKAN: https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/tag-dataset.rpy
+
+```
+export X-CKAN-API-Key="YOUR API KEY"
+python tag-dataset.rpy
+```
+
+```
+class TagCKANDataset(sadi.Service):
+...
+    name                   = 'TagCKANDataset'
+```
