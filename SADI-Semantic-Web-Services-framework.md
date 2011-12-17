@@ -12,7 +12,7 @@ The following technologies are stacked together to create your sadi.py service:
 
 ### sadi.py
 
-[Jim McCusker](http://tw.rpi.edu/instances/JamesMcCusker) contributed a python implementation to the [SADI code base](http://code.google.com/p/sadi/source/checkout), adding a third language to the two that already exist (Java and Perl).
+[Jim McCusker](http://tw.rpi.edu/instances/JamesMcCusker) contributed a [python implementation](http://code.google.com/p/sadi/source/browse/trunk/python/sadi.python/sadi/sadi.py) to the [SADI code base](http://code.google.com/p/sadi/source/checkout), adding a third language to the two that already exist (Java and Perl).
 
 The following command will add Jim McCusker's sadi.py into your Python installation (but make sure you reference the latest egg, listed [here](http://code.google.com/p/sadi/downloads/list)):
 
