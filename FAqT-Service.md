@@ -1,3 +1,5 @@
+A SADI service that evaluates a given dataset and provides RDF-encoded report using [[FAqT Vocabulary]]
+
 ### Test ports
 
 * 9090 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
