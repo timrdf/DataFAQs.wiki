@@ -202,3 +202,7 @@ curl -d @post-me.ttl.rdf http://localhost:9090/HomologeneClusterConsistency
 ```
 
 http://localhost:9090/HomologeneClusterConsistency
+
+### Issues 
+
+* http://groups.google.com/group/sadi-dev/browse_thread/thread/decbd1e3853b22cc
