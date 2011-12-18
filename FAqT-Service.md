@@ -1,4 +1,4 @@
-A SADI service that evaluates a given dataset and provides RDF-encoded report using [[FAqT Vocabulary]]
+A [SADI](SADI Semantic Web Services framework) service that evaluates a given dataset and provides RDF-encoded report using [[FAqT Vocabulary]]
 
 ### Test ports
 
