@@ -69,3 +69,8 @@ $ sudo kill -9 `cat /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/twistd.p
 $ cd /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/
 $ twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
 ```
+
+### Deployed services
+
+* http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples
+* http://sparql.tw.rpi.edu/services/datafaqs/faqt/internet-domain
