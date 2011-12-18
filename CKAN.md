@@ -372,26 +372,34 @@ sudo easy_install http://pypi.python.org/packages/source/c/ckanclient/ckanclient
 
 ### A SADI service to submit to CKAN
 
-A SADI service to accept RDF-encoded tags and void, and submits it to CKAN: https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/tag-dataset.rpy
+A SADI service to accept RDF-encoded tags and VoID, and submits it to CKAN: https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
 
 ```
 export X-CKAN-API-Key="YOUR API KEY"
-python tag-dataset.rpy
+python add-metadata.rpy
 ```
 
 ```
 class TagCKANDataset(sadi.Service):
 ...
-    name                   = 'TagCKANDataset'
+    name                   = 'add-metadata'
+...
+        # Instantiate the CKAN client.
+        # http://docs.python.org/library/configparser.html (could use this technique)
+        key = os.environ['X_CKAN_API_Key']
+        if len(key) <= 1:
+            print 'ERROR: https://github.com/timrdf/DataFAQs/wiki/Missing-CKAN-API-Key'
+            sys.exit(1)
+        self.ckan = ckanclient.CkanClient(api_key=key)
 ```
 
-Service will be available at: <http://localhost:9090/TagCKANDataset>
+Service will be available at: <http://localhost:9090/add-metadata>
 
 Dumb down Turtle to RDF/XML to avoid bad python turtle parsers, and HTTP POST the RDF to the service:
 
 ```
 $ rapper -g -o rdfxml sample-inputs/congresspeople-tagged-government.ttl > b.rdf
-$ curl -H "Content-Type: application/rdf+xml" -d @b.rdf http://localhost:9090/TagCKANDataset
+$ curl -H "Content-Type: application/rdf+xml" -d @b.rdf http://localhost:9090/add-metadata
 ```
 
 Returns:
