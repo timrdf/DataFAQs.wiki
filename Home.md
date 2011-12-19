@@ -9,6 +9,6 @@ To realize its value, Linked Data must be _used_. But how _good_ is any part of 
 * Validation tools
 * [[SADI Semantic Web Services framework]]
 * [[Sample FAqT deployment]]
-* [[FAqT Service]] and [vocabulary](FAqT Vocabulary)
+* [[FAqT Service]] and [vocabulary](FAqT-Vocabulary)
 
 <center><img src="https://github.com/timrdf/DataFAQs/raw/master/doc/DataFAQs-framework.png" alt="DataFAQs framework illustration" width="80%"/></center>
