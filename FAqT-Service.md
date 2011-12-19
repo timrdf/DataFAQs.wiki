@@ -11,3 +11,10 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
 * 9096 instances-are-explicitly-typed.rpy
 * 9097 instances-are-typed-by-domain-and-range.rpy
 * 9098 by-ckan-group.rpy
+
+invoke with either of:
+
+```
+curl -H "Content-Type: text/turtle"         -d @my.ttl http://localhost:9090/add-metadata
+curl -H "Content-Type: application/rdf+xml" -d @my.rdf http://localhost:9090/add-metadata
+```
