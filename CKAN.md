@@ -420,3 +420,26 @@ Useful regex b/c dcterms:identifier are uuids AND pretty names (for same thing):
         '''Tells the client if the string looks like an id or not'''
         return bool(re.match('^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$', id_string))
 ```
+
+### Extending sadi.py with ckan
+
+I'd like to extend sadi.py to ckan-sadi.py that includes the ckan object and has a constructor:
+
+```
+   def __init__(self):
+       sadi.Service.__init__(self)
+
+       # Instantiate the CKAN client.
+       # http://docs.python.org/library/configparser.html (could use this technique)
+       key = os.environ['X_CKAN_API_Key']
+       if len(key) <= 1:
+           print 'ERROR: https://github.com/timrdf/DataFAQs/wiki/Missing-CKAN-API-Key'
+           sys.exit(1)
+       self.ckan = ckanclient.CkanClient(api_key=key)
+```
+
+Are these services all in a common directory? You can include that code in the same directory as your services (ckan-sadi.py or ckan.py) and do:
+
+from ckan-sadi import *
+
+Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and extend that class as you show below, then have your classes extend that one.
