@@ -74,3 +74,7 @@ $ twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
 
 * http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples
 * http://sparql.tw.rpi.edu/services/datafaqs/faqt/internet-domain
+
+### SADI service registry
+
+Once deployed, the services can be registered at http://sadiframework.org/registry/register/, which are listed at http://sadiframework.org/registry/services.
