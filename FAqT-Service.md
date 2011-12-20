@@ -13,6 +13,7 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
 * 9098 by-ckan-group.rpy
 * 9099 with-preferred-uri-and-ckan-meta-void.rpy
 * 9100 vocabulary-resolves-to-description.rpy
+* 9101 via-sparql-query.rpy
 
 invoke with either of:
 
