@@ -8,3 +8,7 @@ For more on CKAN API keys, see their pages:
 
 * http://wiki.ckan.org/Using_the_API#Setup
 * http://docs.ckan.org/en/latest/api.html#api-keys
+
+### Alternative designs
+
+* Could use http://docs.python.org/library/configparser.html
