@@ -12,6 +12,7 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
 * 9097 instances-are-typed-by-domain-and-range.rpy
 * 9098 by-ckan-group.rpy
 * 9099 with-preferred-uri-and-ckan-meta-void.rpy
+* 9100 vocabulary-resolves-to-description.rpy
 
 invoke with either of:
 
