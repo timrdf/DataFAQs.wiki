@@ -83,7 +83,7 @@ exceptions.KeyError: ''
 **DISTINCT does not work in RDFLIB in Python?**
 ```
 predicate_counter = 0
-        for row in temp_graph.query('SELECT DISTINCT ?p WHERE {?s ?p ?o.} ORDER BY ?p'):
+        for row in temp_graph.query('SELECT ?p WHERE {?s ?p ?o.} ORDER BY ?p'):
             predicate_counter = predicate_counter + 1
         dataset['extras']['number of different predicate'] = predicate_counter
 
