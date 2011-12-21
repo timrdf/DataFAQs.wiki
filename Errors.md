@@ -79,3 +79,20 @@ Traceback (most recent call last):
     if type != None: return [type,self.contentTypes[type]]
 exceptions.KeyError: ''
 ```
+
+**DISTINCT does not work in RDFLIB in Python?**
+```
+predicate_counter = 0
+        for row in temp_graph.query('SELECT DISTINCT ?p WHERE {?s ?p ?o.} ORDER BY ?p'):
+            predicate_counter = predicate_counter + 1
+        dataset['extras']['number of different predicate'] = predicate_counter
+
+```
+returns the same results as :
+```
+predicate_counter = 0
+        for row in temp_graph.query('SELECT DISTINCT ?p WHERE {?s ?p ?o.} ORDER BY ?p'):
+            predicate_counter = predicate_counter + 1
+        dataset['extras']['number of different predicate'] = predicate_counter
+
+```
