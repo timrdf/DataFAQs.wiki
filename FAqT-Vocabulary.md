@@ -43,6 +43,10 @@ http://marl.gi2mo.org/?page_id=1
 
 1) Satisfactory vs. Unsatisfactory
 
+example: redirect loop exists or does not
+
 2) Quantitative Ratio with Subjective Assessment (include BOTH so others can reassess the quantitative)
+
+example: percentage of vocab URIs that resolve to RDF descriptions (72% do, service demands 95% for Satisfactory, but a user's query uses vocab within the 95% so Satisfactory).
 
 3) ?
