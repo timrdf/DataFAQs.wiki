@@ -16,6 +16,7 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
 * 9101 via-sparql-query.rpy [on sparql.tw](http://sparql.tw.rpi.edu/services/datafaqs/core/select-evaluators/via-sparql-query)
 * 9102 void-properties.rpy
 * 9103 predicate-counter.rpy
+* 9104 lodcloud/max-1-tag.rpy
 
 invoke with either of:
 
