@@ -38,3 +38,11 @@ http://logd.tw.rpi.edu/lodq
 ### MARL 
 
 http://marl.gi2mo.org/?page_id=1
+
+### Bottom-up requirements
+
+1) Satisfactory vs. Unsatisfactory
+
+2) Quantitative Ratio with Subjective Assessment (include BOTH so others can reassess the quantitative)
+
+3) ?
