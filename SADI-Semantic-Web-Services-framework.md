@@ -17,7 +17,7 @@ The following technologies are stacked together to create your sadi.py service:
 The following command will add Jim McCusker's sadi.py into your Python installation (but make sure you reference the latest egg, listed [here](http://code.google.com/p/sadi/downloads/list)):
 
 ```
-sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.3-py2.6.egg
+sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.4-py2.6.egg
 ```
 
 If you want to build sadi.py yourself, use:
@@ -31,6 +31,20 @@ python setup.py bdist_egg
 Bug Jim on http://code.google.com/p/sadi/issues/list with "sadi.py" problems.
 
 To tell a sadi.py service that you are sending it getting turtle, use HTTP request header "Content-Type" values `text/turtle` ([preferred](http://www.iana.org/assignments/media-types/text/turtle)) `application/x-turtle` (will work)
+
+To check to see what version of sadi.py you have installed:
+
+```
+bash-3.2$ easy_install -n sadi
+Searching for sadi
+Best match: sadi 0.1.2
+Processing sadi-0.1.2-py2.6.egg
+sadi 0.1.2 is already the active version in easy-install.pth
+
+Using /Library/Python/2.6/site-packages/sadi-0.1.2-py2.6.egg
+Processing dependencies for sadi
+Finished processing dependencies for sadi
+```
 
 ### SuRF
 
