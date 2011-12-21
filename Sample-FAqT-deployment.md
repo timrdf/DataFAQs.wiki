@@ -77,11 +77,10 @@ $ twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
 
 ### SADI service registry
 
-Once deployed, services can be registered at http://sadiframework.org/registry/register/. Paste the URI of your deployed service into the text box and press the **... and click here to register it** button. The registry dereferences the service URI to get the SADI description. It also dereferences the input and output class URIs.
-
-Registered services become listed at http://sadiframework.org/registry/services, which queries <http://biordf.net/sparql>'s graph http://sadiframework.org/registry/, e.g.:
+Once deployed, services can be registered at http://sadiframework.org/registry/register/. Paste the URI of your deployed service into the text box and press the **... and click here to register it** button. The registry dereferences the service URI to get its RDF description, dereferences its input and output class URIs, and stores the descriptions into <http://biordf.net/sparql>'s graph `http://sadiframework.org/registry/`. After registering your service, it will be listed at http://sadiframework.org/registry/services. to get the list yourself, use a query such as:
 
 ```
+# query http://biordf.net/sparql endpoint
 SELECT DISTINCT ?service
 FROM <http://sadiframework.org/registry/>
 WHERE {
