@@ -10,6 +10,7 @@ To realize its value, Linked Data must be _used_. But how _good_ is any part of 
 * [[SADI Semantic Web Services framework]]
 * [[FAqT Service]] and [vocabulary](https://github.com/timrdf/DataFAQs/wiki/FAqT-Vocabulary)
 * [[Sample FAqT deployment]]
+* [[FAqT Brick]] of accumulated results
 
 
 <center><img src="https://github.com/timrdf/DataFAQs/raw/master/doc/DataFAQs-framework.png" alt="DataFAQs framework illustration" width="80%"/></center>
