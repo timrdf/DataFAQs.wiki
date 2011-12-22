@@ -26,6 +26,15 @@ curl -H "Content-Type: text/turtle"         -d @my.ttl http://localhost:9090/add
 curl -H "Content-Type: application/rdf+xml" -d @my.rdf http://localhost:9090/add-metadata
 ```
 
+Including the print below can help you identify the URI of the temporary development:
+
+```
+if __name__ == '__main__':
+   port = 9105
+   print 'curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:' + str(port) + '/' + resource.name
+   sadi.publishTwistedService(resource, port=port)
+```
+
 ### See also
 
 * [[Sample FAqT deployment]]
