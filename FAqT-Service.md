@@ -25,3 +25,7 @@ invoke with either of:
 curl -H "Content-Type: text/turtle"         -d @my.ttl http://localhost:9090/add-metadata
 curl -H "Content-Type: application/rdf+xml" -d @my.rdf http://localhost:9090/add-metadata
 ```
+
+### See also
+
+* [[Sample FAqT deployment]]
