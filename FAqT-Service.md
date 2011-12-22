@@ -17,6 +17,7 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
 * 9102 void-properties.rpy
 * 9103 predicate-counter.rpy
 * 9104 lodcloud/max-1-tag.rpy
+* 9105 lodcloud/identity
 
 invoke with either of:
 
