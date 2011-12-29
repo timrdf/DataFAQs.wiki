@@ -1,12 +1,12 @@
 Quality data...
 
+* ... is structured similarly to dataset X using identical vocabulary.
+* ... is structured similarly to dataset X.
+* ... I understand.
 * ... explicitly connects to the data currently portrayed in [visualization X](http://sparql.tw.rpi.edu/services/chsi/).
 * ... explicitly connects to the data that could be portrayed in visualization X.
 * ... explicitly connects to dataset X.
 * ... I find interesting.
-* ... I understand.
-* ... is structured similarly to dataset X using identical vocabulary.
-* ... is structured similarly to dataset X.
 * ... explicitly connects to other datasets. (i.e. **[TBL-5](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum5)**)
 * ... is in RDF that I can retrieve as a dump.
 * ... is in RDF that I can retrieve with dereferencable URIs.
