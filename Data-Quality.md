@@ -11,5 +11,5 @@ Quality data...
 * ... is in RDF. (i.e. **TBL-4**)
 * ... I can retrieve and is machine processable using my own tools. (i.e. **TBL-3**)
 * ... I can retrieve and is machine processable. (i.e. **TBL-2**)
-* ... I may and can retrieve. (i.e. **TBL-1**)
+* ... I may and can retrieve. (i.e. **[TBL-1](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum1)**)
 * ... I may retrieve. (i.e. open)
