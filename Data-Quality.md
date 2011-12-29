@@ -4,12 +4,12 @@ Quality data...
 * ... explicitly connects to the data currently portrayed in [visualization X](http://sparql.tw.rpi.edu/services/chsi/).
 * ... explicitly connects to dataset X.
 * ... I find interesting.
-* ... explicitly connects to other datasets. (i.e. **TBL-5**)
+* ... explicitly connects to other datasets. (i.e. **[TBL-5](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum5)**)
 * ... is in RDF that I can retrieve as a dump.
 * ... is in RDF that I can retrieve with dereferencable URIs.
 * ... is in RDF that I can retrieve.
-* ... is in RDF. (i.e. **TBL-4**)
-* ... I can retrieve and is machine processable using my own tools. (i.e. **TBL-3**)
-* ... I can retrieve and is machine processable. (i.e. **TBL-2**)
+* ... is in RDF. (i.e. **[TBL-4](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum4)**)
+* ... I can retrieve and is machine processable using my own tools. (i.e. **[TBL-3](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum3)**)
+* ... I can retrieve and is machine processable. (i.e. **[TBL-2](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum2)**)
 * ... I may and can retrieve. (i.e. **[TBL-1](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum1)**)
 * ... I may retrieve. (i.e. open)
