@@ -4,7 +4,7 @@ Quality data...
 * ... is structured similarly to dataset X.
 * ... I understand.
 * ... explicitly connects to the data currently portrayed in [visual artifact X](http://sparql.tw.rpi.edu/services/chsi/).
-* ... explicitly connects to the data that could be portrayed in visual artifact X.
+* ... explicitly connects to the data portrayed in visual artifact X.
 * ... explicitly connects to dataset X.
 * ... I find interesting.
 * ... explicitly connects to other datasets. (i.e. **[TBL-5](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum5)**)
