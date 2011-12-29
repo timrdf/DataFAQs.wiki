@@ -3,7 +3,7 @@ Quality data...
 * ... is structured similarly to dataset X using uniform vocabulary.
 * ... is structured similarly to dataset X.
 * ... I understand.
-* ... explicitly connects to the data currently portrayed in [visual artifact X](http://sparql.tw.rpi.edu/services/chsi/). (e.g. A book's two pages, currently visible)
+* ... explicitly connects to the data *currently* portrayed in [visual artifact X](http://sparql.tw.rpi.edu/services/chsi/). (e.g. A book's two pages, currently visible)
 * ... explicitly connects to the data portrayed in visual artifact X. (e.g. An entire book, yet to be opened)
 * ... explicitly connects to dataset X.
 * ... I find interesting.
