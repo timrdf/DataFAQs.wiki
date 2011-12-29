@@ -7,8 +7,8 @@ Quality data...
 * ... is in RDF that I can retrieve as a dump.
 * ... is in RDF that I can retrieve with dereferencable URIs.
 * ... is in RDF that I can retrieve.
-* ... is in RDF. (i.e. TBL-4)
-* ... I can retrieve and is machine processable using my own tools. (i.e. TBL-3)
-* ... I can retrieve and is machine processable. (i.e. TBL-2)
-* ... I may and can retrieve. (i.e. TBL-1)
+* ... is in RDF. (i.e. **TBL-4**)
+* ... I can retrieve and is machine processable using my own tools. (i.e. **TBL-3**)
+* ... I can retrieve and is machine processable. (i.e. **TBL-2**)
+* ... I may and can retrieve. (i.e. **TBL-1**)
 * ... I may retrieve. (i.e. open)
