@@ -220,3 +220,7 @@ http://localhost:9090/HomologeneClusterConsistency
 ### Issues 
 
 * http://groups.google.com/group/sadi-dev/browse_thread/thread/decbd1e3853b22cc
+
+### Comparing SADI to other web services
+
+* http://knoesis.org/library/resource.php?id=750 (from http://lists.w3.org/Archives/Public/public-semweb-lifesci/2012Jan/0001.html)
