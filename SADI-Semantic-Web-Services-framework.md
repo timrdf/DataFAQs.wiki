@@ -191,8 +191,7 @@ Step 6: Invoke the service
 
 
 ```
-curl -d @sample-input-for-PostscriptToPDF.ttl.rdf http://localhost:8080/sadi-servi
-ces/PostscriptToPDF
+curl -d @sample-input-for-PostscriptToPDF.ttl.rdf http://localhost:8080/sadi-services/PostscriptToPDF
 ```
 
 sample-input-for-PostscriptToPDF.ttl.rdf:
