@@ -226,6 +226,15 @@ sample-input-for-PostscriptToPDF.ttl
 .
 ```
 
+The test-service target is worth looking into...
+
+```
+$ mvn ca.wilkinsonlab.sadi:sadi-tester:test-service 
+  -DserviceURL=http://localhost:8080/sadi-services/hello 
+  -Dinput=http://sadiframework.org/test/hello-input.rdf 
+  -Dexpected=http://sadiframework.org/test/hello-output.rdf
+```
+
 ### What's next?
 
 Check out [[Sample FAqT deployment]] to get our finished SADI service on the web so others can use it.
