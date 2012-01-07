@@ -186,7 +186,7 @@ Step 5: Compile and deploy the service
 mvn org.mortbay.jetty:jetty-maven-plugin:run
 ```
 
-Step 6: See service listed at http://localhost:8080/sadi-services/
+Step 6: See service listed at <http://localhost:8080/sadi-services/>
 
 Step 7: Invoke the service
 
