@@ -191,21 +191,8 @@ Step 6: Invoke the service
 
 
 ```
-rapper -g -o rdfxml sample-input-for-PostscriptToPDF.ttl > sample-input-for-PostscriptToPDF.ttl.rdf; 
 curl -d @sample-input-for-PostscriptToPDF.ttl.rdf http://localhost:8080/sadi-servi
 ces/PostscriptToPDF
-```
-
-sample-input-for-PostscriptToPDF.ttl:
-
-```
-@prefix nie: <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#> .
-@prefix vsr: <https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#> .
-
-<http://www.adobetutorialz.com/content_images/AdobeTechnologies/PostScript/manylines.ps> 
-   a vsr:Postscript;
-   nie:mimeType "application/postscript";
-.
 ```
 
 sample-input-for-PostscriptToPDF.ttl.rdf:
@@ -223,6 +210,20 @@ sample-input-for-PostscriptToPDF.ttl.rdf:
     <nie:mimeType>application/postscript</nie:mimeType>
   </rdf:Description>
 </rdf:RDF>
+```
+
+`rapper -g -o rdfxml sample-input-for-PostscriptToPDF.ttl > sample-input-for-PostscriptToPDF.ttl.rdf`
+
+sample-input-for-PostscriptToPDF.ttl 
+
+```
+@prefix nie: <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#> .
+@prefix vsr: <https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#> .
+
+<http://www.adobetutorialz.com/content_images/AdobeTechnologies/PostScript/manylines.ps> 
+   a vsr:Postscript;
+   nie:mimeType "application/postscript";
+.
 ```
 
 ### What's next?
