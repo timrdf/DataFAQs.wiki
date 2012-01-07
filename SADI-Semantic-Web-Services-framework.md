@@ -146,7 +146,7 @@ http://sadiframework.org/registry/ allows others to submit SADI service URIs, wh
 Tutorial for setting up sadi service on based on java:
 http://code.google.com/p/sadi/wiki/BuildingServicesInJava
 
-The following steps use the skeleton to recreate a [VisKO](http://trust.utep.edu/visko/) service that converts postscript to pdf.
+The following steps use the skeleton to recreate a [VisKO](http://trust.utep.edu/visko/) service that converts postscript to pdf. It avoids using Eclipse because the maven run configuration that the SADI folks offer isn't appearing.
 
 Step 1: Grab the skeleton and uncompress it.
 
