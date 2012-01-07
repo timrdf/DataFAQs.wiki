@@ -146,6 +146,82 @@ http://sadiframework.org/registry/ allows others to submit SADI service URIs, wh
 Tutorial for setting up sadi service on based on java:
 http://code.google.com/p/sadi/wiki/BuildingServicesInJava
 
+The following steps use the skeleton to recreate a [VisKO](http://trust.utep.edu/visko/) service that converts postscript to pdf.
+
+Step 1: Grab the skeleton and uncompress it.
+
+Step 2: `cd sadi-services` and create templated Java by running:
+
+```
+mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service       \
+  -DserviceName=PostscriptToPDF                                \
+  -DserviceClass=edu.rpi.tw.test.data.document.PostscriptToPDF \
+  -DinputClass=https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#Postscript \
+  -DoutputClass=https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#PDF       \
+  -DcontactEmail=lebot@school.edu
+```
+
+Step 3: Add implementation to the java file that maven just created.
+
+```
+vi src/main/java/edu/rpi/tw/test/data/document/PostscriptToPDF.java
+```
+
+```
+   @Override
+   public void processInput(Resource input, Resource output)
+   {
+      /* your code goes here
+       * (add properties to output node based on properties of input node...)
+       */
+      Resource newPDF = input.getModel().createResource("http://example.org/newly-created-PDF-from-given-PS.pdf");
+      input.addProperty(Vocab.alternateOf, newPDF);
+   }
+```
+
+Step 4: Compile and deploy the service
+
+```
+mvn org.mortbay.jetty:jetty-maven-plugin:run
+```
+
+Step 5: See service listed at http://localhost:8080/sadi-services/
+
+Step 6: Invoke the service
+
+
+```
+rapper -g -o rdfxml sample-input-for-PostscriptToPDF.ttl > sample-input-for-PostscriptToPDF.ttl.rdf; 
+curl -d @sample-input-for-PostscriptToPDF.ttl.rdf http://localhost:8080/sadi-servi
+ces/PostscriptToPDF
+```
+
+sample-input-for-PostscriptToPDF.ttl:
+
+```
+@prefix nie: <http://www.semanticdesktop.org/ontologies/2007/01/19/nie#> .
+@prefix vsr: <https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#> .
+
+<http://www.adobetutorialz.com/content_images/AdobeTechnologies/PostScript/manylines.ps> 
+   a vsr:Postscript;
+   nie:mimeType "application/postscript";
+.
+```
+
+sample-input-for-PostscriptToPDF.ttl.rdf:
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns:nie="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:vsr="https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#">
+  <rdf:Description rdf:about="http://www.adobetutorialz.com/content_images/AdobeTechnologies/PostScript/manylines.ps">
+    <rdf:type rdf:resource="https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#Postscript"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.adobetutorialz.com/content_images/AdobeTechnologies/PostScript/manylines.ps">
+    <nie:mimeType>application/postscript</nie:mimeType>
+  </rdf:Description>
+</rdf:RDF>
+```
+
 ### What's next?
 
 Check out [[Sample FAqT deployment]] to get our finished SADI service on the web so others can use it.
