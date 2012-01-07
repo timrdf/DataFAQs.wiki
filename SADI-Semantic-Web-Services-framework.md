@@ -311,9 +311,12 @@ http://localhost:9090/HomologeneClusterConsistency
 SADI people don't like using issues to track unresolved "questions". So I need to keep track of the emails here.
 
 Open:
+
+* Building sadi google code repo: http://groups.google.com/group/sadi-dev/browse_thread/thread/7bd734300e5a4419#
 * eclipse generate service mvn: http://groups.google.com/group/sadi-discuss/browse_thread/thread/bd677aba61bbb681
 
 Resolved:
+
 * sparql query not an endpoint: http://groups.google.com/group/sadi-dev/browse_thread/thread/decbd1e3853b22cc
 
 ### Comparing SADI to other web services
