@@ -143,7 +143,7 @@ http://sadiframework.org/registry/ allows others to submit SADI service URIs, wh
 
 ### SADI using Java
 
-The SADI folks offer [a tutorial](http://code.google.com/p/sadi/wiki/BuildingServicesInJava) for setting up sadi service on based on java. It is the best place to star.
+The SADI folks offer [a tutorial](http://code.google.com/p/sadi/wiki/BuildingServicesInJava) for setting up a sadi service on based on java. It is the best place to star.
 
 The following steps use the skeleton to recreate a [VisKO](http://trust.utep.edu/visko/) service that converts postscript to pdf. It avoids using Eclipse because the maven run configuration that the SADI folks offer isn't appearing.
 
@@ -178,15 +178,17 @@ vi src/main/java/edu/rpi/tw/test/data/document/PostscriptToPDF.java
    }
 ```
 
-Step 4: Compile and deploy the service
+Step 4: Make sure any RDF vocabulary you created is resolvable to an RDFS/OWL description.
+
+Step 5: Compile and deploy the service
 
 ```
 mvn org.mortbay.jetty:jetty-maven-plugin:run
 ```
 
-Step 5: See service listed at http://localhost:8080/sadi-services/
+Step 6: See service listed at http://localhost:8080/sadi-services/
 
-Step 6: Invoke the service
+Step 7: Invoke the service
 
 
 ```
