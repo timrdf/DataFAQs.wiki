@@ -143,21 +143,21 @@ http://sadiframework.org/registry/ allows others to submit SADI service URIs, wh
 
 ### SADI using Java
 
-The SADI folks offer [a tutorial](http://code.google.com/p/sadi/wiki/BuildingServicesInJava) for setting up a sadi service on based on java. It is the best place to star.
+The SADI folks offer [a tutorial](http://code.google.com/p/sadi/wiki/BuildingServicesInJava) for setting up a sadi service implemented in Java. It is the best place to start.
 
-The following steps use the skeleton to recreate a [VisKO](http://trust.utep.edu/visko/) service that converts postscript to pdf. It avoids using Eclipse because the maven run configuration that the SADI folks offer isn't appearing.
+The following steps use the skeleton they provide to recreate a [VisKO](http://trust.utep.edu/visko/) service that converts postscript to pdf. The steps avoid using Eclipse because the maven run configuration that the SADI folks offer isn't appearing.
 
-Step 1: Grab the skeleton and uncompress it.
+Step 1: Grab the [skeleton](http://sadi.googlecode.com/files/sadi-service-skeleton-0.1.1.zip) and uncompress it.
 
-Step 2: `cd sadi-services` and create templated Java by running:
+Step 2: `cd sadi-services` and create templated Java by running the following maven command. I reuse class names for service names to keep things straightforward. `serviceClass` is the Java class that will be created (It creates the corresponding directory structure, too). `inputClass` becomes a `@InputClass` Java annotation; `outputClass`, `@OutputClass`; `contactEmail`, `@ContactEmail`, and `serviceName`,  `@Name`.
 
 ```
 mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service       \
-  -DserviceName=PostscriptToPDF                                \
   -DserviceClass=edu.rpi.tw.test.data.document.PostscriptToPDF \
   -DinputClass=https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#Postscript \
   -DoutputClass=https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#PDF       \
-  -DcontactEmail=lebot@school.edu
+  -DcontactEmail=lebot@school.edu \
+  -DserviceName=PostscriptToPDF
 ```
 
 Step 3: Add implementation to the java file that maven just created. At this point, you'll need to know the [Jena API](http://incubator.apache.org/jena/documentation/javadoc/jena/index.html). Hopefully I'll [add Sesame support](http://code.google.com/p/sadi/issues/detail?id=10) soon.
