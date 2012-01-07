@@ -212,7 +212,10 @@ sample-input-for-PostscriptToPDF.ttl.rdf:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
-<rdf:RDF xmlns:nie="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:vsr="https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#">
+<rdf:RDF 
+ xmlns:nie="http://www.semanticdesktop.org/ontologies/2007/01/19/nie#" 
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
+ xmlns:vsr="https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#">
   <rdf:Description rdf:about="http://www.adobetutorialz.com/content_images/AdobeTechnologies/PostScript/manylines.ps">
     <rdf:type rdf:resource="https://raw.github.com/timrdf/vsr/master/ontologies/vsr.ttl.owl#Postscript"/>
   </rdf:Description>
