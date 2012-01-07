@@ -160,7 +160,7 @@ mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service       \
   -DcontactEmail=lebot@school.edu
 ```
 
-Step 3: Add implementation to the java file that maven just created.
+Step 3: Add implementation to the java file that maven just created. At this point, you'll need to know the [Jena API](http://incubator.apache.org/jena/documentation/javadoc/jena/index.html). Hopefully I'll [add Sesame support](http://code.google.com/p/sadi/issues/detail?id=10) soon.
 
 ```
 vi src/main/java/edu/rpi/tw/test/data/document/PostscriptToPDF.java
