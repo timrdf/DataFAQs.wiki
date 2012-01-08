@@ -8,6 +8,10 @@ The [CKAN LOD Validator](http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator
 
 http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation results.
 
+### Others
+
+* http://linkeddata.informatik.hu-berlin.de/uridbg/
+
 ### Other listings
 
 http://pedantic-web.org/tools.html
