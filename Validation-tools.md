@@ -14,4 +14,5 @@ http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation re
 
 ### Other listings
 
-http://pedantic-web.org/tools.html
+* http://pedantic-web.org/tools.html
+* http://www.delicious.com/jonphipps/useful_tool+rdf
