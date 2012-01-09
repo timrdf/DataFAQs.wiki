@@ -11,6 +11,7 @@ http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation re
 ### Others
 
 * http://linkeddata.informatik.hu-berlin.de/uridbg/
+* https://github.com/cgueret/LinkedData-QA
 
 ### Other listings
 
