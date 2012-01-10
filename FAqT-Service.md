@@ -2,9 +2,12 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
 
 ### How to create a FAqT service
 
-* copy the template
-
-
+* copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy)
+* s/TEMPLATE-CLASS-NAME/ with a name for the python class
+* s/TEMPLATE-NAME/ with a name for the service (will become part of its external URI)
+* s/dev_port = 9106/ with a port reserved from below (add a new entry)
+* add any new namespace prefixes that you want to use (e.g. `ns.register(void='http://rdfs.org/ns/void#')`)
+* change the return values of `getInputClass` and `getOutputClass`
 
 ### Test ports
 
