@@ -5,6 +5,7 @@ How will the dataset evaluation service describe its result? The following model
 * Measurement Unit Ontology
 * Linked Open (LODQ) 
 * subjective opinions expressed on the web (MARL)
+* http://labs.mondeca.com/sparqlEndpointsStatus/endpoint/endpoint.html
 
 (TODO: make diagrams for these)
 
