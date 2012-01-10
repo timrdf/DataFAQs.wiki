@@ -9,7 +9,7 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
     * s/dev_port = 9106/ with a port reserved from below (add a new entry)
 * implement it
     * add any new namespace prefixes that you want to use (e.g. `ns.register(sd='http://www.w3.org/ns/sparql-service-description#')`)
-    * change the return values of `getInputClass` and `getOutputClass`
+    * make sure the return values of `getInputClass` and `getOutputClass` reflect your SADI service.
 * test it
     * create sample inputs in `<TEMPLATE-NAME>-materials/sample-inputs/` (e.g. [mondeca.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs-materials/sample-inputs/mondeca.ttl))
 
