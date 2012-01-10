@@ -1,5 +1,11 @@
 A [SADI](SADI Semantic Web Services framework) service that evaluates a given dataset and provides an RDF-encoded report using the [[FAqT Vocabulary]].
 
+### How to create a FAqT service
+
+* copy the template
+
+
+
 ### Test ports
 
 * 9090 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
