@@ -13,6 +13,7 @@ http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation re
 * http://linkeddata.informatik.hu-berlin.de/uridbg/
 * https://github.com/cgueret/LinkedData-QA
 * https://github.com/cgueret/CKAN-network-builder
+* http://labs.mondeca.com/sparqlEndpointsStatus/
 
 ### Other listings
 
