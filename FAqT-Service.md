@@ -11,7 +11,7 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
     * add any new namespace prefixes that you want to use (e.g. `ns.register(void='http://rdfs.org/ns/void#')`)
     * change the return values of `getInputClass` and `getOutputClass`
 * test it
-    * create sample inputs in `<TEMPLATE-NAME>-materials/sample-inputs/` (e.g. [mondeca.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs-materials/sample-inputs/mondeca.ttl)
+    * create sample inputs in `<TEMPLATE-NAME>-materials/sample-inputs/` (e.g. [mondeca.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs-materials/sample-inputs/mondeca.ttl))
 
 ### Test ports
 
