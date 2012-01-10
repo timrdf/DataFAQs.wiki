@@ -313,12 +313,15 @@ SADI people don't like using issues to track unresolved "questions". So I need t
 Open:
 
 * Building sadi google code repo: http://groups.google.com/group/sadi-dev/browse_thread/thread/7bd734300e5a4419#
-* eclipse generate service mvn: http://groups.google.com/group/sadi-discuss/browse_thread/thread/bd677aba61bbb681
 * 502 on long service execution: http://groups.google.com/group/sadi-dev/browse_thread/thread/8cc886675d9e356c
 
 Not critical:
 
 * sparql query not an endpoint: http://groups.google.com/group/sadi-dev/browse_thread/thread/decbd1e3853b22cc
+
+Resolved:
+
+* eclipse generate service mvn: http://groups.google.com/group/sadi-discuss/browse_thread/thread/bd677aba61bbb681
 
 ### Comparing SADI to other web services
 
