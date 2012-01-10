@@ -12,6 +12,8 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
     * make sure the return values of `getInputClass` and `getOutputClass` reflect your SADI service.
 * test it
     * create sample inputs in `<TEMPLATE-NAME>-materials/sample-inputs/` (e.g. [mondeca.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs-materials/sample-inputs/mondeca.ttl))
+    * deploy the service (e.g. `python named-graphs.rpy`)
+    * invoke the service
 
 ### Test ports
 
