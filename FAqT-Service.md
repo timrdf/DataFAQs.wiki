@@ -3,9 +3,9 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
 ### How to create a FAqT service
 
 * choose the path of the service, e.g. [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy).rpy
-* copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) (e.g. to named-graphs.rpy)
-* s/TEMPLATE-CLASS-NAME/ with a name for the python class
-* s/TEMPLATE-NAME/ with a name for the service (will become part of its external URI)
+* copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) (e.g. to named-graphs.rpy) and fill it in
+    * s/TEMPLATE-CLASS-NAME/ with a name for the python class
+    * s/TEMPLATE-NAME/ with a name for the service (will become part of its external URI)
 * implement it
     * s/dev_port = 9106/ with a port reserved from below (add a new entry)
     * add any new namespace prefixes that you want to use (e.g. `ns.register(void='http://rdfs.org/ns/void#')`)
