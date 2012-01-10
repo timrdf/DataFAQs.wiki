@@ -18,7 +18,7 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
 * 9103 predicate-counter.rpy
 * 9104 lodcloud/max-1-tag.rpy
 * 9105 lodcloud/identity
-* 9106 sd-namedgraphs
+* 9106 faqt/sparql-service-description/named-graphs.rpy
 
 invoke with either of:
 
