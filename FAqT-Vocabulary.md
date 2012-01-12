@@ -6,6 +6,8 @@ How will the dataset evaluation service describe its result? The following model
 * Linked Open (LODQ) 
 * subjective opinions expressed on the web (MARL)
 * http://labs.mondeca.com/sparqlEndpointsStatus/endpoint/endpoint.html
+* Bernard Vatant: DQM vocabulary and also to the LOV search engine.
+* http://twitter.com/RubenVerborgh looking for parameters (availability, performance, easy-of-use) to describe the server or actor that generates result sets. any clues?
 
 (TODO: make diagrams for these)
 
