@@ -55,7 +55,7 @@ datafaqs-evaluate.sh
        http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void
 ```
 
-After `datafaqs-evaluate.sh` lists the FAqT Services and dataset URIs, it gathers RDF descriptions of the datasets. It shows the URIs that it requests to accumulate descriptions about each dataset, along with the first line of each response. The accumulated responses will be submitted to each FAqT service, so that they have some basic information to start with when performing their evaluation.
+After `datafaqs-evaluate.sh` lists the FAqT Services and dataset URIs, it gathers RDF descriptions of the datasets. It shows the URIs that it requests to accumulate descriptions about each dataset, along with the first line of each response.
 
 ```
 [INFO] 5 FAqT services will evaluate 3 datasets.
@@ -93,7 +93,7 @@ thedatahub.org/dataset/white-house-visitor-access-records (3/3)
    <?xml version="1.0" encoding="utf-8"?>
 ```
 
-blah
+The accumulated dataset description responses are then submitted to each FAqT service, so that they have some basic information to start with when performing their evaluation.
 
 ```
 [INFO] Submitting CKAN dataset information to FAqT evaluation services.
