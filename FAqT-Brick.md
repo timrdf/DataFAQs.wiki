@@ -14,7 +14,7 @@ cd ~/lebo/Desktop/faqt-brick
 datafaqs-evaluate.sh --help
 ```
 
-`datafaqs-evaluate.sh` is available after [[Installing DataFAQs]] and prints its usage:
+`datafaqs-evaluate.sh` is available after [[Installing DataFAQs]] and prints usage similar to the following:
 
 ```
  usage: datafaqs-evaluate.sh [-n] [--force-epoch | --reuse-epoch <existing-epoch>]
