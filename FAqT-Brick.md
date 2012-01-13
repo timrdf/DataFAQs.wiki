@@ -181,7 +181,26 @@ The following illustrates the process of obtaining a dataset list from CKAN, obt
 
 ### Storing the CKAN dataset descriptions
 
+
+
 *faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl*
+
+### Forcing a new epoch slice
+
+`datafaqs-evaluate.sh` assumes that you wouldn't want more than one epoch per day. If that's not the case, go ahead and `--force-epoch`:
+
+
+
+
+### Removing an epoch's slice
+
+If you want to 
+```
+rm -rf datafaqs.localhost/epochs/2012-01-13/; datafaqs-purge-unlisted-epochs.sh -w
+[INFO] Removing 2012-01-13
+[INFO] Removing 2012-01-13
+...
+```
 
 ```
 faqt-brick/datafaqs.localhost/epochs
