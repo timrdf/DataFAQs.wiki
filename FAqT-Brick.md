@@ -14,7 +14,7 @@ cd ~/lebo/Desktop/faqt-brick
 datafaqs-evaluate.sh --help
 ```
 
-(`DATAFAQS_HOME` must be defined as per [[Installing DataFAQs]])
+`datafaqs-evaluate.sh` is available after [[Installing DataFAQs]] and prints its usage:
 
 ```
  usage: datafaqs-evaluate.sh [-n] [--force-epoch | --reuse-epoch <existing-epoch>]
@@ -23,18 +23,24 @@ datafaqs-evaluate.sh --help
 
             -n: perform dry run (not implemented yet).
 
- --force-epoch: force new epoch; ignore 'once per day' convention.
-
- --reuse-epoch: reapply FAqT evaluation services to datasets in existing epoch. Takes precedence over --force-epoch.
-
        --faqts: override the service-uri and its input (to evaluate with a different set of FAqT evaluation 
 
     --datasets: override the service-uri and its input (to evaluate a different set of datasets).
+
+ --force-epoch: force new epoch; ignore 'once per day' convention.
+
+ --reuse-epoch: reapply FAqT evaluation services to datasets in existing epoch. Takes precedence over --force-epoch.
 ```
 
 ### Creating a slice
 
+Running `datafaqs-evaluate.sh` will create a FAqT brick slice using a default configuration:
+
 ```
+mkdir ~/lebo/Desktop/faqt-brick
+cd ~/lebo/Desktop/faqt-brick
+datafaqs-evaluate.sh
+
 [INFO] Using datafaqs.localhost/epochs/2012-01-13 
 [INFO] Requesting FAqT services from 
        http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
