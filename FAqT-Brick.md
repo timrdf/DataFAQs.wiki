@@ -189,7 +189,17 @@ The following illustrates the process of obtaining a dataset list from CKAN, obt
 
 `datafaqs-evaluate.sh` assumes that you wouldn't want more than one epoch per day. If that's not the case, go ahead and `--force-epoch`:
 
+```
+bash-3.2$ datafaqs-evaluate.sh 
 
+An evaluation epoch has already been initiated today (2012-01-13).
+Start one tomorrow, use --force-epoch to create another one today, or use --help.
+
+bash-3.2$ datafaqs-evaluate.sh --force-epoch
+[INFO] Using datafaqs.localhost/epochs/2012-01-13_17_49_46 
+[INFO] Requesting FAqT services from http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
+...
+```
 
 
 ### Removing an epoch's slice
