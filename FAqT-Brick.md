@@ -188,6 +188,16 @@ faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
     thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
 ```
 
+The contents of `post.ttl` is the union of the files:
+
+```
+faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
+    thedatahub.org/dataset/farmers-markets-geographic-data-united-states/part-*.{ttl,rdf,nt}
+```
+
+`part-0.{ttl,rdf,nt}` is the results of dereferencing the URI, while remaining `part-` files come from other resources such as the VoID file or dereferencing the dataset's [con](http://prefix.cc/con):preferredURIs.
+
+
 ### Storing the FAqT evaluation service results
 
 `__PIVOT_dataset`, `__PIVOT_epoch`
