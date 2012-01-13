@@ -31,8 +31,6 @@ sudo easy_install dist/sadi-0.1.4-py2.6.egg
 
 Bug Jim on http://code.google.com/p/sadi/issues/list with "sadi.py" problems.
 
-To tell a sadi.py service that you are sending it getting turtle, use HTTP request header "Content-Type" values `text/turtle` ([preferred](http://www.iana.org/assignments/media-types/text/turtle)) `application/x-turtle` (will work)
-
 To check to see what version of sadi.py you have installed:
 
 ```
@@ -46,6 +44,8 @@ Using /Library/Python/2.6/site-packages/sadi-0.1.2-py2.6.egg
 Processing dependencies for sadi
 Finished processing dependencies for sadi
 ```
+
+sadi.py services accept turtle when HTTP request header "Content-Type" is `text/turtle` ([preferred](http://www.iana.org/assignments/media-types/text/turtle)) or `application/x-turtle` (will work).
 
 ### SuRF
 
