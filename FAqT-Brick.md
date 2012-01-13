@@ -181,9 +181,11 @@ The following illustrates the process of obtaining a dataset list from CKAN, obt
 
 ### Storing the CKAN dataset descriptions
 
-
-
 *faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl*
+
+### Storing the FAqT evaluation service results
+
+`__PIVOT_dataset`, `__PIVOT_epoch`
 
 ### Forcing a new epoch slice
 
@@ -201,10 +203,10 @@ bash-3.2$ datafaqs-evaluate.sh --force-epoch
 ...
 ```
 
-
 ### Removing an epoch's slice
 
-If you want to 
+If you want to get rid of a epoch, first remove the epoch-specific materials from `datafaqs.localhost/epochs` and use `datafaqs-purge-unlisted-epochs.sh` to take care of the rest:
+
 ```
 rm -rf datafaqs.localhost/epochs/2012-01-13/; datafaqs-purge-unlisted-epochs.sh -w
 [INFO] Removing 2012-01-13
@@ -212,8 +214,4 @@ rm -rf datafaqs.localhost/epochs/2012-01-13/; datafaqs-purge-unlisted-epochs.sh 
 ...
 ```
 
-```
-faqt-brick/datafaqs.localhost/epochs
-```
-
-`__PIVOT_dataset`, `__PIVOT_epoch`
+`datafaqs-purge-unlisted-epochs.sh` walks the rest of the FAqT brick and removes all materials created during epochs that are *not* listed in `datafaqs.localhost/epochs`.
