@@ -241,3 +241,17 @@ bash-3.2$ datafaqs-purge-unlisted-epochs.sh -w
 ```
 
 `datafaqs-purge-unlisted-epochs.sh` walks the rest of the FAqT brick and removes all materials created during epochs that are *not* listed in `datafaqs.localhost/epochs`. The example usage above removes the forced epoch that was created in the `--force-epoch` example earlier.
+
+### Reapplying the FAqT service evaluations within an epoch
+
+The CKAN dataset descriptions that were accumulated in an existing epoch can be reused to reapply the FAqT service evaluations within the same epoch. Because this **replaces** the results within the designated epoch, this should only be done for the latest epoch. The following usage shows that of the two epochs in the FAqT brick, the dataset listing and descriptions from the later one are reused.
+
+```
+ls datafaqs.localhost/epochs/
+2012-01-12		2012-01-13
+
+datafaqs-evaluate.sh --reuse-epoch datafaqs:latest
+[INFO] Using datafaqs.localhost/epochs/2012-01-13  (datafaqs:latest)
+[INFO] Requesting FAqT services from http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
+[INFO] Reusing dataset listing and descriptions from datafaqs.localhost/epochs/2012-01-13
+```
