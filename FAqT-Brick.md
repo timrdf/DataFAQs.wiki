@@ -14,6 +14,22 @@ cd ~/lebo/Desktop/faqt-brick
 datafaqs-evaluate.sh --help
 ```
 
+```
+usage: datafaqs-evaluate.sh [-n] [--force-epoch | --reuse-epoch <existing-epoch>]
+                                 [--faqts    <rdf-file> <service-uri>]
+                                 [--datasets <rdf-file> <service-uri>]
+
+            -n: perform dry run (not implemented yet).
+
+ --force-epoch: force new epoch; ignore 'once per day' convention.
+
+ --reuse-epoch: reapply FAqT evaluation services to datasets in existing epoch. Takes precedence over --force-epoch.
+
+       --faqts: override the service-uri and its input (to evaluate with a different set of FAqT evaluation 
+
+    --datasets: override the service-uri and its input (to evaluate a different set of datasets).
+```
+
 
 ```
 faqt-brick/datafaqs.localhost/epochs
