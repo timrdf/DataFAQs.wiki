@@ -205,13 +205,24 @@ bash-3.2$ datafaqs-evaluate.sh --force-epoch
 
 ### Removing an epoch's slice
 
-If you want to get rid of a epoch, first remove the epoch-specific materials from `datafaqs.localhost/epochs` and use `datafaqs-purge-unlisted-epochs.sh` to take care of the rest:
+If you want to get rid of a nepoch, first remove the epoch-specific materials from `datafaqs.localhost/epochs` and use `datafaqs-purge-unlisted-epochs.sh` to take care of the rest:
 
 ```
-rm -rf datafaqs.localhost/epochs/2012-01-13/; datafaqs-purge-unlisted-epochs.sh -w
-[INFO] Removing 2012-01-13
-[INFO] Removing 2012-01-13
+bash-3.2$ rm -rf datafaqs.localhost/epochs/2012-01-13_17_49_46/
+
+bash-3.2$ datafaqs-purge-unlisted-epochs.sh 
+usage: datafaqs-purge-unlisted-epochs.sh <-n | -w>
+
+  -n: perform dry run; do not modify anything.
+  -w: remove all epochs that are not listed in datafaqs.localhost/epochs/
+
+bash-3.2$ datafaqs-purge-unlisted-epochs.sh -w
+[INFO] Removing 2012-01-13_17_49_46
+[INFO] Removing 2012-01-13_17_49_46
+[INFO] Removing 2012-01-13_17_49_46
+[INFO] Removing 2012-01-13_17_49_46
+[INFO] Removing 2012-01-13_17_49_46
 ...
 ```
 
-`datafaqs-purge-unlisted-epochs.sh` walks the rest of the FAqT brick and removes all materials created during epochs that are *not* listed in `datafaqs.localhost/epochs`.
+`datafaqs-purge-unlisted-epochs.sh` walks the rest of the FAqT brick and removes all materials created during epochs that are *not* listed in `datafaqs.localhost/epochs`. The example usage above removes the forced epoch that was created in the `--force-epoch` example.
