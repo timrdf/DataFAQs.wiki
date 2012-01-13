@@ -174,6 +174,8 @@ The accumulated dataset description responses are then submitted to each FAqT se
 [INFO] 15M of  results
 ```
 
+The following illustrates the process of obtaining dataset list from CKAN, obtaining FAqT evaluation services from SADI registry, obtaining descriptions of the dataset via URI dereference and VoID files, obtaining a description of the FAqT evaluation service, and submitting the dataset description to each FAqT evaluation service to obtain an evaluation described in RDF.
+
 <center>
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch.png" alt="dataset descriptions are collected before giving them to each FAqT service for evaluation" width="800px"/></center>
 
