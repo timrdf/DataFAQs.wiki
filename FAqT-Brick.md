@@ -36,9 +36,12 @@ datafaqs-evaluate.sh --help
 
 ```
 [INFO] Using datafaqs.localhost/epochs/2012-01-13 
-[INFO] Requesting FAqT services from http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
-[INFO] Requesting datasets from http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group
-[INFO] Requesting dataset descriptions from http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void
+[INFO] Requesting FAqT services from 
+       http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
+[INFO] Requesting datasets from 
+       http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group
+[INFO] Requesting dataset descriptions from 
+       http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void
 
 [INFO] 5 FAqT services will evaluate 3 datasets.
 
