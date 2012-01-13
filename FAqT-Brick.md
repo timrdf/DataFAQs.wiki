@@ -6,7 +6,7 @@ A FAqT brick contains the materials created when using [[FAqT Service]]s to anal
 
 ### Directory conventions
 
-root directory must be named "faqt-brick"
+You can choose any location for a FAqT brick directory, and you can have many FAqT bricks for different purposes. The name of a FAqT brick's root directory must be named `faqt-brick`. The core services follow directory conventions rooted on this name.
 
 ```
 faqt-brick/datafaqs.localhost/epochs
