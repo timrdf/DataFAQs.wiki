@@ -32,6 +32,125 @@ datafaqs-evaluate.sh --help
     --datasets: override the service-uri and its input (to evaluate a different set of datasets).
 ```
 
+### Creating a slice
+
+```
+[INFO] Using datafaqs.localhost/epochs/2012-01-13 
+[INFO] Requesting FAqT services from http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
+[INFO] Requesting datasets from http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group
+[INFO] Requesting dataset descriptions from http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void
+
+[INFO] 5 FAqT services will evaluate 3 datasets.
+
+[INFO] FAqT Services:
+
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/predicate-counter
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/redirect-loop
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-properties
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples
+
+[INFO] CKAN Datasets:
+
+[INFO] http://thedatahub.org/dataset/congresspeople
+[INFO] http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
+[INFO] http://thedatahub.org/dataset/white-house-visitor-access-records
+
+
+[INFO] Gathering information about CKAN Datasets, for input to FAqT evaluation services.
+
+thedatahub.org/dataset/congresspeople (1/3)
+   <?xml version="1.0" encoding="utf-8"?>
+   1: http://logd.tw.rpi.edu/source/contactingthecongress/dataset/directory-for-the-112th-congress
+      <?xml version="1.0" encoding="utf-8" ?>
+
+thedatahub.org/dataset/farmers-markets-geographic-data-united-states (2/3)
+   <?xml version="1.0" encoding="utf-8"?>
+   1: http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29
+      <?xml version="1.0" encoding="utf-8" ?>
+   2: http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.void.ttl
+      @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+thedatahub.org/dataset/white-house-visitor-access-records (3/3)
+   <?xml version="1.0" encoding="utf-8"?>
+
+[INFO] Submitting CKAN dataset information to FAqT evaluation services.
+
+[INFO] dataset 1/3, FAqT 1/5 (1/15 total)
+[INFO] http://thedatahub.org/dataset/congresspeople
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/predicate-counter
+[INFO] 32K of  results
+
+[INFO] dataset 1/3, FAqT 2/5 (2/15 total)
+[INFO] http://thedatahub.org/dataset/congresspeople
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-properties
+[INFO] 32K of  results
+
+[INFO] dataset 1/3, FAqT 3/5 (3/15 total)
+[INFO] http://thedatahub.org/dataset/congresspeople
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag
+[INFO] 4.0K of text/turtle results
+
+[INFO] dataset 1/3, FAqT 4/5 (4/15 total)
+[INFO] http://thedatahub.org/dataset/congresspeople
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/redirect-loop
+[INFO] 4.0K of text/turtle results
+
+[INFO] dataset 1/3, FAqT 5/5 (5/15 total)
+[INFO] http://thedatahub.org/dataset/congresspeople
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples
+[INFO] 4.0K of text/turtle results
+
+[INFO] dataset 2/3, FAqT 1/5 (6/15 total)
+[INFO] http://thedatahub.org/dataset/white-house-visitor-access-records
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/redirect-loop
+[INFO] 4.0K of  results
+
+[INFO] dataset 2/3, FAqT 2/5 (7/15 total)
+[INFO] http://thedatahub.org/dataset/white-house-visitor-access-records
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag
+[INFO] 4.0K of  results
+
+[INFO] dataset 2/3, FAqT 3/5 (8/15 total)
+[INFO] http://thedatahub.org/dataset/white-house-visitor-access-records
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/predicate-counter
+[INFO] 4.0K of  results
+
+[INFO] dataset 2/3, FAqT 4/5 (9/15 total)
+[INFO] http://thedatahub.org/dataset/white-house-visitor-access-records
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples
+[INFO] 4.0K of  results
+
+[INFO] dataset 2/3, FAqT 5/5 (10/15 total)
+[INFO] http://thedatahub.org/dataset/white-house-visitor-access-records
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-properties
+[INFO] 4.0K of  results
+
+[INFO] dataset 3/3, FAqT 1/5 (11/15 total)
+[INFO] http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-properties
+[INFO] 15M of  results
+
+[INFO] dataset 3/3, FAqT 2/5 (12/15 total)
+[INFO] http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag
+[INFO] 15M of  results
+
+[INFO] dataset 3/3, FAqT 3/5 (13/15 total)
+[INFO] http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/predicate-counter
+[INFO] 15M of  results
+
+[INFO] dataset 3/3, FAqT 4/5 (14/15 total)
+[INFO] http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/redirect-loop
+[INFO] 15M of  results
+
+[INFO] dataset 3/3, FAqT 5/5 (15/15 total)
+[INFO] http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
+[INFO] http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples
+[INFO] 15M of  results
+```
 
 ```
 faqt-brick/datafaqs.localhost/epochs
