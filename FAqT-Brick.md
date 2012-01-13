@@ -181,7 +181,10 @@ The following illustrates the process of obtaining a dataset list from CKAN, obt
 
 ### Storing the CKAN dataset descriptions
 
-*faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl*
+```
+faqt-brick/datafaqs.localhost/epochs/2012-01-13/
+   __PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
+```
 
 ### Storing the FAqT evaluation service results
 
