@@ -5,7 +5,3 @@ cd /opt
 sudo git clone git://github.com/timrdf/DataFAQs.git
 export DATAFAQS_HOME=/opt/DataFAQs
 ```
-
-```
-
-```
