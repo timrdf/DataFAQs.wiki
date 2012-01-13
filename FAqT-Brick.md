@@ -18,8 +18,8 @@ datafaqs-evaluate.sh --help
 
 ```
  usage: datafaqs-evaluate.sh [-n] [--force-epoch | --reuse-epoch <existing-epoch>]
-                                 [--faqts    <rdf-file> <service-uri>]
-                                 [--datasets <rdf-file> <service-uri>]
+                                  [--faqts    <rdf-file> <service-uri>]
+                                  [--datasets <rdf-file> <service-uri>]
 
             -n: perform dry run (not implemented yet).
 
