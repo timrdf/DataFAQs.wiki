@@ -55,7 +55,7 @@ datafaqs-evaluate.sh
        http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void
 ```
 
-After `datafaqs-evaluate.sh` lists the FAqT Services and dataset URIs, it gathers RDF descriptions of the datasets. It shows the URIs that it requests to accumulate descriptions about each dataset, along with the first line of each response. The accumulated responses will then submitted to the FAqT services, so they have some information to start with when perform their evaluation.
+After `datafaqs-evaluate.sh` lists the FAqT Services and dataset URIs, it gathers RDF descriptions of the datasets. It shows the URIs that it requests to accumulate descriptions about each dataset, along with the first line of each response. The accumulated responses will be submitted to the FAqT services, so that they have some basic information to start with when performing their evaluation.
 
 ```
 [INFO] 5 FAqT services will evaluate 3 datasets.
