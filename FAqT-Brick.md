@@ -11,6 +11,7 @@ You can choose any location for a FAqT brick directory, and you can have many FA
 ```
 mkdir ~/lebo/Desktop/faqt-brick
 cd ~/lebo/Desktop/faqt-brick
+datafaqs-evaluate.sh --help
 ```
 
 
