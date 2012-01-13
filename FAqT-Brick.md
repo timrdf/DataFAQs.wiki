@@ -174,7 +174,7 @@ The accumulated dataset description responses are then submitted to each FAqT se
 [INFO] 15M of  results
 ```
 
-<center.
+<center>
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch.png" alt="dataset descriptions are collected before giving them to each FAqT service for evaluation"/></center>
 
 ```
