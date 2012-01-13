@@ -14,6 +14,8 @@ cd ~/lebo/Desktop/faqt-brick
 datafaqs-evaluate.sh --help
 ```
 
+(`DATAFAQS_HOME` must be defined as per [[Installing DataFAQs]])
+
 ```
  usage: datafaqs-evaluate.sh [-n] [--force-epoch | --reuse-epoch <existing-epoch>]
                                  [--faqts    <rdf-file> <service-uri>]
