@@ -175,7 +175,7 @@ The accumulated dataset description responses are then submitted to each FAqT se
 ```
 
 <center>
-<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch.png" alt="dataset descriptions are collected before giving them to each FAqT service for evaluation" width="500px"/></center>
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch.png" alt="dataset descriptions are collected before giving them to each FAqT service for evaluation" width="800px"/></center>
 
 ```
 faqt-brick/datafaqs.localhost/epochs
