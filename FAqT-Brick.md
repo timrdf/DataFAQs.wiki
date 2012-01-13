@@ -205,7 +205,7 @@ bash-3.2$ datafaqs-evaluate.sh --force-epoch
 
 ### Removing an epoch's slice
 
-If you want to get rid of a nepoch, first remove the epoch-specific materials from `datafaqs.localhost/epochs` and use `datafaqs-purge-unlisted-epochs.sh` to take care of the rest:
+If you want to get rid of an epoch, first remove the epoch-specific materials from `datafaqs.localhost/epochs` and use `datafaqs-purge-unlisted-epochs.sh` to take care of the rest:
 
 ```
 bash-3.2$ rm -rf datafaqs.localhost/epochs/2012-01-13_17_49_46/
