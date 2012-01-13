@@ -34,7 +34,12 @@ datafaqs-evaluate.sh --help
 
 ### Creating a slice
 
-Running `datafaqs-evaluate.sh` will create a FAqT brick slice using a default configuration:
+Running `datafaqs-evaluate.sh` will create a FAqT brick slice using a default configuration. Its output reports:
+
+* which *epoch* it is going to use (e.g. *2012-01-13*), then 
+* the SADI service (e.g. *via-sparql-query*) that it will use to obtain a list of FAqT services to apply, then 
+* the SADI service (e.g. *by-ckan-group*) that it will use to obtain a list of datasets to evaluate, and finally 
+* the SADI service (e.g. *with-preferred-uri-and-ckan-meta-void*) to use to obtain descriptions for each dataset. 
 
 ```
 mkdir ~/lebo/Desktop/faqt-brick
@@ -48,7 +53,11 @@ datafaqs-evaluate.sh
        http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group
 [INFO] Requesting dataset descriptions from 
        http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void
+```
 
+After `datafaqs-evaluate.sh` then lists the FAqT Services and dataset URIs, it gathers RDF descriptions of the datasets 
+
+```
 [INFO] 5 FAqT services will evaluate 3 datasets.
 
 [INFO] FAqT Services:
