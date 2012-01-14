@@ -319,6 +319,7 @@ Open:
 
 * Building sadi google code repo: http://groups.google.com/group/sadi-dev/browse_thread/thread/7bd734300e5a4419#
 * 502 on long service execution: http://groups.google.com/group/sadi-dev/browse_thread/thread/8cc886675d9e356c
+* Unable to resolve datafaqs namespace: http://code.google.com/p/sadi/issues/detail?id=11
 
 Not critical:
 
