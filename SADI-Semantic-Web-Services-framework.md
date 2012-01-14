@@ -236,6 +236,10 @@ $ mvn ca.wilkinsonlab.sadi:sadi-tester:test-service
   -Dexpected=http://sadiframework.org/test/hello-output.rdf
 ```
 
+When using Eclipse Indigo, change the type `doc/generate sadi service.launch` to:
+`<launchConfiguration type="org.eclipse.m2e.Maven2LaunchConfigurationType">`
+This is because the zip that the SADI people offer is for older Eclipse.
+
 ### What's next?
 
 Check out [[Sample FAqT deployment]] to get our finished SADI service on the web so others can use it.
