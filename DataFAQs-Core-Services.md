@@ -7,6 +7,8 @@ The following namespaces are used throughout this page:
 ```
 @prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
 @prefix dcterms:  <http://purl.org/dc/terms/> .
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 ```
 
 ## select-faqts (2)
