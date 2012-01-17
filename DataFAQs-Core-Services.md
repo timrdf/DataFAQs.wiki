@@ -12,8 +12,8 @@ The following namespaces are used throughout this page:
 
 [services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group
 
-* **input class**: 
-* **output class**: 
+* **input class**: datafaqs:CKANGroup
+* **output class**: datafaqs:Composite
 
 by-ckan-group-materials/sample-inputs/thedatahub-datafaqs.ttl 
 
