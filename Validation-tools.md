@@ -14,6 +14,7 @@ http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation re
 * https://github.com/cgueret/LinkedData-QA
 * https://github.com/cgueret/CKAN-network-builder
 * http://labs.mondeca.com/sparqlEndpointsStatus/
+* http://ckan.org/2012/01/09/qa-on-thedatahub/
 
 ### Other listings
 
