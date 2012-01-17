@@ -15,10 +15,16 @@ The following namespaces are used throughout this page:
 * **input class**: datafaqs:CKANGroup
 * **output class**: datafaqs:Composite
 
-by-ckan-group-materials/sample-inputs/thedatahub-datafaqs.ttl 
+Sample input 1 ([thedatahub-datafaqs.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group-materials/sample-inputs/thedatahub-datafaqs.ttl)):
 
 ```
 <http://ckan.net/group/datafaqs> a <http://purl.org/twc/vocab/datafaqs#CKANGroup> .
+```
+
+Sample input 2 ([thedatahub-lodcloud.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group-materials/sample-inputs/thedatahub-lodcloud.ttl)):
+
+```
+<http://ckan.net/group/lodcloud> a <http://purl.org/twc/vocab/datafaqs#CKANGroup> .
 ```
 
 ### augment-datasets
