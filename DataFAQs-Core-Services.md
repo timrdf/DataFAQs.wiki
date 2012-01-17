@@ -57,5 +57,8 @@ Sample input 1 ([datafaqs-3.ttl](https://github.com/timrdf/DataFAQs/blob/master/
    a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
 ```
 
-### select-faqts
+## select-faqts
 
+### select-faqts/identity
+
+[services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/identity
