@@ -17,7 +17,7 @@ A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the void:D
 
 ### select-faqts/identity (1/2)
 
-[services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/identity
+[services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/identity and allows you to list the FAqT services directly.
 
 * **input class**: datafaqs:FAqTService
 * **output class**: datafaqs:FAqTServiceCollection
@@ -39,7 +39,7 @@ Sample output 1:
 
 ### select-faqts/via-sparql-query (2/2)
 
-[services/sadi/core/select-faqts/via-sparql-query](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/via-sparql-query.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
+[services/sadi/core/select-faqts/via-sparql-query](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/via-sparql-query.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query and accepts an RDF description of a SPARQL query to apply, and where to apply it.
 
 * **input class**: datafaqs:QueryToApply
 * **output class**: datafaqs:FAqTServiceCollection
