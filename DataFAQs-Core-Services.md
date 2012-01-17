@@ -31,7 +31,7 @@ Sample input 2 ([thedatahub-lodcloud.ttl](https://github.com/timrdf/DataFAQs/blo
 
 ## augment-datasets (1)
 
-### augment-datasets/with-preferred-uri-and-ckan-meta-void.rpy (1/1)
+### augment-datasets/with-preferred-uri-and-ckan-meta-void (1/1)
 
 [services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void
 
