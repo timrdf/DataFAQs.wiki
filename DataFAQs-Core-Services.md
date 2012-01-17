@@ -6,7 +6,9 @@ DataFAQs Core Services are [SADI](SADI Semantic Web Services framework) services
 
 by-ckan-group-materials/sample-inputs/thedatahub-datafaqs.ttl 
 
+```
 <http://ckan.net/group/datafaqs> a <http://purl.org/twc/vocab/datafaqs#CKANGroup> .
+```
 
 ### augment-datasets
 
