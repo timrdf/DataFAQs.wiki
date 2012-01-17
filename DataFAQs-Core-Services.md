@@ -38,11 +38,8 @@ Sample input 1 ([from-official-sadi-registry.ttl](https://github.com/timrdf/Data
 <https://raw.github.com/timrdf/DataFAQs/master/services/sadi/core/select-evaluators/via-sparql-query-materials/sample-inputs/from-official-sadi-registry.rq>
    a datafaqs:SPARQLQuery;
    rdfs:comment "One could resolve the URI for this query, or use the given rdf:value";
-   rdf:value
-"""prefix moby: <http://www.mygrid.org.uk/mygrid-moby-service#>
-prefix void: <http://rdfs.org/ns/void#>
-prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
-
+   rdf:value """
+...
 select distinct ?service
 where {
    graph <http://sadiframework.org/registry/> {
@@ -54,11 +51,7 @@ where {
             ];
             moby:outputParameter [
                moby:objectType datafaqs:EvaluatedDataset;
-            ]
-         ]
-      .
-   }
-}""";
+...
 .
 ...
 ```
