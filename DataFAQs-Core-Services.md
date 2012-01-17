@@ -2,6 +2,12 @@
 
 DataFAQs Core Services are [SADI](SADI Semantic Web Services framework) services, so to understand what they do we need to understand the RDF instance data that they accept and return. This pages outlines each DataFAQs Core Service, cites the input and output classes, and provides sample input and output instance data.
 
+The following namespaces are used throughout this page:
+
+```
+@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+```
+
 ### select-datasets
 
 [services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group
