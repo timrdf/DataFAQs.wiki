@@ -75,7 +75,7 @@ The void:Datasets to evaluate are provided by a *select-datasets* service.
 [services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group
 
 * **input class**: datafaqs:CKANGroup
-* **output class**: datafaqs:Composite
+* **output class**: datafaqs:DatasetCollection
 
 Sample input 1 ([thedatahub-datafaqs.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group-materials/sample-inputs/thedatahub-datafaqs.ttl)):
 
@@ -87,7 +87,7 @@ Sample output 1:
 
 ```
 <http://ckan.net/group/datafaqs> 
-   a datafaqs:Composite;
+   a datafaqs:DatasetCollection;
    dcterms:hasPart 
         <http://thedatahub.org/dataset/congresspeople>,
         <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states>,
