@@ -52,8 +52,6 @@ where {
             moby:outputParameter [
                moby:objectType datafaqs:EvaluatedDataset;
 ...
-.
-...
 ```
 
 ## select-datasets (1)
