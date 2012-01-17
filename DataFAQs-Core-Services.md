@@ -13,7 +13,7 @@ The following namespaces are used throughout this page:
 
 ## select-faqts (2)
 
-A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the void:Datasets during this epoch slice. The void:Datasets to evaluate are provided by a *select-datasets* service, which is described in the following section.
+A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the void:Datasets during this epoch slice.
 
 ### select-faqts/identity (1/2)
 
@@ -59,6 +59,8 @@ where {
 ```
 
 ## select-datasets (1)
+
+The void:Datasets to evaluate are provided by a *select-datasets* service.
 
 ### select-datasets/by-ckan-group (1/1)
 
