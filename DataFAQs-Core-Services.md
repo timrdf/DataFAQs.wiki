@@ -29,6 +29,14 @@ Sample input 1 ([max-1-topic-tag.ttl](https://github.com/timrdf/DataFAQs/blob/ma
 <http://sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag> a datafaqs:FAqTService . 
 ```
 
+Sample output 1:
+
+```
+<http://sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag> 
+   a datafaqs:FAqTServiceCollection;
+   dcterms:hasPart <http://sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag> .
+```
+
 ### select-faqts/via-sparql-query (2/2)
 
 [services/sadi/core/select-faqts/via-sparql-query](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/via-sparql-query.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
