@@ -35,7 +35,6 @@ Sample input 1 ([from-official-sadi-registry.ttl](https://github.com/timrdf/Data
 
 ```
 ...
-<https://raw.github.com/timrdf/DataFAQs/master/services/sadi/core/select-evaluators/via-sparql-query-materials/sample-inputs/from-official-sadi-registry.rq>
    a datafaqs:SPARQLQuery;
    rdfs:comment "One could resolve the URI for this query, or use the given rdf:value";
    rdf:value """
