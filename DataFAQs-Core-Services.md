@@ -6,6 +6,7 @@ The following namespaces are used throughout this page:
 
 ```
 @prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+@prefix dcterms:  <http://purl.org/dc/terms/> .
 ```
 
 ## select-faqts (2)
@@ -20,7 +21,7 @@ The following namespaces are used throughout this page:
 Sample input 1 ([max-1-topic-tag.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity-materials/sample-inputs/max-1-topic-tag.ttl)):
 
 ```
-@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+...
 <http://sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag> a datafaqs:FAqTService . 
 ```
 
@@ -86,8 +87,7 @@ Sample input 2 ([thedatahub-lodcloud.ttl](https://github.com/timrdf/DataFAQs/blo
 Sample input 1 ([datafaqs-3.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void-materials/sample-inputs/datafaqs-3.ttl)):
 
 ```
-@prefix dcterms: <http://purl.org/dc/terms/> .
-
+...
 <http://ckan.net/group/datafaqs> a <http://purl.org/twc/vocab/datafaqs#Composite>;
     dcterms:hasPart 
         <http://thedatahub.org/dataset/congresspeople>,
