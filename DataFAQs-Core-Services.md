@@ -49,9 +49,12 @@ Sample input 1 ([datafaqs-3.ttl](https://github.com/timrdf/DataFAQs/blob/master/
         <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states>,
         <http://thedatahub.org/dataset/white-house-visitor-access-records> .
 
-<http://thedatahub.org/dataset/congresspeople>                                a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
-<http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states> a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
-<http://thedatahub.org/dataset/white-house-visitor-access-records>            a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
+<http://thedatahub.org/dataset/congresspeople>                                
+   a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
+<http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states> 
+   a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
+<http://thedatahub.org/dataset/white-house-visitor-access-records>            
+   a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
 ```
 
 ### select-faqts
