@@ -8,6 +8,61 @@ The following namespaces are used throughout this page:
 @prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
 ```
 
+## select-faqts (2)
+
+### select-faqts/identity (1/2)
+
+[services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/identity
+
+* **input class**: datafaqs:FAqTService
+* **output class**: datafaqs:FAqTServiceCollection
+
+Sample input 1 ([max-1-topic-tag.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity-materials/sample-inputs/max-1-topic-tag.ttl)):
+
+```
+@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+<http://sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag> a datafaqs:FAqTService . 
+```
+
+### select-faqts/via-sparql-query (2/2)
+
+[services/sadi/core/select-faqts/via-sparql-query](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/via-sparql-query.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
+
+* **input class**: datafaqs:QueryToApply
+* **output class**: datafaqs:FAqTServiceCollection
+
+Sample input 1 ([from-official-sadi-registry.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/via-sparql-query-materials/sample-inputs/from-official-sadi-registry.ttl)):
+
+```
+...
+<https://raw.github.com/timrdf/DataFAQs/master/services/sadi/core/select-evaluators/via-sparql-query-materials/sample-inputs/from-official-sadi-registry.rq>
+   a datafaqs:SPARQLQuery;
+   rdfs:comment "One could resolve the URI for this query, or use the given rdf:value";
+   rdf:value
+"""prefix moby: <http://www.mygrid.org.uk/mygrid-moby-service#>
+prefix void: <http://rdfs.org/ns/void#>
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+
+select distinct ?service
+where {
+   graph <http://sadiframework.org/registry/> {
+      ?service
+         moby:hasOperation [
+            a moby:operation;
+            moby:inputParameter [
+               moby:objectType void:Dataset;
+            ];
+            moby:outputParameter [
+               moby:objectType datafaqs:EvaluatedDataset;
+            ]
+         ]
+      .
+   }
+}""";
+.
+...
+```
+
 ## select-datasets (1)
 
 ### select-datasets/by-ckan-group (1/1)
@@ -56,9 +111,3 @@ Sample input 1 ([datafaqs-3.ttl](https://github.com/timrdf/DataFAQs/blob/master/
 <http://thedatahub.org/dataset/white-house-visitor-access-records>            
    a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
 ```
-
-## select-faqts
-
-### select-faqts/identity
-
-[services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/identity
