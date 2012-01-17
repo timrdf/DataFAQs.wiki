@@ -8,9 +8,9 @@ The following namespaces are used throughout this page:
 @prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
 ```
 
-## select-datasets
+## select-datasets (1)
 
-### select-datasets/by-ckan-group
+### select-datasets/by-ckan-group (1/1)
 
 [services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group
 
