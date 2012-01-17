@@ -1,0 +1,14 @@
+[/services/sadi/core](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/core) contains the DataFAQs Core Services. DataFAQs Core Services are invoked to determine the components to include in the `dataset` and `faqt` dimensions of an [[FAqT Brick]]'s epoch slice.
+
+DataFAQs Core Services are SADI services, so to understand what they do we need to understand the RDF instance data that they accept and return. This pages outlines each DataFAQs Core Service, cites the input and output classes, and provides sample input and output instance data.
+
+### select-datasets
+
+by-ckan-group-materials/sample-inputs/thedatahub-datafaqs.ttl 
+
+<http://ckan.net/group/datafaqs> a <http://purl.org/twc/vocab/datafaqs#CKANGroup> .
+
+### augment-datasets
+
+### select-faqts
+
