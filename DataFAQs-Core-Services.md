@@ -13,6 +13,8 @@ The following namespaces are used throughout this page:
 
 ## select-faqts (2)
 
+A _select-faqts_ service returns URIs of the [[FAqT Service]]s that will evaluate the void:Datasets during this epoch slice.
+
 ### select-faqts/identity (1/2)
 
 [services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/identity
