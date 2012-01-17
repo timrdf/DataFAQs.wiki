@@ -13,7 +13,7 @@ The following namespaces are used throughout this page:
 
 ## select-faqts (2)
 
-A _select-faqts_ service returns URIs of the [[FAqT Service]]s to evaluate the void:Datasets during this epoch slice. The URIs of the void:Datasets that will be evaluated are provided by a *select-datasets* service, which is described in the following section.
+A _select-faqts_ service returns URIs of the [[FAqT Service]]s that will evaluate the void:Datasets during this epoch slice. The URIs of the void:Datasets that will be evaluated are provided by a *select-datasets* service, which is described in the following section.
 
 ### select-faqts/identity (1/2)
 
