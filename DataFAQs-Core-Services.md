@@ -35,5 +35,24 @@ Sample input 2 ([thedatahub-lodcloud.ttl](https://github.com/timrdf/DataFAQs/blo
 
 [services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void
 
+* **input class**: datafaqs:
+* **output class**: datafaqs:
+
+Sample input 1 ([datafaqs-3.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void-materials/sample-inputs/datafaqs-3.ttl)):
+
+```
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<http://ckan.net/group/datafaqs> a <http://purl.org/twc/vocab/datafaqs#Composite>;
+    dcterms:hasPart 
+        <http://thedatahub.org/dataset/congresspeople>,
+        <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states>,
+        <http://thedatahub.org/dataset/white-house-visitor-access-records> .
+
+<http://thedatahub.org/dataset/congresspeople>                                a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
+<http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states> a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
+<http://thedatahub.org/dataset/white-house-visitor-access-records>            a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .
+```
+
 ### select-faqts
 
