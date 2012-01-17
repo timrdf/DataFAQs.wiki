@@ -112,8 +112,8 @@ Sample output 1:
 <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states> 
     a <datafaqs:WithReferences;
     rdfs:seeAlso 
-      <http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29>,
-      <http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.void.ttl> .
+    <http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29>,
+    <http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.void.ttl> .
 
 <http://thedatahub.org/dataset/white-house-visitor-access-records> 
     a datafaqs:WithReferences .
