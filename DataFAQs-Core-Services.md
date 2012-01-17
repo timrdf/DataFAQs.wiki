@@ -1,6 +1,6 @@
 [services/sadi/core](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/core) contains the DataFAQs Core Services. DataFAQs Core Services are invoked to determine the components to include in the **dataset** and **faqt** dimensions of a [[FAqT Brick]]'s epoch slice.
 
-DataFAQs Core Services are [SADI](SADI Semantic Web Services framework) services, so to understand what they do we need to understand the RDF instance data that they accept and return. This page outlines each DataFAQs Core Service, cites the input and output classes, and provides sample input and output instance data.
+DataFAQs Core Services are [SADI](SADI Semantic Web Services framework) services, so to understand what they do we need to understand the RDF instance data that they accept and return. This page outlines each DataFAQs Core Service, links to any deployed instances of the service, cites the input and output classes, and provides sample input and output instance data.
 
 The following namespaces are used throughout this page:
 
