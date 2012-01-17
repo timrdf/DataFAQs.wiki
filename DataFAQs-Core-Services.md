@@ -93,6 +93,25 @@ Sample input 2 ([thedatahub-lodcloud.ttl](https://github.com/timrdf/DataFAQs/blo
 <http://ckan.net/group/lodcloud> a <http://purl.org/twc/vocab/datafaqs#CKANGroup> .
 ```
 
+Sample output 2:
+
+```
+<http://ckan.net/group/lodcloud> 
+   a datafaqs:Composite;
+   dcterms:hasPart 
+      <http://thedatahub.org/dataset/2000-us-census-rdf>,
+      <http://thedatahub.org/dataset/aemet>,
+      <http://thedatahub.org/dataset/agrovoc-skos>,
+      <http://thedatahub.org/dataset/amsterdam-museum-as-edm-lod>,
+      ...
+.
+<http://thedatahub.org/dataset/2000-us-census-rdf> 
+   a datafaqs:CKANDataset .
+<http://thedatahub.org/dataset/aemet> 
+   a datafaqs:CKANDataset .
+...
+```
+
 ## augment-datasets (1)
 
 ### augment-datasets/with-preferred-uri-and-ckan-meta-void (1/1)
