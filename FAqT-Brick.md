@@ -191,11 +191,11 @@ This process is done for each dataset and FAqT evaluation service to create a si
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-faqt-description.png" height="300px" alt="FAqT evaluation services describe themselves upon HTTP GET requests"/>
 
-The accumulated descriptions of the FAqT evaluation services are stored in a file `post.ttl` that is nested by both the *epoch* and the *dataset*. For example, the RDF that is POSTed to all [[FAqT service]]s during epoch *2012-01-13* to evaluate dataset `http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states` is stored at:
+When their URI is requested, FAqT evaluation services provide RDF descriptions of themselves. These are stored in a file `service.ttl` that is nested by both the *epoch* and the *faqt*. For example, the RDF that was returned by requesting the [[FAqT service]]s `http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples` during epoch *2012-01-13* is stored at:
 
 ```
-faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
-    thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
+faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_faqt/
+    sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/service.ttl
 ```
 
 The contents of `post.ttl` is the union of the files:
