@@ -194,8 +194,8 @@ This process is done for each dataset and FAqT evaluation service to create a si
 When their URI is requested, FAqT evaluation services provide RDF descriptions of themselves. These are stored in a file `service.ttl` that is nested by both the *epoch* and the *faqt*. For example, the RDF that was returned by requesting the [[FAqT service]] `http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples` during epoch *2012-01-13* is stored at:
 
 ```
-faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_faqt/
-    sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/service.ttl
+faqt-brick/sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/
+   2012-01-19/service.ttl
 ```
 
 ### Storing the CKAN dataset descriptions
