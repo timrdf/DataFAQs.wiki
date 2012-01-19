@@ -74,6 +74,13 @@ After `datafaqs-evaluate.sh` lists the FAqT Services and dataset URIs, it gather
 [INFO] http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states
 [INFO] http://thedatahub.org/dataset/white-house-visitor-access-records
 
+[INFO] Gathering information about FAqT evaluation services.
+
+sparql.tw.rpi.edu/services/datafaqs/faqt/predicate-counter (1/5)
+sparql.tw.rpi.edu/services/datafaqs/faqt/redirect-loop (2/5)
+sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples (3/5)
+sparql.tw.rpi.edu/services/datafaqs/faqt/void-properties (4/5)
+sparql.tw.rpi.edu/services/datafaqs/faqt/lodcloud/max-1-topic-tag (5/5)
 
 [INFO] Gathering information about CKAN Datasets, for input to FAqT evaluation services.
 
