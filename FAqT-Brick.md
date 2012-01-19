@@ -196,7 +196,7 @@ When their URI is requested, FAqT evaluation services provide RDF descriptions o
 ```
 faqt-brick/
    sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/
-      2012-01-19/service.ttl
+      2012-01-19/faqt-service.ttl
 ```
 
 ### Storing the CKAN dataset descriptions
