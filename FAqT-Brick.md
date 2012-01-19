@@ -179,6 +179,9 @@ The following illustrates the process of obtaining a dataset list from CKAN, obt
 <center>
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch.png" alt="dataset descriptions are collected before giving them to each FAqT service for evaluation" width="800px"/></center>
 
+### Storing the FAqT evaluation service descriptions
+
+
 ### Storing the CKAN dataset descriptions
 
 The accumulated descriptions of the CKAN datasets are stored in a file `post.ttl` that is nested by both the *epoch* and the *dataset*. For example, the RDF that is POSTed to all [[FAqT service]]s during epoch *2012-01-13* to evaluate dataset `http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states` is stored at:
@@ -198,7 +201,7 @@ faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
 `part-0.{ttl,rdf,nt}` is the result of dereferencing the URI, while remaining `part-` files come from other resources such as the VoID file or dereferencing the dataset's [con](http://prefix.cc/con):preferredURIs (as provided by an *augment-dataset* service; see [[DataFAQs Core Services]]).
 
 
-### Storing the FAqT evaluation service results
+### Storing the FAqT evaluation results
 
 `__PIVOT_dataset`, `__PIVOT_epoch`
 
