@@ -93,7 +93,7 @@ thedatahub.org/dataset/white-house-visitor-access-records (3/3)
    <?xml version="1.0" encoding="utf-8"?>
 ```
 
-The accumulated dataset description responses are then submitted to each FAqT service, so that they have some basic information to start with when performing their evaluation.
+The accumulated dataset description responses are then submitted to each FAqT service, so that they have some basic information to start with when performing their evaluation. The RDF that each FAqT service returns is stored, and its size and format is reported by `datafaqs-evaluate.sh` .
 
 ```
 [INFO] Submitting CKAN dataset information to FAqT evaluation services.
