@@ -332,3 +332,13 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-properties/__PIVOT_dataset/thedata
 sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub.org/dataset/congresspeople/__PIVOT_epoch/2012-01-19/evaluation.ttl
 sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/__PIVOT_epoch/2012-01-19/evaluation.ttl
 ```
+
+```
+sd:NamedGraph
+  sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>;
+  sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>;
+.
+<http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>
+   void:triples 14;
+   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/__PIVOT_epoch/2012-01-19/evaluation.ttl>
+```
