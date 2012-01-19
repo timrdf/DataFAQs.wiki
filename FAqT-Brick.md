@@ -232,7 +232,7 @@ faqt-brick/
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-evaluation.png" height="300px" alt="POSTing a dataset description to a FAqT evaluation service will return an RDF description of its evaluation"/>
 
-When the RDF description of a dataset it POSTed to a FAqT evaluation service, the service returns an RDF evaluation of the dataset. The response from the FAqT evaluation service is stored in a file `evaluation.ttl` that is nested by the *faqt*, *dataset*, **and** *epoch*. For example, the RDF returned by the [[FAqT service]] `http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples`  during epoch *2012-01-13* when evaluating dataset `http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states` is stored at:
+When the RDF description of a dataset is POSTed to a FAqT evaluation service, the service returns an RDF evaluation of the dataset. The response from the FAqT evaluation service is stored in a file `evaluation.ttl` that is nested by the *faqt*, *dataset*, **and** *epoch*. For example, the RDF returned by the [[FAqT service]] `http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples`  during epoch *2012-01-13* when evaluating dataset `http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states` is stored at:
 
 ```
 faqt-brick/
