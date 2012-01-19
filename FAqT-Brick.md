@@ -345,7 +345,7 @@ datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/whit
    sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/dataset/1>;
    sd:graph [ 
       a prov:Account, sd:Graph, void:Graph;
-      void:triples 17;
+      void:triples 14861;
       prov:wasDerivedFrom 
          <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states>,
          <http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29>,
