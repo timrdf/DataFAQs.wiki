@@ -313,9 +313,9 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/f
 The following files contain the dataset descriptions (including the additional references):
 
 ```
-./datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/congresspeople/post.ttl
-./datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
-./datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/white-house-visitor-access-records/post.ttl
+datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/congresspeople/post.ttl
+datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
+datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/white-house-visitor-access-records/post.ttl
 ```
 
 The following files contain the evaluation of each dataset from each evaluation service:
