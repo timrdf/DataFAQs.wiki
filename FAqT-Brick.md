@@ -200,6 +200,7 @@ faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
 
 `part-0.{ttl,rdf,nt}` is the result of dereferencing the URI, while remaining `part-` files come from other resources such as the VoID file or dereferencing the dataset's [con](http://prefix.cc/con):preferredURIs (as provided by an *augment-dataset* service; see [[DataFAQs Core Services]]).
 
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-dataset-description.png" alt="dataset descriptions that will be POSTed to the FAqT evaluation service"/>
 
 ### Storing the FAqT evaluation results
 
