@@ -309,6 +309,8 @@ datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl      # the evaluation ser
 ```
 
 ```
+# load all sd metadata into GRAPH sd:NamedGraph { }
+
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
  []
@@ -355,6 +357,8 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/f
 ```
 
 ```
+# load all sd metadata into GRAPH sd:NamedGraph { }
+
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
  []
@@ -392,6 +396,8 @@ datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/whit
 ```
 
 ```
+# load all sd metadata into GRAPH sd:NamedGraph { }
+
  []
    a sd:NamedGraph;
    sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/dataset/1>;
@@ -437,6 +443,8 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
 ```
 
 ```
+# load all sd metadata into GRAPH sd:NamedGraph { }
+
 @prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .
 @prefix dcterms:  <http://purl.org/dc/terms/> .
