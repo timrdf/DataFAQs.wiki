@@ -207,6 +207,8 @@ faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
 
 `__PIVOT_dataset`, `__PIVOT_epoch`
 
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-evaluation.png" height="300px" alt="POSTing a dataset description to a FAqT evaluation service will return an RDF description of its evaluation"/>
+
 ### Forcing a new epoch slice
 
 `datafaqs-evaluate.sh` assumes that you wouldn't want more than one epoch per day. If that's not the case, go ahead and `--force-epoch`:
