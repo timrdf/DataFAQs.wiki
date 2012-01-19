@@ -36,7 +36,7 @@ datafaqs-evaluate.sh --help
 
 Running `datafaqs-evaluate.sh` will create a FAqT brick slice using a default configuration. Its output reports:
 
-* which *epoch* it is going to use (e.g. *2012-01-13*), then 
+* the name of the *epoch* it is going to create (e.g. *2012-01-13*), then 
 * the [DataFAQs Core Service](DataFAQs Core Services) (e.g. *via-sparql-query*) that it will use to obtain a list of [[FAqT service]]s to apply, then 
 * the DataFAQs Core Service (e.g. *by-ckan-group*) that it will use to obtain a list of datasets to evaluate, and finally 
 * the DataFAQs Core Service (e.g. *with-preferred-uri-and-ckan-meta-void*) to use to obtain descriptions for each dataset. 
