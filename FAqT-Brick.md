@@ -343,14 +343,23 @@ datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/whit
  []
    a sd:NamedGraph;
    sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/dataset/1>;
-   sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/dataset/1>;
- .
+   sd:graph [ 
+      a prov:Account, sd:Graph, void:Graph;
+      void:triples 17;
+      prov:wasDerivedFrom 
+         <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states>,
+         <http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29>,
+         <http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.void.ttl>;
+      foaf:primaryTopic    <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/dataset/1>;
+      void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/>;
+   ]
+.
 <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/dataset/1>
    a void:Dataset;
    prov:specializationOf <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states>;
+   dcterms:date "2012-01-09"^^xsd:date;
 .
 ```
-
 
 The following files contain the evaluation of each dataset from each evaluation service:
 
