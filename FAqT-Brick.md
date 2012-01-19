@@ -316,15 +316,31 @@ datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl      # the evaluation ser
    sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/faqt-services>;
    sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/faqt-services>;
 .
+<http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/faqt-services>
+   a void:Dataset, sd:Graph;
+   void:triples 6;
+   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl>;
+.
+
  []
    a sd:NamedGraph;
    sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/datasets>;
    sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/datasets>;
 .
+<http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/datasets>
+   a void:Dataset, sd:Graph;
+   void:triples 7;
+   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/datafaqs.localhost/epochs/2012-01-19/datasets.ttl>;
+.
  []
    a sd:NamedGraph;
    sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/dataset-references>;
    sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/dataset-references>;
+.
+<http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/dataset-references>
+   a void:Dataset, sd:Graph;
+   void:triples 6;
+   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/datafaqs.localhost/epochs/2012-01-19/dataset-references.ttl>;
 .
 ```
 
