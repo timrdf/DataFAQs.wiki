@@ -319,6 +319,7 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/f
       void:triples 17;
       prov:wasAttributedTo <http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples>;
       foaf:primaryTopic    <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1>;
+      void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/faqt-service.ttl>;
    ]
 .
 <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1>
