@@ -194,8 +194,9 @@ This process is done for each dataset and FAqT evaluation service to create a si
 When their URI is requested, FAqT evaluation services provide RDF descriptions of themselves. These are stored in a file `faqt-service.ttl` that is nested by both the *faqt* and the *epoch*. For example, the RDF that was returned by requesting the [[FAqT service]] `http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples` during epoch *2012-01-13* is stored at:
 
 ```
-faqt-brick/sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/
-   2012-01-19/service.ttl
+faqt-brick/
+   sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/
+      2012-01-19/service.ttl
 ```
 
 ### Storing the CKAN dataset descriptions
@@ -205,15 +206,17 @@ faqt-brick/sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/
 The accumulated descriptions of the CKAN datasets are stored in a file `post.ttl` that is nested by both the *epoch* and the *dataset*. For example, the RDF that is POSTed to all [[FAqT service]]s during epoch *2012-01-13* to evaluate dataset `http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states` is stored at:
 
 ```
-faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
-    thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
+faqt-brick/
+   datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
+      thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
 ```
 
 The contents of `post.ttl` is the union of the files:
 
 ```
-faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
-    thedatahub.org/dataset/farmers-markets-geographic-data-united-states/part-*.{ttl,rdf,nt}
+faqt-brick/
+   datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
+      thedatahub.org/dataset/farmers-markets-geographic-data-united-states/part-*.{ttl,rdf,nt}
 ```
 
 `part-0.{ttl,rdf,nt}` is the result of dereferencing the URI, while remaining `part-` files come from other resources such as the VoID file or dereferencing the dataset's [con](http://prefix.cc/con):preferredURIs (as provided by an *augment-dataset* service; see [[DataFAQs Core Services]]).
