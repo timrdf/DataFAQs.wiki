@@ -404,16 +404,16 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
 
  []
    a sd:NamedGraph;
-   sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>;
+   sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/faqt/1/dataset/1>;
    sd:graph [ 
       a prov:Account, sd:Graph, void:Graph, datafaqs:Evaluation;
       void:triples 14;
       prov:wasAttributedTo <http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples>;
-      foaf:primaryTopic    <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>;
+      foaf:primaryTopic    <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/faqt/1/dataset/1>;
       void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/__PIVOT_epoch/2012-01-19/evaluation.ttl>;
    ]
 .
-<http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>
+<http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/faqt/1/dataset/1>
    a void:Dataset;
    prov:specializationOf <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states>;
    dcterms:date "2012-01-19"^^xsd:date;
