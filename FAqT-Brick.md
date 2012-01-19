@@ -11,13 +11,13 @@ You can choose any location for a FAqT brick directory, and you can have many FA
 ```
 mkdir ~/lebo/Desktop/faqt-brick
 cd ~/lebo/Desktop/faqt-brick
-datafaqs-evaluate.sh --help
+df-epoch.sh --help
 ```
 
-`datafaqs-evaluate.sh` is available after [[Installing DataFAQs]] and prints usage similar to the following:
+`df-epoch.sh` is available after [[Installing DataFAQs]] and prints usage similar to the following:
 
 ```
- usage: datafaqs-evaluate.sh [-n] [--force-epoch | --reuse-epoch <existing-epoch>]
+ usage: df-epoch.sh [-n] [--force-epoch | --reuse-epoch <existing-epoch>]
                                   [--faqts    <rdf-file> <service-uri>]
                                   [--datasets <rdf-file> <service-uri>]
 
@@ -34,7 +34,7 @@ datafaqs-evaluate.sh --help
 
 ### Creating a slice
 
-Running `datafaqs-evaluate.sh` will create a FAqT brick slice using a default configuration. Its output reports:
+Running `df-epoch.sh` will create a FAqT brick slice using a default configuration. Its output reports:
 
 * the name of the *epoch* it is going to create (e.g. *2012-01-13*), then 
 * the [DataFAQs Core Service](DataFAQs Core Services) (e.g. *via-sparql-query*) that it will use to obtain a list of [[FAqT service]]s to apply, then 
@@ -44,7 +44,7 @@ Running `datafaqs-evaluate.sh` will create a FAqT brick slice using a default co
 ```
 mkdir ~/lebo/Desktop/faqt-brick
 cd ~/lebo/Desktop/faqt-brick
-datafaqs-evaluate.sh
+df-epoch.sh
 
 [INFO] Using __PIVOT_epoch/2012-01-13 
 [INFO] Requesting FAqT services from 
@@ -55,7 +55,7 @@ datafaqs-evaluate.sh
        http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void
 ```
 
-After `datafaqs-evaluate.sh` lists the FAqT Services and dataset URIs, it gathers RDF descriptions of the datasets. It shows the URIs that it requests to accumulate descriptions about each dataset, along with the first line of each response.
+After `df-epoch.sh` lists the FAqT Services and dataset URIs, it gathers RDF descriptions of the datasets. It shows the URIs that it requests to accumulate descriptions about each dataset, along with the first line of each response.
 
 ```
 [INFO] 5 FAqT services will evaluate 3 datasets.
@@ -100,7 +100,7 @@ thedatahub.org/dataset/white-house-visitor-access-records (3/3)
    <?xml version="1.0" encoding="utf-8"?>
 ```
 
-The accumulated dataset description responses are then submitted to each FAqT service, so that they have some basic information to start with when performing their evaluation. The RDF that each FAqT service returns is stored, and its size and format is reported by `datafaqs-evaluate.sh` .
+The accumulated dataset description responses are then submitted to each FAqT service, so that they have some basic information to start with when performing their evaluation. The RDF that each FAqT service returns is stored, and its size and format is reported by `df-epoch.sh` .
 
 ```
 [INFO] Submitting CKAN dataset information to FAqT evaluation services.
@@ -243,15 +243,15 @@ faqt-brick/
 
 ### Forcing a new epoch slice
 
-`datafaqs-evaluate.sh` assumes that you wouldn't want more than one epoch per day. If that's not the case, go ahead and `--force-epoch`:
+`df-epoch.sh` assumes that you wouldn't want more than one epoch per day. If that's not the case, go ahead and `--force-epoch`:
 
 ```
-bash-3.2$ datafaqs-evaluate.sh 
+bash-3.2$ df-epoch.sh
 
 An evaluation epoch has already been initiated today (2012-01-13).
 Start one tomorrow, use --force-epoch to create another one today, or use --help.
 
-bash-3.2$ datafaqs-evaluate.sh --force-epoch
+bash-3.2$ df-epoch.sh --force-epoch
 [INFO] Using __PIVOT_epoch/2012-01-13_17_49_46 
 [INFO] Requesting FAqT services from http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
 ...
@@ -289,7 +289,7 @@ The CKAN dataset descriptions that were accumulated in an existing epoch can be 
 ls __PIVOT_epoch/
 2012-01-12		2012-01-13
 
-datafaqs-evaluate.sh --reuse-epoch datafaqs:latest
+df-epoch.sh --reuse-epoch datafaqs:latest
 [INFO] Using __PIVOT_epoch/2012-01-13  (datafaqs:latest)
 [INFO] Requesting FAqT services from http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
 [INFO] Reusing dataset listing and descriptions from __PIVOT_epoch/2012-01-13
