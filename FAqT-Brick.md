@@ -295,9 +295,37 @@ For a given epoch, the following files contain graphs that are interesting for a
 _(todo: the rdf config with provo describing core services)_
 
 ```
+ []
+   a sd:NamedGraph;
+   sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/>;
+```
+
+The following files are produced by the [[DataFAQs Core Services]]. 
+
+```
 datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl      # the evaluation services that were used.
                                      datasets.ttl           # the datasets that were evaluated.
                                      dataset-references.ttl # rdfs:seeAlso to more descriptions
+```
+
+```
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ []
+   a sd:NamedGraph;
+   sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/faqt-services>;
+   sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/faqt-services>;
+.
+ []
+   a sd:NamedGraph;
+   sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/datasets>;
+   sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/datasets>;
+.
+ []
+   a sd:NamedGraph;
+   sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/dataset-references>;
+   sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/dataset-references>;
+.
 ```
 
 The following files contain the FAqT evaluation services' descriptions of themselves:
