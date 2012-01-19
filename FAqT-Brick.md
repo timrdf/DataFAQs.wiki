@@ -311,8 +311,8 @@ The following files are produced by the [[DataFAQs Core Services]].
 
 ```
 __PIVOT_epoch/2012-01-19/faqt-services.ttl      # the evaluation services that were used.
-                                     datasets.ttl           # the datasets that were evaluated.
-                                     dataset-references.ttl # rdfs:seeAlso to more descriptions
+                         datasets.ttl           # the datasets that were evaluated.
+                         dataset-references.ttl # rdfs:seeAlso to more descriptions
 ```
 
 ```
