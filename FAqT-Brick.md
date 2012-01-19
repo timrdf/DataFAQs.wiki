@@ -310,6 +310,18 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-properties/__PIVOT_epoch/2012-01-1
 sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/faqt-service.ttl
 ```
 
+```
+ []
+   a sd:NamedGraph;
+   sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1>;
+   sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1>;
+ .
+<http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1>
+   a datafaqs:FAqTService;
+   prov:specializationOf <http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples>;
+.
+```
+
 The following files contain the dataset descriptions (including the additional references):
 
 ```
@@ -317,6 +329,19 @@ datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/cong
 datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
 datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/white-house-visitor-access-records/post.ttl
 ```
+
+```
+ []
+   a sd:NamedGraph;
+   sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/dataset/1>;
+   sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/dataset/1>;
+ .
+<http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/dataset/1>
+   a void:Dataset;
+   prov:specializationOf <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states>;
+.
+```
+
 
 The following files contain the evaluation of each dataset from each evaluation service:
 
@@ -334,11 +359,13 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
 ```
 
 ```
-@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix void:    <http://rdfs.org/ns/void#> .
-@prefix sd:      <http://www.w3.org/ns/sparql-service-description#> .
-@prefix formats: <http://www.w3.org/ns/formats/media_type> .
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms:  <http://purl.org/dc/terms/> .
+@prefix void:     <http://rdfs.org/ns/void#> .
+@prefix sd:       <http://www.w3.org/ns/sparql-service-description#> .
+@prefix formats:  <http://www.w3.org/ns/formats/media_type> .
+@prefix prov:     <http://www.w3.org/ns/prov-o/> .
+@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
 
  []
    a sd:NamedGraph;
@@ -346,6 +373,7 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
    sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>;
  .
  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>
+    a prov:Account, datafaqs:Evaluation;
     void:triples 14;
     void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/__PIVOT_epoch/2012-01-19/evaluation.ttl>;
  .
