@@ -183,7 +183,23 @@ The following illustrates the process of obtaining a dataset list from CKAN, obt
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-faqt-description.png" height="300px" alt="FAqT evaluation services describe themselves upon HTTP GET requests"/>
 
+The accumulated descriptions of the FAqT evaluation services are stored in a file `post.ttl` that is nested by both the *epoch* and the *dataset*. For example, the RDF that is POSTed to all [[FAqT service]]s during epoch *2012-01-13* to evaluate dataset `http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states` is stored at:
+
+```
+faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
+    thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
+```
+
+The contents of `post.ttl` is the union of the files:
+
+```
+faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
+    thedatahub.org/dataset/farmers-markets-geographic-data-united-states/part-*.{ttl,rdf,nt}
+```
+
 ### Storing the CKAN dataset descriptions
+
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-dataset-description.png" alt="dataset descriptions that will be POSTed to the FAqT evaluation service" height="250px"/>
 
 The accumulated descriptions of the CKAN datasets are stored in a file `post.ttl` that is nested by both the *epoch* and the *dataset*. For example, the RDF that is POSTed to all [[FAqT service]]s during epoch *2012-01-13* to evaluate dataset `http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states` is stored at:
 
@@ -200,8 +216,6 @@ faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
 ```
 
 `part-0.{ttl,rdf,nt}` is the result of dereferencing the URI, while remaining `part-` files come from other resources such as the VoID file or dereferencing the dataset's [con](http://prefix.cc/con):preferredURIs (as provided by an *augment-dataset* service; see [[DataFAQs Core Services]]).
-
-<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-dataset-description.png" alt="dataset descriptions that will be POSTed to the FAqT evaluation service" height="250px"/>
 
 ### Storing the FAqT evaluation results
 
