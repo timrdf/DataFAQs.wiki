@@ -181,7 +181,7 @@ The following illustrates the process of obtaining a dataset list from CKAN, obt
 
 ### Storing the CKAN dataset descriptions
 
-The accumulated descriptions of the CKAN datasets are stored in a file `post.ttl` that is nested by both the *epoch* and the *dataset*. For example, that RDF that is POSTed to all [[FAqT service]]s during epoch *2012-01-13* to evaluate dataset `http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states` is stored at:
+The accumulated descriptions of the CKAN datasets are stored in a file `post.ttl` that is nested by both the *epoch* and the *dataset*. For example, the RDF that is POSTed to all [[FAqT service]]s during epoch *2012-01-13* to evaluate dataset `http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states` is stored at:
 
 ```
 faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
