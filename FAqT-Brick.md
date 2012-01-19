@@ -279,7 +279,7 @@ bash-3.2$ datafaqs-purge-unlisted-epochs.sh -w
 ...
 ```
 
-`datafaqs-purge-unlisted-epochs.sh` walks the rest of the FAqT brick and removes all materials created during epochs that are *not* listed in `datafaqs.localhost/epochs`. The example usage above removes the forced epoch that was created in the `--force-epoch` example earlier.
+`datafaqs-purge-unlisted-epochs.sh` walks the rest of the FAqT brick and removes all materials created during epochs that are *not* listed in `__PIVOT_epoch/`. The example usage above removes the forced epoch that was created in the `--force-epoch` example earlier.
 
 ### Reapplying the FAqT service evaluations within an epoch
 
