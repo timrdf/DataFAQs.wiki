@@ -175,6 +175,7 @@ The accumulated dataset description responses are then submitted to each FAqT se
 ```
 
 The following illustrates the process of 
+
 * (1) obtaining a dataset list from CKAN, 
 * (2) obtaining a list of FAqT evaluation services from the SADI registry, 
 * (3) obtaining descriptions of the dataset via URI dereference and VoID files, 
