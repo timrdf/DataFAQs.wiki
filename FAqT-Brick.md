@@ -309,7 +309,10 @@ datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl      # the evaluation ser
 ```
 
 ```
-# load all sd metadata into GRAPH sd:NamedGraph { }
+# datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl.sd_name contains string:
+#    http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/faqt-services
+# datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl.meta contains following graph.
+#   (load all sd metadata into GRAPH sd:NamedGraph { })
 
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -357,7 +360,10 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/f
 ```
 
 ```
-# load all sd metadata into GRAPH sd:NamedGraph { }
+# sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/faqt-service.ttl.sd_name
+#   http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/faqt/1
+# sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/faqt-service.ttl.meta
+#   (load all sd metadata into GRAPH sd:NamedGraph { })
 
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
