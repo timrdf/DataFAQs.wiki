@@ -195,7 +195,7 @@ faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
     thedatahub.org/dataset/farmers-markets-geographic-data-united-states/part-*.{ttl,rdf,nt}
 ```
 
-`part-0.{ttl,rdf,nt}` is the result of dereferencing the URI, while remaining `part-` files come from other resources such as the VoID file or dereferencing the dataset's [con](http://prefix.cc/con):preferredURIs.
+`part-0.{ttl,rdf,nt}` is the result of dereferencing the URI, while remaining `part-` files come from other resources such as the VoID file or dereferencing the dataset's [con](http://prefix.cc/con):preferredURIs (as provided by an *augment-dataset* service; see [[DataFAQs Core Services]]).
 
 
 ### Storing the FAqT evaluation service results
