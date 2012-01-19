@@ -415,7 +415,7 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
 .
 <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>
    a void:Dataset;
-   prov:specializationOf <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>;
+   prov:specializationOf <http://thedatahub.org/dataset/farmers-markets-geographic-data-united-states>;
    dcterms:date "2012-01-19"^^xsd:date;
 .
 
