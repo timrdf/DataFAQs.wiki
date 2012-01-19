@@ -290,7 +290,7 @@ datafaqs-evaluate.sh --reuse-epoch datafaqs:latest
 
 ### Graph naming URI design and VoID hierarchy
 
-For a given epoch, the following files contain graphs that are interesting for analysis. The need to be named and loaded into a triple store so that they can be available for SPARQL query.
+For a given epoch, the following files contain graphs that are interesting for analysis. They need to be named and loaded into a triple store so that they can be available for SPARQL query.
 
 _(todo: the rdf config with provo describing core services)_
 
