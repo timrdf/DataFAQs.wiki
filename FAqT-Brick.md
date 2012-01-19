@@ -181,6 +181,7 @@ The following illustrates the process of obtaining a dataset list from CKAN, obt
 
 ### Storing the FAqT evaluation service descriptions
 
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-faqt-description.png" width="400px" alt="FAqT evaluation services describe themselves upon HTTP GET requests"/>
 
 ### Storing the CKAN dataset descriptions
 
@@ -200,7 +201,7 @@ faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
 
 `part-0.{ttl,rdf,nt}` is the result of dereferencing the URI, while remaining `part-` files come from other resources such as the VoID file or dereferencing the dataset's [con](http://prefix.cc/con):preferredURIs (as provided by an *augment-dataset* service; see [[DataFAQs Core Services]]).
 
-<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-dataset-description.png" alt="dataset descriptions that will be POSTed to the FAqT evaluation service"/>
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-dataset-description.png" alt="dataset descriptions that will be POSTed to the FAqT evaluation service" width="400px"/>
 
 ### Storing the FAqT evaluation results
 
