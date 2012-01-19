@@ -314,8 +314,13 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/f
  []
    a sd:NamedGraph;
    sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1>;
-   sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1>;
- .
+   sd:graph [ 
+      a prov:Account, sd:Graph, void:Graph;
+      void:triples 17;
+      prov:wasAttributedTo <http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples>;
+      foaf:primaryTopic    <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1>;
+   ]
+.
 <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1>
    a datafaqs:FAqTService;
    prov:specializationOf <http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples>;
