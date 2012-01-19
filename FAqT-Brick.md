@@ -198,13 +198,6 @@ faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_faqt/
     sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/service.ttl
 ```
 
-The contents of `post.ttl` is the union of the files:
-
-```
-faqt-brick/datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
-    thedatahub.org/dataset/farmers-markets-geographic-data-united-states/part-*.{ttl,rdf,nt}
-```
-
 ### Storing the CKAN dataset descriptions
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/faqt-brick/faqt-brick-epoch-dataset-description.png" alt="dataset descriptions that will be POSTed to the FAqT evaluation service" height="250px"/>
