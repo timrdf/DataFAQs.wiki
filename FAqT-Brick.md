@@ -334,7 +334,8 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
 ```
 
 ```
- sd:NamedGraph
+ []
+   a sd:NamedGraph;
    sd:name  <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>;
    sd:graph <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-09/faqt/1/dataset/1>;
  .
