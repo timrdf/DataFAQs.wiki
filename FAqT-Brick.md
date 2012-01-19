@@ -46,7 +46,7 @@ mkdir ~/lebo/Desktop/faqt-brick
 cd ~/lebo/Desktop/faqt-brick
 datafaqs-evaluate.sh
 
-[INFO] Using datafaqs.localhost/epochs/2012-01-13 
+[INFO] Using __PIVOT_epoch/2012-01-13 
 [INFO] Requesting FAqT services from 
        http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
 [INFO] Requesting datasets from 
@@ -214,7 +214,7 @@ The accumulated descriptions of the CKAN datasets are stored in a file `post.ttl
 
 ```
 faqt-brick/
-   datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
+   __PIVOT_epoch/2012-01-13/__PIVOT_dataset/
       thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
 ```
 
@@ -222,7 +222,7 @@ The contents of `post.ttl` is the union of the files:
 
 ```
 faqt-brick/
-   datafaqs.localhost/epochs/2012-01-13/__PIVOT_dataset/
+   __PIVOT_epoch/2012-01-13/__PIVOT_dataset/
       thedatahub.org/dataset/farmers-markets-geographic-data-united-states/part-*.{ttl,rdf,nt}
 ```
 
@@ -252,7 +252,7 @@ An evaluation epoch has already been initiated today (2012-01-13).
 Start one tomorrow, use --force-epoch to create another one today, or use --help.
 
 bash-3.2$ datafaqs-evaluate.sh --force-epoch
-[INFO] Using datafaqs.localhost/epochs/2012-01-13_17_49_46 
+[INFO] Using __PIVOT_epoch/2012-01-13_17_49_46 
 [INFO] Requesting FAqT services from http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
 ...
 ```
@@ -262,13 +262,13 @@ bash-3.2$ datafaqs-evaluate.sh --force-epoch
 If you want to get rid of an epoch, first remove the epoch-specific materials from `datafaqs.localhost/epochs` and use `datafaqs-purge-unlisted-epochs.sh` to take care of the rest:
 
 ```
-bash-3.2$ rm -rf datafaqs.localhost/epochs/2012-01-13_17_49_46/
+bash-3.2$ rm -rf __PIVOT_epoch/2012-01-13_17_49_46/
 
 bash-3.2$ datafaqs-purge-unlisted-epochs.sh 
 usage: datafaqs-purge-unlisted-epochs.sh <-n | -w>
 
   -n: perform dry run; do not modify anything.
-  -w: remove all epochs that are not listed in datafaqs.localhost/epochs/
+  -w: remove all epochs that are not listed in __PIVOT_epoch/
 
 bash-3.2$ datafaqs-purge-unlisted-epochs.sh -w
 [INFO] Removing 2012-01-13_17_49_46
@@ -286,13 +286,13 @@ bash-3.2$ datafaqs-purge-unlisted-epochs.sh -w
 The CKAN dataset descriptions that were accumulated in an existing epoch can be reused to reapply the FAqT service evaluations within the same epoch. Because this **replaces** the results within the designated epoch, this should only be done for the latest epoch. The following usage shows that of the two epochs in the FAqT brick, the dataset listing and descriptions from the later one are reused.
 
 ```
-ls datafaqs.localhost/epochs/
+ls __PIVOT_epoch/
 2012-01-12		2012-01-13
 
 datafaqs-evaluate.sh --reuse-epoch datafaqs:latest
-[INFO] Using datafaqs.localhost/epochs/2012-01-13  (datafaqs:latest)
+[INFO] Using __PIVOT_epoch/2012-01-13  (datafaqs:latest)
 [INFO] Requesting FAqT services from http://sparql.tw.rpi.edu/services/datafaqs/core/select-faqts/via-sparql-query
-[INFO] Reusing dataset listing and descriptions from datafaqs.localhost/epochs/2012-01-13
+[INFO] Reusing dataset listing and descriptions from __PIVOT_epoch/2012-01-13
 ```
 
 ### Graph naming URI design and VoID hierarchy
@@ -310,15 +310,15 @@ _(todo: the rdf config with provo describing core services)_
 The following files are produced by the [[DataFAQs Core Services]]. 
 
 ```
-datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl      # the evaluation services that were used.
+__PIVOT_epoch/2012-01-19/faqt-services.ttl      # the evaluation services that were used.
                                      datasets.ttl           # the datasets that were evaluated.
                                      dataset-references.ttl # rdfs:seeAlso to more descriptions
 ```
 
 ```
-# datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl.sd_name contains string:
+# __PIVOT_epoch/2012-01-19/faqt-services.ttl.sd_name contains string:
 #    http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/faqt-services
-# datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl.meta contains following graph.
+# __PIVOT_epoch/2012-01-19/faqt-services.ttl.meta contains following graph.
 #   (load all sd metadata into GRAPH sd:NamedGraph { })
 
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -331,7 +331,7 @@ datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl      # the evaluation ser
 <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/faqt-services>
    a void:Dataset, sd:Graph;
    void:triples 6;
-   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl>;
+   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_epoch/2012-01-19/faqt-services.ttl>;
 .
 
  []
@@ -342,7 +342,7 @@ datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl      # the evaluation ser
 <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/datasets>
    a void:Dataset, sd:Graph;
    void:triples 7;
-   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/datafaqs.localhost/epochs/2012-01-19/datasets.ttl>;
+   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_epoch/2012-01-19/datasets.ttl>;
 .
  []
    a sd:NamedGraph;
@@ -352,7 +352,7 @@ datafaqs.localhost/epochs/2012-01-19/faqt-services.ttl      # the evaluation ser
 <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/config/dataset-references>
    a void:Dataset, sd:Graph;
    void:triples 6;
-   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/datafaqs.localhost/epochs/2012-01-19/dataset-references.ttl>;
+   void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_epoch/2012-01-19/dataset-references.ttl>;
 .
 ```
 
@@ -403,9 +403,9 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_epoch/2012-01-19/f
 The following files contain the dataset descriptions (including the additional references):
 
 ```
-datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/congresspeople/post.ttl
-datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
-datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/white-house-visitor-access-records/post.ttl
+__PIVOT_epoch/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/congresspeople/post.ttl
+__PIVOT_epoch/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl
+__PIVOT_epoch/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/white-house-visitor-access-records/post.ttl
 ```
 
 ```
@@ -422,7 +422,7 @@ datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/whit
          <http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2011-Nov-29>,
          <http://logd.tw.rpi.edu/source/data-gov/file/4383/version/2011-Nov-29/conversion/data-gov-4383-2011-Nov-29.void.ttl>;
       foaf:primaryTopic    <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/dataset/1>;
-      void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl>;
+      void:dataDump <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/__PIVOT_epoch/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl>;
    ]
 .
 <http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/dataset/1>
@@ -431,7 +431,7 @@ datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/whit
    dcterms:date "2012-01-19"^^xsd:date;
 .
 
-<http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/datafaqs.localhost/epochs/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl>
+<http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/__PIVOT_epoch/2012-01-19/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/post.ttl>
    formats:media_type <http://www.w3.org/ns/formats/Turtle>;
 .
 <http://www.w3.org/ns/formats/Turtle> 
