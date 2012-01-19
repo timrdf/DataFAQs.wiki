@@ -348,5 +348,8 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
 <http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_faqt/sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub.org/dataset/farmers-markets-geographic-data-united-states/__PIVOT_epoch/2012-01-19/evaluation.ttl>
    formats:media_type <http://www.w3.org/ns/formats/Turtle>;
 .
-<http://www.w3.org/ns/formats/Turtle> rdfs:label "Turtle"; dcterms:identifier "text/turtle" .
+<http://www.w3.org/ns/formats/Turtle> 
+   rdfs:label "Turtle"; 
+   dcterms:identifier "text/turtle";
+.
 ```
