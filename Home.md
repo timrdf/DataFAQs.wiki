@@ -39,6 +39,7 @@ About datasets:
 Analyzing what we have:
 
 * [[LODSPeaKr]] - Linked Data publishing kit that we're using to analyze the [[FAqT Brick]].
+* [[Evaluating evaluators]]
 
 Some implementation details:
 
