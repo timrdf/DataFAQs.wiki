@@ -45,6 +45,7 @@ Some implementation details:
 * [[Installing DataFAQs]]
 * [[DATAFAQS environment variables]]
 * [[Errors]]
+* [[Prototype deployment details]]
 
 Related work:
 
