@@ -6,9 +6,11 @@
 This page has my DataFAQs-specific notes about lodspeakr. I'm putting the more general stuff onto his wiki directly.
 
 When loading http://sparql.tw.rpi.edu/datafaqs/epoch, show:
+
 * A list of epochs (the number of faqts used, and the number of datasets evaluated)
 
 When loading http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-21, show:
+
 * The three configuration graphs (datasets, faqt-services, dataset-references) with dump links.
 * The faqt service description graphs (with triple count and dump links)
 * The dataset description graphs (with triple count and dump links)
