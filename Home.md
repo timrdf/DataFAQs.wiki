@@ -23,9 +23,9 @@ About FAqT evaluation services:
 
 * [[SADI Semantic Web Services framework]] - an existing web services framework (that finally got it right!)
 * [[FAqT Service]] - SADI service that evaluates datasets
-* [[Sample FAqT deployment]]
-* [[FAqT Brick]] - accumulation of FAqT evaluations of datasets over time.
 * [[FAqT Vocabulary]] - that FAqTs can/should use to be helpful in a DataFAQs environment.
+* [[Sample FAqT deployment]] - they sit on the web and wait for datasets to evaluate.
+* [[FAqT Brick]] - accumulation of FAqT evaluations of datasets over time.
 * [[DataFAQs Core Services]] - FAqTs that provide configurations for a [[FAqT Brick]].
 
 About datasets:
