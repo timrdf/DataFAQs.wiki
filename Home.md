@@ -21,7 +21,7 @@ Why we're doing this:
 
 About FAqT evaluation services:
 
-* [[SADI Semantic Web Services framework]] - An existing web services framework (that finally got it right!)
+* [[SADI Semantic Web Services framework]] - an existing web services framework (that finally got it right!)
 * [[FAqT Service]] - SADI service that evaluates datasets
 * [[Sample FAqT deployment]]
 * [[FAqT Brick]] - accumulation of FAqT evaluations of datasets over time.
