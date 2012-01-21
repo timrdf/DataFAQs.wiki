@@ -24,3 +24,7 @@ This is not implemented. This will likely happen before Virtuoso.
 ### DATAFAQS_PUBLISH_VIRTUOSO
 
 This is not implemented yet. Implementation will be taken from csv2rdf4lod-automation when we get some motivation to adopt Virtuoso. 
+
+### CSV2RDF4LOD_HOME
+
+### TDBROOT
