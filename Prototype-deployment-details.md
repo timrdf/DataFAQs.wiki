@@ -3,14 +3,14 @@
 Get the DataFAQs utilities:
 
 * `cd /opt`
-* `git://github.com/timrdf/DataFAQs.git`
+* `sudo git clone git://github.com/timrdf/DataFAQs.git`
 
 Get some dependencies:
 
 csv2rdf4lod-automation
 
 * `cd /opt`
-* `git pull git://github.com/timrdf/csv2rdf4lod-automation.git`
+* `sudo git clone git://github.com/timrdf/csv2rdf4lod-automation.git`
 * `./install.sh`
 
 tdb
@@ -50,6 +50,14 @@ export CSV2RDF4LOD_HOME="/opt/csv2rdf4lod-automation"
 export TDB_HOME="/opt/tdb/TDB-0.8.10/"
 ```
 
-`sudo ln -s /srv/DataFAQs/default/faqt-brick /var/www/datafaqs/dump`
+Link the [[FAqT Brick]] to the web:
 
-http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_epoch
+* `sudo ln -s /srv/DataFAQs/default/faqt-brick /var/www/datafaqs/dump`
+* Browse around http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_epoch
+
+Turn on SPARQL endpoint:
+
+
+Deploy lodspeakr:
+
+* http://aquarius.tw.rpi.edu/datafaqs-view/special/index shows classes in default graph (we aren't using the default graph)
