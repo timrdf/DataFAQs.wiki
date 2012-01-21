@@ -60,8 +60,16 @@ Link the [[FAqT Brick]] to the web:
 * `sudo ln -s /srv/DataFAQs/default/faqt-brick /var/www/datafaqs/dump`
 * Browse around http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_epoch
 
+If tdb didn't load during epoch creation, load the triple store:
+
+* `df-load-triple-store.sh --recursive-by-sd-name`
+
 Turn on the SPARQL endpoint:
 
+* `cd /opt/fuseki/Fuseki-0.2.0`
+* `./fuseki-server --loc=/srv/DataFAQs/default/faqt-brick/tdb /datafaqs`
+* Check that http://sparql.tw.rpi.edu:3030/datafaqs/query says "Error 404: Service Description"
+* Check [what graphs are in the endpoint](http://sparql.tw.rpi.edu:3030/datafaqs/query?query=SELECT%20distinct%20%3Fg%0AWHERE%20%7B%20graph%20%3Fg%20%0A%20%20%20%7B%20%5B%5D%20a%20%5B%5D%20%7D%0A%7D%0A&output=xml>)
 
 Deploy lodspeakr:
 
