@@ -49,3 +49,7 @@ export DATAFAQS_PUBLISH_METADATA_GRAPH_NAME="http://www.w3.org/ns/sparql-service
 export CSV2RDF4LOD_HOME="/opt/csv2rdf4lod-automation"
 export TDB_HOME="/opt/tdb/TDB-0.8.10/"
 ```
+
+`sudo ln -s /srv/DataFAQs/default/faqt-brick /var/www/datafaqs/dump`
+
+http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_epoch
