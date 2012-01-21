@@ -3,7 +3,7 @@
 * http://lodspeakr.org/
 * https://github.com/alangrafu/lodspeakr/wiki
 
-This page has my DataFAQs-specific notes about lodspeakr. I'm putting the more general stuff onto his wiki directly.
+This page has my DataFAQs-specific notes about lodspeakr. I'm putting the more general stuff onto his wiki directly. I've forked Alvaro's lodspeakr at https://github.com/timrdf/DataFAQs-lodspeakr to contain datafaqs-specific models and views. The plan it to always merge his latest into mine, with the only difference being my models and views.
 
 When loading http://sparql.tw.rpi.edu/datafaqs/epoch, show:
 
