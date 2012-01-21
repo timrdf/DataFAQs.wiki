@@ -53,7 +53,7 @@ export TDBROOT="/opt/tdb/TDB-0.8.10/"
 Create an epoch (see [[FAqT Brick]]):
 
 * `cd /srv/DataFAQs/default/faqt-brick`
-* `df-epoch.sh`
+* `/opt/DataFAQs/bin/df-epoch.sh`
 
 Link the [[FAqT Brick]] to the web:
 
