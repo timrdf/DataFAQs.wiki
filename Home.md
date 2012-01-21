@@ -21,8 +21,8 @@ Why we're doing this:
 
 About FAqT evaluation services:
 
-* [[SADI Semantic Web Services framework]] - an existing web services framework (that finally got it right!)
-* [[FAqT Service]] - SADI service that evaluates datasets
+* [[SADI Semantic Web Services framework]] - an existing web services framework (that finally got it right!).
+* [[FAqT Service]] - SADI service that evaluates datasets.
 * [[FAqT Vocabulary]] - that FAqTs can/should use to be helpful in a DataFAQs environment.
 * [[Sample FAqT deployment]] - they sit on the web and wait for datasets to evaluate.
 * [[FAqT Brick]] - accumulation of FAqT evaluations of datasets over time.
@@ -31,10 +31,10 @@ About FAqT evaluation services:
 About datasets:
 
 * [[CKAN]] - An existing dataset cataloging architecture.
-* [[CKAN lodcloud RDF vocabulary]]
-* [[Missing CKAN API Key]]
-* DCAT Data Catalog Vocabulary
-* LOD Cloud
+* [[CKAN lodcloud RDF vocabulary]] - an RDFS encoding of the implicit relations encoded by the lodcloud group.
+* [[Missing CKAN API Key]] - is needed to make changes to CKAN via their API.
+* DCAT Data Catalog Vocabulary - another convention from which one can find out about datasets.
+* LOD Cloud - the subset of Linked Data that is in the lodcloud CKAN group.
 
 Some implementation details:
 
