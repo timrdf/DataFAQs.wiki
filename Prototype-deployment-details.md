@@ -33,7 +33,7 @@ rapper is needed to retrieve and reserialize RDF (and count triples)
 
 Set up a [[FAqT Brick]]:
 
-* `sudo mkdir /srv/DataFAQs;`
+* `sudo mkdir /srv/DataFAQs`
 * `sudo chown user:group /srv/DataFAQs`
 * `mkdir -p /srv/DataFAQs/default/faqt-brick`
 
