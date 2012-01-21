@@ -7,27 +7,27 @@ Get the DataFAQs utilities:
 
 Get some dependencies:
 
-csv2rdf4lod-automation
+csv2rdf4lod-automation is needed for a couple of RDF-handling utilities.
 
 * `cd /opt`
 * `sudo git clone git://github.com/timrdf/csv2rdf4lod-automation.git`
 * `./install.sh`
 
-tdb
+tdb is needed to create a triple store of the RDF files accumulated in the [[FAqT Brick]]
 
 * `sudo mkdir /opt/tdb`
 * `cd /opt/tdb`
 * `wget http://sourceforge.net/projects/jena/files/TDB/TDB-0.8.10/tdb-0.8.10.zip/download`
 * `gunzip`
 
-fuseki
+fuseki is needed to expose the tdb triple store as a SPARQL endpoint
 
 * `sudo mkdir /opt/fuseki`
 * `cd /opt/fuseki`
 * `wget http://openjena.org/repo/org/openjena/fuseki/0.2.0/fuseki-0.2.0.zip`
 * `gunzip`
 
-rapper
+rapper is needed to retrieve and reserialize RDF (and count triples)
 
 * see "rapper" [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation---complete)
 
@@ -37,7 +37,7 @@ Set up a [[FAqT Brick]]:
 * `sudo chown user:group /srv/DataFAQs`
 * `mkdir -p /srv/DataFAQs/default/faqt-brick`
 
-Add the following [environment variables](DATAFAQS environment variables) in `/srv/DataFAQs/default/faqt-brick/datafaqs-source-me.sh`:
+Set the following [environment variables](DATAFAQS environment variables) in `/srv/DataFAQs/default/faqt-brick/datafaqs-source-me.sh`:
 
 ```
 export DATAFAQS_HOME="/opt/DataFAQs"
@@ -50,12 +50,17 @@ export CSV2RDF4LOD_HOME="/opt/csv2rdf4lod-automation"
 export TDB_HOME="/opt/tdb/TDB-0.8.10/"
 ```
 
+Create an epoch (see [[FAqT Brick]]):
+
+* `cd /srv/DataFAQs/default/faqt-brick`
+* `df-epoch.sh`
+
 Link the [[FAqT Brick]] to the web:
 
 * `sudo ln -s /srv/DataFAQs/default/faqt-brick /var/www/datafaqs/dump`
 * Browse around http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_epoch
 
-Turn on SPARQL endpoint:
+Turn on the SPARQL endpoint:
 
 
 Deploy lodspeakr:
