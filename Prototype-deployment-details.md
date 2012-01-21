@@ -75,7 +75,11 @@ Deploy lodspeakr:
 
 (aquarius.tw)
 
-* `cd /opt`
-* `bash < <(curl -Ls http://purl.org/twc/datafaqs/install)`
+* `mkdir /var/www/datafaqs`
+* `cd /var/www/datafaqs`
+* `bash < <(curl -Ls http://purl.org/twc/datafaqs-lodspeakr/install)`
+    * Answer 1/3: `http://aquarius.tw.rpi.edu/`
+    * Answer 2/3: (hit enter for default)
+    * Answer 3/3: `http://sparql.tw.rpi.edu:3030/datafaqs/query`
 * `sudo git clone git://github.com/timrdf/DataFAQs-lodspeakr.git`
 * http://aquarius.tw.rpi.edu/datafaqs-view/special/index shows classes in default graph (we aren't using the default graph)
