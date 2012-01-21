@@ -36,6 +36,10 @@ About datasets:
 * DCAT Data Catalog Vocabulary - another convention from which one can find out about datasets.
 * LOD Cloud - the subset of Linked Data that is in the lodcloud CKAN group.
 
+Analyzing what we have:
+
+* [[LODSPeaKr]] - Linked Data publishing kit that we're using to analyze the [[FAqT Brick]].
+
 Some implementation details:
 
 * [[Installing DataFAQs]]
