@@ -14,3 +14,39 @@ To realize its value, Linked Data must be _used_. But how _good_ is any part of 
 
 
 <center><img src="https://github.com/timrdf/DataFAQs/raw/master/doc/DataFAQs-framework.png" alt="DataFAQs framework illustration" width="80%"/></center>
+
+Why we're doing this:
+
+* [[Data Quality]]
+
+About FAqT evaluation services:
+
+* [[SADI Semantic Web Services framework]]
+* [[FAqT Service]]
+* [[Sample FAqT deployment]]
+* [[FAqT Brick]]
+* [[FAqT Vocabulary]]
+* [[DataFAQs Core Services]]
+
+About datasets:
+
+* [[CKAN]]
+* [[CKAN lodcloud RDF vocabulary]]
+* [[Missing CKAN API Key]]
+* DCAT Data Catalog Vocabulary
+* LOD Cloud
+
+Some implementation details:
+
+* [[Installing DataFAQs]]
+* [[DATAFAQS environment variables]]
+* [[Errors]]
+
+Related work:
+
+* Pedantic Web Group
+* Integration tools
+* Validation tools
+* Testing apparatuses
+* frbr:lebo2012datafaqs
+
