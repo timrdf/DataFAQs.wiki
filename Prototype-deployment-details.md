@@ -78,7 +78,7 @@ Deploy lodspeakr:
 * `mkdir /var/www/datafaqs`
 * `cd /var/www/datafaqs`
 * `bash < <(curl -Ls http://purl.org/twc/datafaqs-lodspeakr/install)`
-    * Answer 1/3: `http://aquarius.tw.rpi.edu/`
+    * Answer 1/3: `http://aquarius.tw.rpi.edu/datafaqs/`
     * Answer 2/3: (hit enter for default)
     * Answer 3/3: `http://sparql.tw.rpi.edu:3030/datafaqs/query`
 * http://aquarius.tw.rpi.edu/datafaqs/DataFAQs-lodspeakr
