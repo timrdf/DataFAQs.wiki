@@ -55,6 +55,8 @@ value_of_state:SC
              govtrackusgov:SC .
 ```
 
+Many semantic web developers would agree that some of the modeling above is slightly better than the modeling that follows:
+
 ```
 @prefix : 
   <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04/> .
