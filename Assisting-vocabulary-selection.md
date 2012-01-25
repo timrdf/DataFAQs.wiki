@@ -1,4 +1,4 @@
-How does DataFAQs play a role in vocabulary selection? Would DataFAQs be used as part of an iterative process? 
+How does [DataFAQs](https://github.com/timrdf/DataFAQs/wiki) play a role in vocabulary selection? Would DataFAQs be used as part of an iterative process? 
 
 The vocabulary that one chooses to model their domain is critically important. Although many vocabularies may adequately communicate the topic of our interests, some vocabularies have more **practical** value than others.
 
