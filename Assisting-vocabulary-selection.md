@@ -22,40 +22,50 @@ To take an example from [our most recent conversion](http://thedatahub.org/datas
 
 
 :congressperson_49 
+
   dcterms:isReferencedBy 
    <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04> ;
    void:inDataset 
     <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04> ;
+
    a local_vocab:Congressperson , foaf:Person ;
+
    foaf:firstName "John" ;
    foaf:family_name "BULL" ;
-   e1:congress biographical-directory-of-the-united-states-congress:congress_0 ;
-   foaf:memberOf biographical-directory-of-the-united-states-congress:congress_0 ;
+
+   e1:congress   biographical-directory-of-the-united-states-congress:congress_0 ;
+   foaf:memberOf biographical-directory-of-the-united-states-congress:congress_0 ; # sic
    foaf:workInfoHomepage <http://bioguide.congress.gov/scripts/biodisplay.pl?index=B001047> , 
-<http://bioguide.congress.gov/scripts/guidedisplay.pl?index=B001047> , 
-<http://bioguide.congress.gov/scripts/bib
-display.pl?index=B001047> ;
+                         <http://bioguide.congress.gov/scripts/guidedisplay.pl?index=B001047> , 
+                         <http://bioguide.congress.gov/scripts/bibdisplay.pl?index=B001047> ;
+
    con:preferredURI      biographical-directory-of-the-united-states-congress:B001047 ;
    prov:specializationOf biographical-directory-of-the-united-states-congress:B001047 ;
+
    e1:doc "2012-01-04T02:12:01" ;
    dbpediaprop:state value_of_state:SC; 
 .
 
 value_of_state:SC 
    dcterms:identifier "SC" ;
-   rdfs:label "SC" ;
-   owl:sameAs dbpedia:South_Carolina , <http://sws.geonames.org/4597040/> , govtrackusgov:SC .
+   rdfs:label         "SC" ;
+   owl:sameAs dbpedia:South_Carolina , 
+             <http://sws.geonames.org/4597040/> , 
+             govtrackusgov:SC .
 ```
 
 ```
-@prefix : <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04/> .
-@prefix raw: <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/vocab/raw/> .
+@prefix : 
+  <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04/> .
+@prefix raw: 
+  <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/vocab/raw/> .
 
 :thing_49 
   dcterms:isReferencedBy 
   <http://localhost/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04> ;
   void:inDataset 
   <http://localhost/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04> ;
+
    raw:first_name "John" ;
    raw:last_name  "BULL" ;
    raw:congress   "0" ;
