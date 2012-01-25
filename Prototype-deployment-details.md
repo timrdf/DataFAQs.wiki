@@ -48,6 +48,7 @@ export DATAFAQS_PUBLISH_THROUGHOUT_EPOCH="true"
 export DATAFAQS_PUBLISH_METADATA_GRAPH_NAME="http://www.w3.org/ns/sparql-service-description#NamedGraph"
 export CSV2RDF4LOD_HOME="/opt/csv2rdf4lod-automation"
 export TDBROOT="/opt/tdb/TDB-0.8.10/"
+export PATH=$PATH`/opt/DataFAQs/bin/df-situate-paths.sh`
 ```
 
 Create an epoch (see [[FAqT Brick]]):
