@@ -43,7 +43,7 @@ Set the following [environment variables](DATAFAQS environment variables) in `/s
 export DATAFAQS_HOME="/opt/DataFAQs"
 export DATAFAQS_BASE_URI="http://sparql.tw.rpi.edu"
 export DATAFAQS_PUBLISH_TDB="true"
-export DATAFAQS_PUBLISH_TDB_DIR="" # Will be set by df-epoch.sh
+export DATAFAQS_PUBLISH_TDB_DIR="/srv/DataFAQs/default/faqt-brick/tdb"
 export DATAFAQS_PUBLISH_THROUGHOUT_EPOCH="true"
 export DATAFAQS_PUBLISH_METADATA_GRAPH_NAME="http://www.w3.org/ns/sparql-service-description#NamedGraph"
 export CSV2RDF4LOD_HOME="/opt/csv2rdf4lod-automation"
