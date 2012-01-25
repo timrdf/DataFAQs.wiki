@@ -26,8 +26,8 @@ To take an example from [our most recent conversion](http://thedatahub.org/datas
 
 :congressperson_49 
 
-  dcterms:isReferencedBy 
-   <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04> ;
+   dcterms:isReferencedBy 
+    <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04> ;
    void:inDataset 
     <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04> ;
 
