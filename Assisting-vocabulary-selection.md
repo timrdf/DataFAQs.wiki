@@ -9,6 +9,7 @@ To take an example from [our most recent conversion](http://thedatahub.org/datas
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix void:    <http://rdfs.org/ns/void#> .
 @prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+
 @prefix local_vocab: 
   <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/vocab/> .
 @prefix e1: 
