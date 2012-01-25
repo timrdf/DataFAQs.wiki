@@ -31,7 +31,7 @@ To take an example from [our most recent conversion](http://thedatahub.org/datas
 
    a local_vocab:Congressperson , foaf:Person ;
 
-   foaf:firstName "John" ;
+   foaf:firstName   "John" ;
    foaf:family_name "BULL" ;
 
    e1:congress   biographical-directory-of-the-united-states-congress:congress_0 ;
