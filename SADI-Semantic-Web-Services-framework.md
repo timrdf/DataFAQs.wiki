@@ -334,3 +334,4 @@ Resolved:
 * http://knoesis.org/library/resource.php?id=750 (from http://lists.w3.org/Archives/Public/public-semweb-lifesci/2012Jan/0001.html)
 * http://code.google.com/p/sadi/wiki/StandardsComparison
 * http://restdesc.org/
+* <http://www.w3.org/mid/08AE3015BD5DF149951910A5E851F010B7B918@MAIL-02.io-informatics.com>
