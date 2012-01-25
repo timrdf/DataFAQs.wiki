@@ -1,6 +1,6 @@
 How does DataFAQs play a role in vocabulary selection? Would DataFAQs be used as part of an iterative process? 
 
-The vocabulary that one chooses to model their domain is critically important. Although many vocabularies may adequately communicate our interests, some vocabularies have more practical value than others.
+The vocabulary that one chooses to model their domain is critically important. Although many vocabularies may adequately communicate our interests, some vocabularies have more **practical** value than others.
 
 To take an example from [our most recent conversion](http://thedatahub.org/dataset/biographical-directory-of-the-united-states-congress#), consider:
 
