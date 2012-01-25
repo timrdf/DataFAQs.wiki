@@ -83,6 +83,10 @@ Many semantic web developers would agree that some of the modeling above is slig
    ov:csvRow      "49"^^xsd:integer .
 ```
 
+But what, **exactly** is better about? Well, lots of things. Different people are concerned about different aspects of the difference shown above.
+
+DataFAQs is not designed to declare authoritative quality of the datasets it comes by. Instead, it is a **framework** to allow interested stakeholders to express, survey, and understand the aspects of quality that they and others value. This increased community understanding -- accelerated by automated, asynchronous feedback -- provides the basis for stakeholders to make better, more informed decisions about the vocabulary that they use. Those decisions are based on concrete, qualitative information that is provided **by the community**, **for the community**. DataFAQs just connects all of the dots, accumulates perspectives on datasets, and allows you to explore what the community thinks about your dataset.
+
 DataFAQs can and will be used to assist vocabulary selection.
 
-It is important to remember that DataFAQs is not only a resource that provides "grades" for datasets that you ask it about. More importantly, it is a **framework** that allows any stakeholder to reflect their needs, interests, or preferences when it comes to the quality of any dataset.
+It is important to remember that DataFAQs is not only a resource that provides "grades" for datasets that you point it to. More importantly, it is a **framework** that allows any stakeholder to reflect their needs, interests, or preferences when it comes to the quality of any dataset.
