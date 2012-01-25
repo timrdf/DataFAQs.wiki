@@ -93,6 +93,7 @@ But what, **exactly** is better about? Well, lots of things. Different people ar
 * ACK! Someone starting using `foaf:memberOf`, when that URI is not defined in the foaf namespace! That violates Linked Data principles. On the other hand, it's pretty obvious what it is -- it's the inverse of `foaf:member` and we **can** use it and have systems recognize it even without the FOAF Elite defining it in their vocabulary. Practicality can trump principles. Depending on who you ask.
 * We might not know what `local_vocab:Congressperson` is, but at least we know it's a kind of person foaf:Person. We can work with that.
 * `dbpediaprop:state :SC` is way better than `raw:state "SC"` because lots of people run to dbpedia for example data, so more people will start using `dbpediaprop:state`. But when more people start using it without clear, established rules, they they'll use it inconsistently. So the relation will have many meanings and runs the risk of becoming *meaningless*.
+* That is so redundant! `dcterms:isReferencedBy` **AND** `void:inDataset`?! Well, some recognize one, some recognize others. What if we want to talk to both of them? We say both.
 
 ### DataFAQs: the evaluation framework that gives you a voice.
 
