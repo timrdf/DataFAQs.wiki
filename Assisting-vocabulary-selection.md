@@ -5,15 +5,20 @@ The vocabulary that one chooses to model their domain is critically important. A
 To take an example from [our most recent conversion](http://thedatahub.org/dataset/biographical-directory-of-the-united-states-congress#), consider two alternate RDF forms of the same tabular row:
 
 ```
-@prefix : <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04/> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix void: <http://rdfs.org/ns/void#> .
-@prefix foaf: <http://xmlns.com/foaf/0.1/> .
-@prefix local_vocab: <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/vocab/> .
-@prefix e1: <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/vocab/enhancement/1/> .
-@prefix biographical-directory-of-the-united-states-congress: <http://localhost/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/> .
-@prefix value_of_state: <http://localhost/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/value-of/state/> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void:    <http://rdfs.org/ns/void#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix local_vocab: 
+  <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/vocab/> .
+@prefix e1: 
+  <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/vocab/enhancement/1/> .
+@prefix biographical-directory-of-the-united-states-congress: 
+  <http://localhost/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/> .
+@prefix value_of_state: 
+  <http://localhost/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/value-of/state/> .
+@prefix :      
+  <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04/> .
 
 
 :congressperson_49 
