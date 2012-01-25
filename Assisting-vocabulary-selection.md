@@ -90,6 +90,7 @@ But what, **exactly** is better about? Well, lots of things. Different people ar
 * `e1:congress` is way better than `raw:congress` because its value is a URI that can be further described. Being stuck with `raw:congress`'s value "0" is very uninformative. What do I do with zero? At very least, we can type the `biographical-directory-of-the-united-states-congress:congress_0 ` and start describing it's temporal interval, etc.
 * ACK! Someone starting using `foaf:memberOf`, when that URI is not defined in the foaf namespace! That violates Linked Data principles. On the other hand, it's pretty obvious what it is -- it's the inverse of `foaf:member` and we **can** use it and have systems recognize it even without the FOAF Elite defining it in their vocabulary. Practicality can trump principles. Depending on who you ask.
 * We might not know what local_vocab:Congressperson is, but at least we know it's a kind of person foaf:Person. We can work with that.
+* `dbpediaprop:state :SC` is way better than `raw:state "SC"` because lots of people run to dbpedia for example data, so more people will start using `dbpediaprop:state`. But when more people start using it without clear, established rules, they they'll use it inconsistently. So the relation will have many meanings and runs the risk of becoming *meaningless*.
 
 ### DataFAQs: the evaluation framework that gives you a voice.
 
