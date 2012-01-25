@@ -83,6 +83,15 @@ Many semantic web developers would agree that some of the modeling above is slig
    ov:csvRow      "49"^^xsd:integer .
 ```
 
+Some claims about quality may include:
+
+* `foaf:firstName` is way better than `raw:first_name` because 400 systems recognize it and display it.
+* `raw:p_url` as a URI and label is incomprehensible to anyone that did not build this database. And it's a literal, which means that RDF agents will not know that it can be resolved on the web. Using `foaf:workInfoHomepage` is way better because it already exists to associate a person with their work homepages. And systems recognize foaf already. And people know foaf already.
+* `e1:congress` is way better than `raw:congress` because its value is a URI that can be further described. Being stuck with `raw:congress`'s value "0" is very uninformative. What do I do with zero? At very least, we can type the `biographical-directory-of-the-united-states-congress:congress_0 ` and start describing it's temporal interval, etc.
+* ACK! Someone starting using `foaf:memberOf`, when that URI is not defined in the foaf namespace! That violates Linked Data principles. On the other hand, it's pretty obvious what it is -- it's the inverse of `foaf:member` and we **can** use it and have systems recognize it even without the FOAF Elite defining it in their vocabulary. Practicality can trump principles. Depending on who you ask.
+* We might not know what local_vocab:Congressperson is, but at least we know it's a kind of person foaf:Person. We can work with that.
+
+
 But what, **exactly** is better about? Well, lots of things. Different people are concerned about different aspects of the difference shown above.
 
 DataFAQs is not designed to declare authoritative quality of the datasets it comes by. Instead, it is a **framework** to allow interested stakeholders to express, survey, and understand the aspects of quality that they and others value. This increased community understanding -- accelerated by automated, asynchronous feedback -- provides the basis for stakeholders to make better, more informed decisions about the vocabulary that they use. Those decisions are based on concrete, qualitative information that is provided **by the community**, **for the community**. DataFAQs just connects all of the dots, accumulates perspectives on datasets, and allows you to explore what the community thinks about your dataset.
