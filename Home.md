@@ -18,6 +18,7 @@ To realize its value, Linked Data must be _used_. But how _good_ is any part of 
 Why we're doing this:
 
 * [[Data Quality]]
+    * [[Assisting vocabulary selection]]
 
 About FAqT evaluation services:
 
