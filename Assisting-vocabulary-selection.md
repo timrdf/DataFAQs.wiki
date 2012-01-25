@@ -4,6 +4,7 @@ The vocabulary that one chooses to model their domain is critically important. A
 
 To take an example from our most recent conversion, consider:
 
+```
 :congressperson_49 
   dcterms:isReferencedBy 
    <http://logd.tw.rpi.edu/source/congress-gov/dataset/biographical-directory-of-the-united-states-congress/version/2012-Jan-04> ;
@@ -20,7 +21,7 @@ display.pl?index=B001047> ;
    prov:specializationOf biographical-directory-of-the-united-states-congress:B001047 ;
    e1:doc "2012-01-04T02:12:01" ;
    dbpediaprop:state value_of_state:SC ;
-
+```
 
 DataFAQs can and will be used to assist vocabulary selection.
 
