@@ -113,5 +113,5 @@ DataFAQs connects data publishers with potential data consumers.
 
 * Data publishers list their datasets on CKAN, an existing dataset collection infrastructure that is available at http://thedatahub.org.
 * Datasets are evaluated by *evaluation services* that data consumers and curators deploy in their part of the web and register in an **evaluation service catalog** (e.g. [here](http://sadiframework.org/registry/services)). The evaluation services follow the existing [[SADI Semantic Web Services framework]], which accepts RDF descriptions of a dataset and returns an RDF description of its evaluation. 
-* The dataset evaluations are periodically accumulated, which creates a three dimensional basis (dataset, evaluation service, and time) for community analysis. 
+* The dataset evaluations are periodically accumulated, which creates a three dimensional basis ([dataset, evaluation service, and time](FAqT Brick)) for community analysis. 
 * DataFAQs exposes these accumulated evaluations through a website that provides custom views tailored to the data publisher, consumer, or curator. Specific quality measures can be viewed over time to see how the LOD cloud changes.
