@@ -27,7 +27,7 @@ About FAqT evaluation services:
 * [[FAqT Vocabulary]] - that FAqTs can/should use to be helpful in a DataFAQs environment.
 * [[Sample FAqT deployment]] - they sit on the web and wait for datasets to evaluate.
 * [[FAqT Brick]] - accumulation of FAqT evaluations of datasets over time.
-* [[DataFAQs Core Services]] - FAqTs that provide configurations for a [[FAqT Brick]].
+* [[DataFAQs Core Services]] - SADI services that provide configurations for a [[FAqT Brick]].
 
 About datasets:
 
