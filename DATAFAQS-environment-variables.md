@@ -15,6 +15,8 @@ When creating a new epoch with [df-epoch](https://github.com/timrdf/DataFAQs/blo
 
 defaults to `http://www.w3.org/ns/sparql-service-description#NamedGraph`
 
+### DATAFAQS_LOG_DIR
+
 ### DATAFAQS_PUBLISH_TDB
 
 ### DATAFAQS_PUBLISH_ALLEGROGRAPH
