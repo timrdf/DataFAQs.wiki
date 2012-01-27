@@ -15,6 +15,7 @@ http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation re
 * https://github.com/cgueret/CKAN-network-builder
 * http://labs.mondeca.com/sparqlEndpointsStatus/
 * http://ckan.org/2012/01/09/qa-on-thedatahub/
+* <http://ideas.okfn.org/ideas/375/opendata-validation-service> "The project aims at providing a web app to check for "Openness" of data catalogs and individual entries..." openness" as a dimension of quality...
 
 ### Other listings
 
