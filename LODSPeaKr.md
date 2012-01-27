@@ -16,3 +16,15 @@ When loading http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-21, show:
 * The dataset description graphs (with triple count and dump links)
 * The evaluation description graphs (with triple count and dump links).
     * % passed instances in evaluation
+
+```
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+PREFIX prov: <http://www.w3.org/ns/prov-o/>
+SELECT distinct ?s ?a
+WHERE {
+  GRAPH ?g  {
+ ?s prov:specializationOf ?a
+  }
+}order by ?s
+```
