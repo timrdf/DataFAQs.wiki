@@ -44,3 +44,7 @@ WHERE {
   filter(?type!=datafaqs:EvaluatedDataset)
 }
 ```
+
+list the faqts and the size of the self-describing graphs across epochs.
+
+list the datasets and the size of the description graphs across epochs.
