@@ -48,3 +48,17 @@ WHERE {
 list the faqts and the size of the self-describing graphs across epochs.
 
 list the datasets and the size of the description graphs across epochs.
+
+Data dumps for the graphs in the endpoint:
+
+```
+PREFIX void: <http://rdfs.org/ns/void#>
+PREFIX sd:   <http://www.w3.org/ns/sparql-service-description#>
+SELECT distinct ?name ?dump
+WHERE {
+  GRAPH ?g {
+     [] sd:name ?name;
+        sd:graph [ void:dataDump ?dump ] .
+  }
+}
+```
