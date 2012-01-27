@@ -5,8 +5,9 @@
 
 This page has my DataFAQs-specific notes about lodspeakr. I'm putting the more general stuff onto his wiki directly. I've forked Alvaro's lodspeakr at https://github.com/timrdf/DataFAQs-lodspeakr to contain datafaqs-specific models and views. The plan it to always merge his latest into mine, with the only difference being my models and views.
 
-### pieces of DataFAQs' lodspeakr
+### Pieces of DataFAQs' lodspeakr
 
+* http://aquarius.tw.rpi.edu/datafaqs
 * http://aquarius.tw.rpi.edu/datafaqs/configure-epoch
 * http://aquarius.tw.rpi.edu/datafaqs/datasets
 * http://aquarius.tw.rpi.edu/datafaqs/namedGraphs
