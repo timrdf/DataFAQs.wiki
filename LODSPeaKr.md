@@ -7,10 +7,10 @@ This page has my DataFAQs-specific notes about lodspeakr. I'm putting the more g
 
 ### Pieces of DataFAQs' lodspeakr
 
-* http://aquarius.tw.rpi.edu/datafaqs
-* http://aquarius.tw.rpi.edu/datafaqs/configure-epoch
-* http://aquarius.tw.rpi.edu/datafaqs/datasets
-* http://aquarius.tw.rpi.edu/datafaqs/namedGraphs
+* http://aquarius.tw.rpi.edu/datafaqs gives an incomplete index.
+* http://aquarius.tw.rpi.edu/datafaqs/configure-epoch queries provenance to assist creating epoch configurations
+* http://aquarius.tw.rpi.edu/datafaqs/datasets the external URIs of datasets analyzed.
+* http://aquarius.tw.rpi.edu/datafaqs/namedGraphs the named graphs and their dump files.
 * under the hood services
     * http://aquarius.tw.rpi.edu/datafaqs/service-history gives the inputs that have been given to a service
 
