@@ -2,6 +2,7 @@ Quality data...
 
 * ... is structured similarly to dataset X using uniform vocabulary.
 * ... is structured similarly to dataset X.
+* ... I [dis]agree with.
 * ... I understand.
 * ... is complete.
 * ... explicitly connects to the data *currently* portrayed in visual artifact X. (e.g. A book's two pages, currently visible)
