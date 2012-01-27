@@ -28,3 +28,19 @@ WHERE {
   }
 }order by ?s
 ```
+
+```
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+PREFIX prov: <http://www.w3.org/ns/prov-o/>
+SELECT distinct ?ephemeral ?type
+WHERE {
+  GRAPH ?g  {
+    ?ephemeral prov:specializationOf <http://thedatahub.org/dataset/morelab>.
+  }
+  GRAPH ?ephemeral {
+    <http://thedatahub.org/dataset/morelab> a ?type
+  }
+  filter(?type!=datafaqs:EvaluatedDataset)
+}
+```
