@@ -1,4 +1,4 @@
-A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service that evaluates a given dataset and provides an RDF-encoded report using the [[FAqT Vocabulary]]. If a FAqT Service is invoked during an evaluation epoch, it becomes part of the [[FAqT Brick]] that accumulates evaluation results.
+A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service that accepts any dataset URI and returns an RDF-encoded evaluation using the [[FAqT Vocabulary]]. If a FAqT Service is invoked during an evaluation epoch, it becomes part of the [[FAqT Brick]] that accumulates evaluation results.
 
 ### How to create a FAqT service
 
