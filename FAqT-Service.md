@@ -38,6 +38,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 * 9105 lodcloud/identity
 * 9106 faqt/sparql-service-description/named-graphs.rpy
 * 9107 csv2rdf4lod-as-ckan.rpy
+* 9108 select-datasets/identity.rpy
 
 invoke with either of:
 
