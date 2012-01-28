@@ -2,7 +2,7 @@ A [SADI](SADI Semantic Web Services framework) service that evaluates a given da
 
 ### How to create a FAqT service
 
-* choose the path of the service, e.g. [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy).rpy
+* choose the name (path) of the service, e.g. [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy).rpy
     * This path will be relative to the source code root AND the deployment URI.
     * e.g. https://github.com/timrdf/DataFAQs/blob/master/ [source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy) and
     *      http://sparql.tw.rpi.edu/services/datafaqs/ [deployed](http://sparql.tw.rpi.edu/services/datafaqs/)
