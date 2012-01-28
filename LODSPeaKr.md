@@ -75,3 +75,19 @@ WHERE {
   }
 }
 ```
+
+```
+PREFIX prov: <http://www.w3.org/ns/prov-o/>
+PREFIX void: <http://rdfs.org/ns/void#>
+PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+
+SELECT distinct ?g ?ephemeral ?dataset
+WHERE {
+  GRAPH <http://datafaqs.tw.rpi.edu/datafaqs/epoch/2012-01-27/config/datasets> {
+    ?dataset a datafaqs:CKANDataset
+  }
+  GRAPH ?g {
+    ?ephemeral prov:specializationOf ?dataset
+  }
+}
+```
