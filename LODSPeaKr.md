@@ -9,7 +9,7 @@ This page has my DataFAQs-specific notes about lodspeakr. I'm putting the more g
 
 * http://aquarius.tw.rpi.edu/datafaqs gives an incomplete index.
 * http://aquarius.tw.rpi.edu/datafaqs/configure-epoch queries provenance to assist creating epoch configurations
-* http://aquarius.tw.rpi.edu/datafaqs/datasets the external URIs of datasets analyzed.
+* http://aquarius.tw.rpi.edu/datafaqs/dataset the external URIs of datasets analyzed.
     * need to go back and create local uris for the external
 * http://aquarius.tw.rpi.edu/datafaqs/epoch shows the epochs available
 * http://aquarius.tw.rpi.edu/datafaqs/namedGraphs the named graphs and their dump files.
