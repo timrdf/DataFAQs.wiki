@@ -58,6 +58,7 @@ where {
 FAqT self-descriptions provided during a given epoch (fill in ?epoch):
 
 ```
+prefix foaf:     <http://xmlns.com/foaf/0.1/>
 prefix void:     <http://rdfs.org/ns/void#>
 prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
 prefix prov:     <http://www.w3.org/ns/prov-o/>
