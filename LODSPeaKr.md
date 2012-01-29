@@ -39,9 +39,9 @@ prefix void:     <http://rdfs.org/ns/void#>
 prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
-select distinct ?g ?epoch ?config ?triples ?name ?dump
+select distinct ?gn ?epoch ?config ?triples ?name ?dump
 where { 
-   graph ?g {
+   graph ?gn {
 
       ?epoch a datafaqs:Epoch ; 
          void:subset ?config 
@@ -65,7 +65,7 @@ prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
 select distinct ?autobio ?triples ?name ?dump
 where { 
-   graph ?g {
+   graph ?gn {
 
       ?epoch  a datafaqs:Epoch; 
          void:subset ?autobio 
@@ -89,7 +89,7 @@ PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 PREFIX prov: <http://www.w3.org/ns/prov-o/>
 SELECT distinct ?s ?a
 WHERE {
-  GRAPH ?g  {
+  GRAPH ?gn  {
  ?s prov:specializationOf ?a
   }
 }order by ?s
@@ -101,7 +101,7 @@ PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 PREFIX prov: <http://www.w3.org/ns/prov-o/>
 SELECT distinct ?ephemeral ?type
 WHERE {
-  GRAPH ?g  {
+  GRAPH ?gn  {
     ?ephemeral prov:specializationOf <http://thedatahub.org/dataset/morelab>.
   }
   GRAPH ?ephemeral {
@@ -122,7 +122,7 @@ PREFIX void: <http://rdfs.org/ns/void#>
 PREFIX sd:   <http://www.w3.org/ns/sparql-service-description#>
 SELECT distinct ?name ?dump
 WHERE {
-  GRAPH ?g {
+  GRAPH ?gn {
      [] sd:name ?name;
         sd:graph [ void:dataDump ?dump ] .
   }
@@ -134,12 +134,12 @@ PREFIX prov: <http://www.w3.org/ns/prov-o/>
 PREFIX void: <http://rdfs.org/ns/void#>
 PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
-SELECT distinct ?g ?ephemeral ?dataset
+SELECT distinct ?gn ?ephemeral ?dataset
 WHERE {
   GRAPH <http://datafaqs.tw.rpi.edu/datafaqs/epoch/2012-01-27/config/datasets> {
     ?dataset a datafaqs:CKANDataset
   }
-  GRAPH ?g {
+  GRAPH ?gn {
     ?ephemeral prov:specializationOf ?dataset
   }
 }
@@ -198,7 +198,7 @@ PREFIX foaf:     <http://xmlns.com/foaf/0.1/>
 
 SELECT distinct ?dataset ?triples ?dump
 WHERE {
-   GRAPH ?g {
+   GRAPH ?gn {
       {{epoch}} void:subset ?abstract .
       []
          a sd:NamedGraph;
@@ -226,7 +226,7 @@ prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
 select distinct ?g ?s ?subset
 where { 
-   graph ?g {
+   graph ?gn {
       ?s a datafaqs:Epoch ; void:subset ?subset
    }
 } order by ?subset ?s ?g
