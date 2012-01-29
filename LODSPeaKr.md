@@ -30,6 +30,51 @@ When loading http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-21, show:
 * The evaluation description graphs (with triple count and dump links).
     * % passed instances in evaluation
 
+### Queries
+
+Configuration Graphs for a given epoch (fill in ?epoch). These graphs list the FAqT evaluation services to apply, the Datasets to evaluate, and references from which to obtain additional dataset descriptions.
+
+```
+prefix void:     <http://rdfs.org/ns/void#>
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+
+select distinct ?g ?epoch ?subset
+where { 
+   graph ?g {
+      ?epoch a datafaqs:Epoch ; void:subset ?subset .
+      ?subset a datafaqs:EpochConfigurationGraph .
+   }
+} order by ?subset ?s ?g
+```
+
+FAqT self-descriptions provided during a given epoch (fill in ?epoch):
+
+```
+prefix void:     <http://rdfs.org/ns/void#>
+prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
+prefix prov:     <http://www.w3.org/ns/prov-o/>
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+
+select distinct ?autobio ?triples ?name ?dump
+where { 
+   graph ?g {
+
+      ?epoch  a datafaqs:Epoch; 
+         void:subset ?autobio 
+      .
+      ?autobio a prov:Account; 
+         prov:wasAttributedTo ?service; # The service was 
+         foaf:primaryTopic    ?service  # talking about itself.
+      .
+      ?service a datafaqs:FAqTService .
+
+      optional {             ?autobio  void:dataDump ?dump    }
+      optional {             ?autobio  void:triples  ?triples }
+      optional { [] sd:graph ?autobio; sd:name       ?name    }
+   }
+}
+```
+
 ```
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
 PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
@@ -179,45 +224,3 @@ where {
 } order by ?subset ?s ?g
 ```
 
-Configuration Graphs for a given epoch (fill in ?epoch). These graphs list the FAqT evaluation services to apply, the Datasets to evaluate, and references from which to obtain additional dataset descriptions.
-
-```
-prefix void:     <http://rdfs.org/ns/void#>
-prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
-
-select distinct ?g ?epoch ?subset
-where { 
-   graph ?g {
-      ?epoch a datafaqs:Epoch ; void:subset ?subset .
-      ?subset a datafaqs:EpochConfigurationGraph .
-   }
-} order by ?subset ?s ?g
-```
-
-FAqT self-descriptions provided during a given epoch (fill in ?epoch):
-
-```
-prefix void:     <http://rdfs.org/ns/void#>
-prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
-prefix prov:     <http://www.w3.org/ns/prov-o/>
-prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
-
-select distinct ?autobio ?triples ?name ?dump
-where { 
-   graph ?g {
-
-      ?epoch  a datafaqs:Epoch; 
-         void:subset ?autobio 
-      .
-      ?autobio a prov:Account; 
-         prov:wasAttributedTo ?service; # The service was 
-         foaf:primaryTopic    ?service  # talking about itself.
-      .
-      ?service a datafaqs:FAqTService .
-
-      optional {             ?autobio  void:dataDump ?dump    }
-      optional {             ?autobio  void:triples  ?triples }
-      optional { [] sd:graph ?autobio; sd:name       ?name    }
-   }
-}
-```
