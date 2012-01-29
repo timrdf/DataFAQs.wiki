@@ -49,8 +49,8 @@ where {
       ?config a datafaqs:EpochConfigurationGraph .
 
       optional {             ?config  void:triples  ?triples }
-      optional {             ?config  void:dataDump ?dump }
-      optional { [] sd:graph ?config; sd:name       ?name }
+      optional {             ?config  void:dataDump ?dump    }
+      optional { [] sd:graph ?config; sd:name       ?name    }
    }
 } order by desc(?config) ?g ?epoch ?config
 ```
