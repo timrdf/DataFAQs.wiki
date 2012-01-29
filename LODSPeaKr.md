@@ -29,6 +29,8 @@ When loading http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-21, show:
 * The dataset description graphs (with triple count and dump links)
 * The evaluation description graphs (with triple count and dump links).
     * % passed instances in evaluation
+* list the faqts and the size of the self-describing graphs across epochs.
+* list the datasets and the size of the description graphs across epochs.
 
 ### Queries
 
@@ -183,21 +185,27 @@ where {
 }
 ```
 
-list the faqts and the size of the self-describing graphs across epochs.
-
-list the datasets and the size of the description graphs across epochs.
-
-Data dumps for the graphs in the endpoint:
+All named graphs within the SPARQL endpoint, and their size and dump files if available.
 
 ```
 PREFIX void: <http://rdfs.org/ns/void#>
 PREFIX sd:   <http://www.w3.org/ns/sparql-service-description#>
-SELECT distinct ?name ?dump
-WHERE {
-  GRAPH ?gn {
-     [] sd:name ?name;
-        sd:graph [ void:dataDump ?dump ] .
-  }
+
+select distinct ?name ?triples ?dump
+where {
+   graph ?name {
+      [] a []
+   }
+   optional {
+      graph ?meta {
+        [] sd:name  ?name;
+           sd:graph ?graph .
+        ?graph void:dataDump ?dump .
+        optional { 
+           ?graph void:triples ?triples 
+        }
+      }
+   }
 }
 ```
 
