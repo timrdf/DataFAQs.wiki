@@ -133,18 +133,20 @@ where {
 } order by desc(?meta) ?gn ?epoch
 ```
 
-TODO:
+
+How many things have ephemeral versions of more abstract things? TODO: the same ephemeral is specialization of two distinct abstracts. BAD.
 
 ```
-PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
-PREFIX prov: <http://www.w3.org/ns/prov-o/>
-SELECT distinct ?s ?a
-WHERE {
-  GRAPH ?gn  {
- ?s prov:specializationOf ?a
-  }
-}order by ?s
+prefix conversion: <http://purl.org/twc/vocab/conversion/>
+prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#>
+prefix prov:       <http://www.w3.org/ns/prov-o/>
+
+select distinct ?gn ?abstract ?ephemeral
+where {
+   graph ?gn {
+      ?ephemeral prov:specializationOf ?abstract
+   }
+} order by ?abstract ?ephemeral
 ```
 
 ```
