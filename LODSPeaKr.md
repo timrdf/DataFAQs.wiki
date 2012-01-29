@@ -194,7 +194,7 @@ where {
 } order by ?subset ?s ?g
 ```
 
-FAqT self-descriptions for a given epoch (fill in ?epoch):
+FAqT self-descriptions provided during a given epoch (fill in ?epoch):
 
 ```
 prefix void:     <http://rdfs.org/ns/void#>
