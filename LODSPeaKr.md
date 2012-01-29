@@ -179,15 +179,33 @@ where {
 } order by ?subset ?s ?g
 ```
 
+Graphs listing the FAqT evaluation services, Datasets, and dataset references for a given epoch (fill in ?epoch):
+
 ```
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 prefix void: <http://rdfs.org/ns/void#>
 
-select distinct ?g ?s ?subset
+select distinct ?g ?epoch ?subset
 where { 
    graph ?g {
-      ?s a datafaqs:Epoch ; void:subset ?subset .
+      ?epoch a datafaqs:Epoch ; void:subset ?subset .
       ?subset a datafaqs:EpochConfigurationGraph .
    }
 } order by ?subset ?s ?g
+```
+
+FAqT self-descriptions for a given epoch (fill in ?epoch):
+
+```
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+prefix void: <http://rdfs.org/ns/void#>
+
+select distinct ?subset
+where { 
+   graph ?g {
+      ?epoch a datafaqs:Epoch; 
+             void:subset ?subset .
+      ?subset foaf:primaryTopic [ a datafaqs:FAqTService ] .
+   }
+}
 ```
