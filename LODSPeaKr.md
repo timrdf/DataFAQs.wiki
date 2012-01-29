@@ -149,7 +149,7 @@ where {
 } order by ?abstract ?ephemeral
 ```
 
-The binary evaluations from the FAqT evaluation services during a given epoch (fill in ?epoch). Evaluation can also be "unknown". The evaluation graph size and dump are also returned in case it is of interest for inspection.
+The binary evaluations from the FAqT evaluation services during a given epoch (fill in ?epoch). Evaluation can also be "unknown". The evaluation graph size and dump are also returned in case it is of interest for inspection. TODO: there are too many dump files for each evaluation. It seems that all have each others' dump files. BAD.
 
 ```
 prefix dcterms:    <http://purl.org/dc/terms/>
