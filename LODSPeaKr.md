@@ -119,25 +119,30 @@ where {
 The evaluations returned by the FAqT service evaluations when given the Dataset descriptions within the given epoch (fill in ?epoch).
 
 ```
+prefix foaf:     <http://xmlns.com/foaf/0.1/>
 prefix void:     <http://rdfs.org/ns/void#>
 prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
 prefix prov:     <http://www.w3.org/ns/prov-o/>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
-select distinct ?gn ?epoch ?meta ?triples ?name ?dump
+select distinct ?epoch ?from ?account ?triples ?about ?gname ?dump
 where { 
    graph ?gn {
 
       ?epoch a datafaqs:Epoch; 
-         void:subset ?meta 
+         void:subset ?account 
       .
-      ?meta a datafaqs:Evaluation .
-      
-      optional {             ?meta  void:triples  ?triples }
-      optional {             ?meta  void:dataDump ?dump    }
-      optional { [] sd:graph ?meta; sd:name       ?name    }
+      ?account a datafaqs:Evaluation; 
+         foaf:primaryTopic    ?ephemeral;
+         prov:wasAttributedTo ?from
+      .
+      ?ephemeral prov:specializationOf ?about .
+
+      optional {             ?eval  void:triples  ?triples }
+      optional {             ?eval  void:dataDump ?dump    }
+      optional { [] sd:graph ?eval; sd:name       ?gname   }
    }
-} order by desc(?meta) ?gn ?epoch
+} order by desc(?account) ?gn ?epoch
 ```
 
 
