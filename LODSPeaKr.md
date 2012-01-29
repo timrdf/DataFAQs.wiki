@@ -83,6 +83,14 @@ where {
 }
 ```
 
+Dataset descriptions accumulated from dereferencing their URI, their preferredURI, and their VoID file. Other sources of descriptions may be included, based on the behavior of the DatasetReferencer service invoked.
+
+```
+todo
+```
+
+TODO:
+
 ```
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
 PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
