@@ -52,7 +52,7 @@ where {
       optional {             ?config  void:dataDump ?dump    }
       optional { [] sd:graph ?config; sd:name       ?name    }
    }
-} order by desc(?config) ?gn ?epoch ?config
+} order by desc(?config) ?gn ?epoch
 ```
 
 FAqT self-descriptions provided during a given epoch (fill in ?epoch):
