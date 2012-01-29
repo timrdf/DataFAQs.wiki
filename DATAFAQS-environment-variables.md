@@ -25,7 +25,14 @@ This is not implemented. This will likely happen before Virtuoso.
 
 ### DATAFAQS_PUBLISH_VIRTUOSO
 
-This is not implemented yet. Implementation will be taken from csv2rdf4lod-automation when we get some motivation to adopt Virtuoso. 
+if `DATAFAQS_PUBLISH_VIRTUOSO` is true, df-load-triple-store.sh  will load the virtuoso triple store at:
+
+*     CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT
+*     CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH
+*     CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME
+*     CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD
+
+This reuses the [settings from csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Publishing-conversion-results-with-a-Virtuoso-triplestore).
 
 ### CSV2RDF4LOD_HOME
 
