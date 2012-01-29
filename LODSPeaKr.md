@@ -37,22 +37,25 @@ When loading http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-21, show:
 Configuration Graphs for a given epoch (fill in ?epoch). These graphs list the FAqT evaluation services to apply, the Datasets to evaluate, and references from which to obtain additional dataset descriptions.
 
 ```
+prefix dcterms:  <http://purl.org/dc/terms/>
 prefix void:     <http://rdfs.org/ns/void#>
 prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
-select distinct ?gn ?epoch ?config ?triples ?name ?dump
+select distinct ?epoch ?config ?triples ?gname ?dump
 where { 
    graph ?gn {
 
       ?epoch a datafaqs:Epoch; 
-         void:subset ?config 
+         void:subset ?config
+         # TODO dcterms:date ?date
       .
       ?config a datafaqs:EpochConfigurationGraph .
 
       optional {             ?config  void:triples  ?triples }
       optional {             ?config  void:dataDump ?dump    }
-      optional { [] sd:graph ?config; sd:name       ?name    }
+      optional { [] sd:graph ?config; sd:name       ?gname   }
+
    }
 } order by desc(?config) ?gn ?epoch
 ```
