@@ -36,15 +36,23 @@ Configuration Graphs for a given epoch (fill in ?epoch). These graphs list the F
 
 ```
 prefix void:     <http://rdfs.org/ns/void#>
+prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
-select distinct ?g ?epoch ?subset
+select distinct ?g ?epoch ?config ?triples ?name ?dump
 where { 
    graph ?g {
-      ?epoch a datafaqs:Epoch ; void:subset ?subset .
-      ?subset a datafaqs:EpochConfigurationGraph .
+
+      ?epoch a datafaqs:Epoch ; 
+         void:subset ?config 
+      .
+      ?config a datafaqs:EpochConfigurationGraph .
+
+      optional {             ?config  void:triples  ?triples }
+      optional {             ?config  void:dataDump ?dump }
+      optional { [] sd:graph ?config; sd:name       ?name }
    }
-} order by ?subset ?s ?g
+} order by desc(?config) ?g ?epoch ?config
 ```
 
 FAqT self-descriptions provided during a given epoch (fill in ?epoch):
