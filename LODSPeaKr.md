@@ -179,7 +179,7 @@ where {
 } order by ?subset ?s ?g
 ```
 
-Graphs listing the FAqT evaluation services, Datasets, and dataset references for a given epoch (fill in ?epoch):
+Configuration Graphs for a given epoch (fill in ?epoch). These graphs list the FAqT evaluation services to apply, the Datasets to evaluate, and references from which to obtain additional dataset descriptions.
 
 ```
 prefix void:     <http://rdfs.org/ns/void#>
