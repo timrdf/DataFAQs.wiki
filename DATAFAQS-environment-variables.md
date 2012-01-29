@@ -11,6 +11,8 @@ This is needed when creating a slice of the [[FAqT Brick]].
 
 When creating a new epoch with `$DATAFAQS_HOME`[/bin/df-epoch](https://github.com/timrdf/DataFAQs/blob/master/bin/df-epoch.sh), if `DATAFAQS_PUBLISH_THROUGHOUT_EPOCH` is set to `true`, then it the RDF produced will be loaded **as it is produced**. Loading at each step in the epoch allows clients to monitor the development of an epoch from the web.
 
+Note that either `$DATAFAQS_PUBLISH_TDB` or `$DATAFAQS_PUBLISH_VIRTUOSO` must be true for this to take affect.
+
 ### DATAFAQS_PUBLISH_METADATA_GRAPH_NAME
 
 defaults to `http://www.w3.org/ns/sparql-service-description#NamedGraph`
