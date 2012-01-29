@@ -43,7 +43,7 @@ select distinct ?gn ?epoch ?config ?triples ?name ?dump
 where { 
    graph ?gn {
 
-      ?epoch a datafaqs:Epoch ; 
+      ?epoch a datafaqs:Epoch; 
          void:subset ?config 
       .
       ?config a datafaqs:EpochConfigurationGraph .
