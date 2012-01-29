@@ -108,6 +108,30 @@ where {
 } order by desc(?meta) ?gn ?epoch
 ```
 
+The evaluations returned by the FAqT service evaluations when given the Dataset descriptions within the given epoch (fill in ?epoch).
+
+```
+prefix void:     <http://rdfs.org/ns/void#>
+prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
+prefix prov:     <http://www.w3.org/ns/prov-o/>
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+
+select distinct ?gn ?epoch ?meta ?triples ?name ?dump
+where { 
+   graph ?gn {
+
+      ?epoch a datafaqs:Epoch; 
+         void:subset ?meta 
+      .
+      ?meta a datafaqs:Evaluation .
+      
+      optional {             ?meta  void:triples  ?triples }
+      optional {             ?meta  void:dataDump ?dump    }
+      optional { [] sd:graph ?meta; sd:name       ?name    }
+   }
+} order by desc(?meta) ?gn ?epoch
+```
+
 TODO:
 
 ```
