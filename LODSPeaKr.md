@@ -86,7 +86,26 @@ where {
 Dataset descriptions accumulated from dereferencing their URI, their preferredURI, and their VoID file. Other sources of descriptions may be included, based on the behavior of the DatasetReferencer service invoked.
 
 ```
-todo
+prefix void:     <http://rdfs.org/ns/void#>
+prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
+prefix prov:     <http://www.w3.org/ns/prov-o/>
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+
+select distinct ?gn ?epoch ?meta ?triples ?name ?dump
+where { 
+   graph ?gn {
+
+      ?epoch a datafaqs:Epoch; 
+         void:subset ?meta 
+      .
+      ?meta a void:Graph; 
+         prov:wasAttributedTo [ a datafaqs:DatasetReferencer ]
+      .
+      optional {             ?meta  void:triples  ?triples }
+      optional {             ?meta  void:dataDump ?dump    }
+      optional { [] sd:graph ?meta; sd:name       ?name    }
+   }
+} order by desc(?meta) ?gn ?epoch
 ```
 
 TODO:
