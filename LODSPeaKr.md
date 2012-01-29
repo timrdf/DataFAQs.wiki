@@ -149,7 +149,7 @@ where {
 } order by ?abstract ?ephemeral
 ```
 
-The binary evaluations from the FAqT evaluation services during a given epoch (fill in ?epoch). Evaluation can also be "unknown". The evaluation graph size is also returned in case it is of interest for inspection.
+The binary evaluations from the FAqT evaluation services during a given epoch (fill in ?epoch). Evaluation can also be "unknown". The evaluation graph size and dump are also returned in case it is of interest for inspection.
 
 ```
 prefix dcterms:    <http://purl.org/dc/terms/>
@@ -158,15 +158,19 @@ prefix sd:         <http://www.w3.org/ns/sparql-service-description#>
 prefix prov:       <http://www.w3.org/ns/prov-o/>
 prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#>
 
-select distinct ?abstract ?type ?ephemeral ?date ?triples
+select distinct ?abstract ?type ?ephemeral ?date ?triples ?dump
 where {
   graph ?gn  {
     ?ephemeral a void:Dataset;
        prov:specializationOf ?abstract ; 
        dcterms:date ?date .
     ?abstract a void:Dataset .
-    optional { [] sd:name ?ephemeral; 
-                  sd:graph [ void:triples ?triples ] .
+    optional { [] sd:name  ?ephemeral; 
+                  sd:graph ?eval .
+                           ?eval void:triples ?triples .
+       optional {
+          ?eval void:dataDump ?dump
+       }
     }
   }
   optional {
