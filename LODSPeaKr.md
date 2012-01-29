@@ -91,3 +91,16 @@ WHERE {
   }
 }
 ```
+
+```
+PREFIX void:     <http://rdfs.org/ns/void#>
+PREFIX sd:       <http://www.w3.org/ns/sparql-service-description#>
+PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+
+SELECT ?name ?type count(?s)
+WHERE {
+   GRAPH ?name {
+      ?s a ?type
+   }
+} GROUP BY ?name ?type
+```
