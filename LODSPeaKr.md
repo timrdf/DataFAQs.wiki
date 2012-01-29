@@ -225,17 +225,19 @@ WHERE {
 }
 ```
 
-```
-PREFIX void:     <http://rdfs.org/ns/void#>
-PREFIX sd:       <http://www.w3.org/ns/sparql-service-description#>
-PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+The number of classes in each named graph:
 
-SELECT ?name ?type count(?s)
-WHERE {
-   GRAPH ?name {
+```
+prefix void:     <http://rdfs.org/ns/void#>
+prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+
+select ?name ?type count(?s) as ?count
+where {
+   graph ?name {
       ?s a ?type
    }
-} GROUP BY ?name ?type
+} group by ?name ?type order by ?name desc(?count) ?type
 ```
 
 ```
