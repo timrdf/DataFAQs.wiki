@@ -132,3 +132,37 @@ WHERE {
    }
 }GROUP BY ?faqt_service
 ```
+
+Dataset evaluations, their sizes, and their dump files for a given epoch:
+
+```
+PREFIX void:     <http://rdfs.org/ns/void#>
+PREFIX sd:       <http://www.w3.org/ns/sparql-service-description#>
+PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+PREFIX prov:     <http://www.w3.org/ns/prov-o/>
+PREFIX dcterms:  <http://purl.org/dc/terms/> 
+PREFIX foaf:     <http://xmlns.com/foaf/0.1/>
+
+SELECT distinct ?dataset ?triples ?dump
+WHERE {
+   GRAPH ?g {
+      {{epoch}} void:subset ?abstract .
+      []
+         a sd:NamedGraph;
+         sd:name  ?name;
+         sd:graph ?abstract
+      .
+      ?abstract
+         a prov:Account, sd:Graph, void:Graph, datafaqs:Evaluation;
+         void:triples         ?triples;
+         prov:wasAttributedTo ?faqt_service;
+         foaf:primaryTopic    ?ephemeral;
+         void:dataDump        ?dump
+      .
+      ?ephemeral 
+         a void:Dataset;
+         prov:specializationOf ?dataset
+      .
+   }
+}
+```
