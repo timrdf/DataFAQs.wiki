@@ -17,7 +17,7 @@ tdb is needed to create a triple store of the RDF files accumulated in the [[FAq
 
 * `sudo mkdir /opt/tdb`
 * `cd /opt/tdb`
-* `wget http://sourceforge.net/projects/jena/files/TDB/TDB-0.8.10/tdb-0.8.10.zip/download`
+* `curl -L http://sourceforge.net/projects/jena/files/TDB/TDB-0.8.10/tdb-0.8.10.zip/download > tdb-0.8.10.zip`
 * `gunzip`
 
 fuseki is needed to expose the tdb triple store as a SPARQL endpoint
