@@ -29,6 +29,7 @@ This is not implemented. This will likely happen before Virtuoso.
 
 if `DATAFAQS_PUBLISH_VIRTUOSO` is true, df-load-triple-store.sh  will load the virtuoso triple store at:
 
+* CSV2RDF4LOD_CONVERT_DATA_ROOT
 *     CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT
 *     CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH
 *     CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME
