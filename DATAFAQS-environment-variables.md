@@ -21,10 +21,6 @@ defaults to `http://www.w3.org/ns/sparql-service-description#NamedGraph`
 
 ### DATAFAQS_PUBLISH_TDB
 
-### DATAFAQS_PUBLISH_ALLEGROGRAPH
-
-This is not implemented. This will likely happen before Virtuoso.
-
 ### DATAFAQS_PUBLISH_VIRTUOSO
 
 if `DATAFAQS_PUBLISH_VIRTUOSO` is true, df-load-triple-store.sh  will load the virtuoso triple store at:
@@ -36,6 +32,10 @@ if `DATAFAQS_PUBLISH_VIRTUOSO` is true, df-load-triple-store.sh  will load the v
 *     CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD
 
 This reuses the [settings from csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Publishing-conversion-results-with-a-Virtuoso-triplestore).
+
+### DATAFAQS_PUBLISH_ALLEGROGRAPH
+
+This is not implemented.
 
 ### CSV2RDF4LOD_HOME
 
