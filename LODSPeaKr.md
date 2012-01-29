@@ -66,7 +66,7 @@ prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
 prefix prov:     <http://www.w3.org/ns/prov-o/>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
-select distinct ?autobio ?triples ?name ?dump
+select distinct ?autobio ?triples ?about ?gname ?dump
 where { 
    graph ?gn {
 
@@ -77,11 +77,11 @@ where {
          prov:wasAttributedTo ?service; # The service was 
          foaf:primaryTopic    ?service  # talking about itself.
       .
-      ?service a datafaqs:FAqTService .
+      ?service a datafaqs:FAqTService; prov:specializationOf ?about .
 
       optional {             ?autobio  void:dataDump ?dump    }
       optional {             ?autobio  void:triples  ?triples }
-      optional { [] sd:graph ?autobio; sd:name       ?name    }
+      optional { [] sd:graph ?autobio; sd:name       ?gname   }
    }
 }
 ```
@@ -89,6 +89,7 @@ where {
 Dataset descriptions accumulated from dereferencing their URI, their preferredURI, and their VoID file. Other sources of descriptions may be included, based on the behavior of the DatasetReferencer service invoked.
 
 ```
+prefix foaf:     <http://xmlns.com/foaf/0.1/>
 prefix void:     <http://rdfs.org/ns/void#>
 prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
 prefix prov:     <http://www.w3.org/ns/prov-o/>
