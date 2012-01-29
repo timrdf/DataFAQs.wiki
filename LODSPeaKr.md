@@ -117,3 +117,18 @@ WHERE {
    }
 }
 ```
+
+```
+PREFIX void:     <http://rdfs.org/ns/void#>
+PREFIX sd:       <http://www.w3.org/ns/sparql-service-description#>
+PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+PREFIX prov:     <http://www.w3.org/ns/prov-o/>
+PREFIX dcterms:  <http://purl.org/dc/terms/> 
+
+SELECT distinct ?faqt_service (count(?ephemeral) as ?num_epochs)
+WHERE {
+   GRAPH ?name {
+      ?ephemeral a datafaqs:FAqTService; prov:specializationOf ?faqt_service ; dcterms:date ?date .
+   }
+}GROUP BY ?faqt_service
+```
