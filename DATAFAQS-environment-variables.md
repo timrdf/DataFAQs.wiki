@@ -29,8 +29,6 @@ defaults to `http://www.w3.org/ns/sparql-service-description#NamedGraph`
 export DATAFAQS_PUBLISH_METADATA_GRAPH_NAME='http://www.w3.org/ns/sparql-service-description#NamedGraph'
 ```
 
-### DATAFAQS_LOG_DIR
-
 ### DATAFAQS_PUBLISH_TDB
 
 ### DATAFAQS_PUBLISH_VIRTUOSO
@@ -48,6 +46,8 @@ This reuses the [settings from csv2rdf4lod-automation](https://github.com/timrdf
 ### DATAFAQS_PUBLISH_ALLEGROGRAPH
 
 This is not implemented.
+
+### DATAFAQS_LOG_DIR
 
 ### CSV2RDF4LOD_HOME
 
