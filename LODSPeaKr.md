@@ -94,7 +94,7 @@ prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
 prefix prov:     <http://www.w3.org/ns/prov-o/>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
-select distinct ?gn ?epoch ?meta ?triples ?name ?dump
+select distinct ?gn ?epoch ?meta ?triples ?about ?gname ?dump
 where { 
    graph ?gn {
 
@@ -102,11 +102,12 @@ where {
          void:subset ?meta 
       .
       ?meta a void:Graph; 
-         prov:wasAttributedTo [ a datafaqs:DatasetReferencer ]
+         prov:wasAttributedTo [ a datafaqs:DatasetReferencer ];
+         foaf:primaryTopic    [ prov:specializationOf ?about ]
       .
       optional {             ?meta  void:triples  ?triples }
       optional {             ?meta  void:dataDump ?dump    }
-      optional { [] sd:graph ?meta; sd:name       ?name    }
+      optional { [] sd:graph ?meta; sd:name       ?gname   }
    }
 } order by desc(?meta) ?gn ?epoch
 ```
