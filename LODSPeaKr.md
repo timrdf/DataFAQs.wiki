@@ -166,3 +166,15 @@ WHERE {
    }
 }
 ```
+
+```
+prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+prefix void: <http://rdfs.org/ns/void#>
+
+select distinct ?g ?s ?subset
+where { 
+   graph ?g {
+      ?s a datafaqs:Epoch ; void:subset ?subset
+   }
+}
+```
