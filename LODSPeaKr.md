@@ -198,14 +198,21 @@ FAqT self-descriptions for a given epoch (fill in ?epoch):
 
 ```
 prefix void:     <http://rdfs.org/ns/void#>
+prefix sd:       <http://www.w3.org/ns/sparql-service-description#>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
 
-select distinct ?subset
+select distinct ?subset ?triples ?name ?dump
 where { 
    graph ?g {
-      ?epoch a datafaqs:Epoch; 
-             void:subset ?subset .
+      ?epoch 
+         a datafaqs:Epoch; 
+         void:subset ?subset 
+      .
       ?subset foaf:primaryTopic [ a datafaqs:FAqTService ] .
+
+      optional { [] sd:graph ?subset; sd:name       ?name    }
+      optional {             ?subset  void:dataDump ?dump    }
+      optional {             ?subset  void:triples  ?triples }
    }
 }
 ```
