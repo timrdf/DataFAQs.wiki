@@ -33,7 +33,7 @@ export DATAFAQS_PUBLISH_METADATA_GRAPH_NAME='http://www.w3.org/ns/sparql-service
 
 ### DATAFAQS_PUBLISH_VIRTUOSO
 
-if `DATAFAQS_PUBLISH_VIRTUOSO` is true, df-load-triple-store.sh  will load the virtuoso triple store at:
+if `DATAFAQS_PUBLISH_VIRTUOSO` is true, `$DATAFAQS_HOME`[/bin/df-load-triple-store.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-load-triple-store.sh) will load the virtuoso triple store at:
 
 * CSV2RDF4LOD_CONVERT_DATA_ROOT
 *     CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT
