@@ -104,3 +104,16 @@ WHERE {
    }
 } GROUP BY ?name ?type
 ```
+
+```
+PREFIX void:     <http://rdfs.org/ns/void#>
+PREFIX sd:       <http://www.w3.org/ns/sparql-service-description#>
+PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+
+SELECT distinct ?s
+WHERE {
+   GRAPH <http://datafaqs.tw.rpi.edu/datafaqs/epoch/2012-01-29/dataset/4> {
+      ?s ?p []
+   }
+}
+```
