@@ -149,19 +149,33 @@ where {
 } order by ?abstract ?ephemeral
 ```
 
+The binary evaluations from the FAqT evaluation services during a given epoch (fill in ?epoch). Evaluation can also be "unknown". The evaluation graph size is also returned in case it is of interest for inspection.
+
 ```
-PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
-PREFIX prov: <http://www.w3.org/ns/prov-o/>
-SELECT distinct ?ephemeral ?type
-WHERE {
-  GRAPH ?gn  {
-    ?ephemeral prov:specializationOf <http://thedatahub.org/dataset/morelab>.
+prefix dcterms:    <http://purl.org/dc/terms/>
+prefix void:       <http://rdfs.org/ns/void#>
+prefix sd:         <http://www.w3.org/ns/sparql-service-description#>
+prefix prov:       <http://www.w3.org/ns/prov-o/>
+prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#>
+
+select distinct ?abstract ?type ?ephemeral ?date ?triples
+where {
+  graph ?gn  {
+    ?ephemeral a void:Dataset;
+       prov:specializationOf ?abstract ; 
+       dcterms:date ?date .
+    ?abstract a void:Dataset .
+    optional { [] sd:name ?ephemeral; 
+                  sd:graph [ void:triples ?triples ] .
+    }
   }
-  GRAPH ?ephemeral {
-    <http://thedatahub.org/dataset/morelab> a ?type
+  optional {
+     graph ?ephemeral {
+        ?abstract a ?type .
+        filter( ?type = datafaqs:Satisfactory || 
+                ?type = datafaqs:Unsatisfactory )
+     }
   }
-  filter(?type!=datafaqs:EvaluatedDataset)
 }
 ```
 
