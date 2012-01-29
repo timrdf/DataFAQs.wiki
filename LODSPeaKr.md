@@ -168,8 +168,8 @@ WHERE {
 ```
 
 ```
+prefix void:     <http://rdfs.org/ns/void#>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
-prefix void: <http://rdfs.org/ns/void#>
 
 select distinct ?g ?s ?subset
 where { 
@@ -182,8 +182,8 @@ where {
 Graphs listing the FAqT evaluation services, Datasets, and dataset references for a given epoch (fill in ?epoch):
 
 ```
+prefix void:     <http://rdfs.org/ns/void#>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
-prefix void: <http://rdfs.org/ns/void#>
 
 select distinct ?g ?epoch ?subset
 where { 
@@ -197,8 +197,8 @@ where {
 FAqT self-descriptions for a given epoch (fill in ?epoch):
 
 ```
+prefix void:     <http://rdfs.org/ns/void#>
 prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
-prefix void: <http://rdfs.org/ns/void#>
 
 select distinct ?subset
 where { 
