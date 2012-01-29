@@ -176,5 +176,5 @@ where {
    graph ?g {
       ?s a datafaqs:Epoch ; void:subset ?subset
    }
-}
+} order by ?subset ?s ?g
 ```
