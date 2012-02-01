@@ -1,0 +1,7 @@
+blog: http://tw.rpi.edu/weblog/2011/12/30/characterizing-and-contrasting-quality-for-science-data-products/
+
+primer: http://tw.rpi.edu/web/project/MDSA/ProductQualityModelPrimer
+
+poster: http://tw.rpi.edu/web/doc/AGUFM2011_IN21C-1438
+
+Chris Lynnes
