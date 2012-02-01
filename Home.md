@@ -19,6 +19,7 @@ Why we're doing this:
 
 * [[Data Quality]]
     * [[Assisting vocabulary selection]]
+    * [[Use Case: MDSA]]
 
 About FAqT evaluation services:
 
