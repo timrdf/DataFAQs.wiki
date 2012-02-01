@@ -1,6 +1,7 @@
 http://twc.titanpad.com/242
 
 Tim needs:
+
 * "a story" that includes:
 * the metric (e.g. completeness)
 * a few example measures (e.g. 85%, 55%)
@@ -8,6 +9,7 @@ Tim needs:
 * pointer to ontology.
 
 Tim will:
+
 * make fake evaluation service.
 * make 2 datasets, <ontology, context>
 * configure a FAqT brick
