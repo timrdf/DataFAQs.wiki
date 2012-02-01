@@ -20,6 +20,7 @@ Why we're doing this:
 * [[Data Quality]]
     * [[Assisting vocabulary selection]]
     * [[Use Case: MDSA]]
+    * [[Use Case: Contextual Ontology Evaluation]]
 
 About FAqT evaluation services:
 
