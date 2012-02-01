@@ -1,3 +1,5 @@
+Stephen Zednick prototyped an RDF encoding of the MODIS.
+
 blog: http://tw.rpi.edu/weblog/2011/12/30/characterizing-and-contrasting-quality-for-science-data-products/
 
 primer: http://tw.rpi.edu/web/project/MDSA/ProductQualityModelPrimer
