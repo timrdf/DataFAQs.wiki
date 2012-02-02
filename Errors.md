@@ -10,6 +10,21 @@
 
 ignore them :-) Or ask Jim to fix it.
 
+### rdflib is not installed
+
+```
+Traceback (most recent call last):
+  File "/opt/DataFAQs/bin/df-core.py", line 11, in <module>
+    from rdflib import *
+ImportError: No module named rdflib
+```
+
+http://www.rdflib.net/2.4.0/
+
+```
+easy_install -U rdflib==2.4.0
+```
+
 ### SADI is not installed
 
 ```
