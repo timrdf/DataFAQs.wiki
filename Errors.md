@@ -61,7 +61,11 @@ Traceback (most recent call last):
 ImportError: No module named pyparsing
 ```
 
-??
+http://pyparsing.wikispaces.com/Download+and+Installation
+
+```
+sudo easy_install pyparsing
+```
 
 ### CKAN python client not installed
 
