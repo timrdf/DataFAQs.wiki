@@ -42,6 +42,26 @@ See [[SADI Semantic Web Services framework]] for the command to the latest insta
 sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.4-py2.6.egg 
 ```
 
+### pyparsing not installed
+
+```
+Traceback (most recent call last):
+  File "/opt/DataFAQs/bin/df-core.py", line 85, in <module>
+    results = graph.query(queries[type], initNs=prefixes)
+  File "/usr/local/lib/python2.6/dist-packages/rdflib-3.2.0-py2.6.egg/rdflib/graph.py", line 886, in query
+    processor = plugin.get(processor, query.Processor)(self)
+  File "/usr/local/lib/python2.6/dist-packages/rdflib-3.2.0-py2.6.egg/rdflib/plugin.py", line 96, in get
+    return p.getClass()
+  File "/usr/local/lib/python2.6/dist-packages/rdflib-3.2.0-py2.6.egg/rdflib/plugin.py", line 59, in getClass
+    module = __import__(self.module_path, globals(), locals(), [""])
+  File "/usr/local/lib/python2.6/dist-packages/rdfextras-0.1-py2.6.egg/rdfextras/sparql/processor.py", line 2, in <module>
+    import rdfextras.sparql.parser
+  File "/usr/local/lib/python2.6/dist-packages/rdfextras-0.1-py2.6.egg/rdfextras/sparql/parser.py", line 5, in <module>
+    from pyparsing import (Regex, Suppress, Combine, Optional, CaselessKeyword,
+ImportError: No module named pyparsing
+```
+
+??
 
 ### CKAN python client not installed
 
