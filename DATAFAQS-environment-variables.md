@@ -40,6 +40,7 @@ if `DATAFAQS_PUBLISH_VIRTUOSO` is true, `$DATAFAQS_HOME`[/bin/df-load-triple-sto
 *     CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH
 *     CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME
 *     CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD
+*     CSV2RDF4LOD_CONCURRENCY (defaults to 1; number of threads to use to load triples)
 
 This reuses the [settings from csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Publishing-conversion-results-with-a-Virtuoso-triplestore).
 
