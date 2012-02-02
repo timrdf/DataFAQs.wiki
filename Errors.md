@@ -36,10 +36,10 @@ ImportError: No module named sadi
 
 ```
 
-See [[SADI Semantic Web Services framework]] for the command to install sady.py:
+See [[SADI Semantic Web Services framework]] for the command to the latest install sadi.py [in the downloads section](http://code.google.com/p/sadi/downloads/list):
 
 ```
-sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.3-py2.6.egg
+sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.4-py2.6.egg 
 ```
 
 
