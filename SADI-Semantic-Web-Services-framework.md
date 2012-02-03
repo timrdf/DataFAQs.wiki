@@ -342,6 +342,12 @@ Resolved:
 
 ### What's next?
 
+If you're planning to just use existing evaluation services:
+
+* Skip ahead to see how to set up a [[FAqT Brick]] and get some results asap.
+
+If you're trying to write an evaluation service:
 
 * [[FAqT Service]] will describe how to steal our template to create an evaluation service that others can call.
 * [[Sample FAqT deployment]] will describe how to deploy the SADI service that you just developed.
+
