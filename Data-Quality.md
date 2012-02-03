@@ -18,3 +18,7 @@ Quality data...
 * ... I can retrieve and is machine processable. (i.e. **[TBL-2](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum2)**)
 * ... I may and can retrieve. (i.e. **[TBL-1](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/#addendum1)**)
 * ... I may retrieve. (i.e. open)
+
+situate:
+
+* uses vocab annotated with vocab annotations http://www.w3.org/2003/06/sw-vocab-status/ns#
