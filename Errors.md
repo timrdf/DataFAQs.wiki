@@ -1,3 +1,12 @@
+### What's first
+
+* [[Getting started]]
+
+### What we'll cover
+
+
+### Let's get to it
+
 ### Hashing modules are deprecated
 
 ```
