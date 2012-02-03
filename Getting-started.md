@@ -38,7 +38,7 @@ Take this route:
 
 ### I want to evaluate my own datasets with others' existing services
 
-If you're publishing data, would you like to know what your audience thinks about it? Would you like to get status updates for how well your published data is doing? Would you like concrete, actionable analysis that leads you to publishing your better data?
+If you're publishing data, would you like to know what your audience thinks about it? Would you like to get status updates for how well your published data is doing? Would you like concrete, actionable analysis that leads you to publishing better data?
 
 We do too.
 
