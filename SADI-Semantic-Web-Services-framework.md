@@ -1,5 +1,6 @@
 ### What's first
 
+* The page [at csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework) gives a walk-through introduction to an existing SADI service.
 
 
 ### What we'll cover
