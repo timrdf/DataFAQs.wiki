@@ -1,8 +1,6 @@
 ### I want to see results!
 
-Head to http://aquarius.tw.rpi.edu/datafaqs to see our prototype [[FAqT Brick Explorer]]. 
-
-There, we evaluate the 332 [lodcloud datasets](http://thedatahub.org/group/lodcloud) (the ones in the [LOD Cloud diagram](http://richard.cyganiak.de/2007/10/lod/)).
+Head to http://aquarius.tw.rpi.edu/datafaqs to see the [332 lodcloud datasets](http://thedatahub.org/group/lodcloud) (the ones in the [LOD Cloud diagram](http://richard.cyganiak.de/2007/10/lod/)).
 
 (We're in the process of transitioning to http://aquarius.tw.rpi.edu/projects/datafaqs.)
 
