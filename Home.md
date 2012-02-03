@@ -6,6 +6,6 @@ To realize its value, Linked Data must be _used_. But how _good_ is any part of 
 
 
 <center>
-<h1>[[Getting started]]</h1>
+<h3>[[Getting started]]</h3>
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/DataFAQs-framework.png" alt="DataFAQs framework illustration" width="80%"/></center>
