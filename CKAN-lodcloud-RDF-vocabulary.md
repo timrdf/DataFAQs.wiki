@@ -1,5 +1,7 @@
 ### What's first
 
+* [[Getting started]]
+
 ### What we'll cover
 
 
