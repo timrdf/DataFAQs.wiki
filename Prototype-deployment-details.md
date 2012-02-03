@@ -1,3 +1,11 @@
+### What's first
+
+* [[Getting started]]
+
+### What we'll cover
+
+### Let's get to it
+
 ### sparql.tw
 
 Get the DataFAQs utilities:
@@ -84,3 +92,6 @@ Deploy lodspeakr:
     * Answer 3/3: `http://sparql.tw.rpi.edu:3030/datafaqs/query`
 * http://aquarius.tw.rpi.edu/datafaqs/DataFAQs-lodspeakr
 * http://aquarius.tw.rpi.edu/datafaqs-view/special/index showed classes in default graph (we aren't using the default graph)
+
+
+### What's next
