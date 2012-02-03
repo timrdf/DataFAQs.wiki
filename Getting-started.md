@@ -1,6 +1,8 @@
 ### I want to see what results!
 
-Head to http://aquarius.tw.rpi.edu/datafaqs to see our prototype [[FAqT Brick Explorer]]. We're in the process of transitioning to http://aquarius.tw.rpi.edu/projects/datafaqs.
+Head to http://aquarius.tw.rpi.edu/datafaqs to see our prototype [[FAqT Brick Explorer]]. 
+
+(We're in the process of transitioning to http://aquarius.tw.rpi.edu/projects/datafaqs.)
 
 ### I want to know why you're doing this
 
