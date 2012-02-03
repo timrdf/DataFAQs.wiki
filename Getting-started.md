@@ -22,6 +22,8 @@ We're kicking around some ideas for using DataFAQs, and jotting notes here:
 
 ### I want to evaluate others' datasets with others' existing services
 
+Do you want to get your feet wet?
+
 This is the simplest route, since you don't have to worry about publishing data or writing an evaluation service. After you finish this, you'll probably want to move on to analyze your own datasets or write an evaluation service to reflect an aspect that you think is important for others to know about.
 
 ### I want to evaluate my own datasets with others' existing services
