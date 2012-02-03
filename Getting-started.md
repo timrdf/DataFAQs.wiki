@@ -1,4 +1,4 @@
-### I want to see what results!
+### I want to see results!
 
 Head to http://aquarius.tw.rpi.edu/datafaqs to see our prototype [[FAqT Brick Explorer]]. 
 
