@@ -72,8 +72,8 @@ We do too.
 
 Take this route:
 
-We use [[FAqT Brick Explorer]] 
-* [[LODSPeaKr]] - Linked Data publishing kit that we're using to analyze the [[FAqT Brick]].
+* The [[FAqT Brick Explorer]] will give you a web page navigation of the [[FAqT Brick]] that is hanging out in an RDF triple store.
+* We use [[LODSPeaKr]] to implement the explorer.
 
 ### I want nuts and bolts
 
