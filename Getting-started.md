@@ -29,32 +29,7 @@ If you're publishing data, would you like to know what people think about it? Wo
 
 We do too.
 
-### I want to write an evaluation service 
-
-Are you trying to use other peoples' data? Are they making it harder than it needs to be for you to use it? Want to let them know? After you go through the hassle of telling them, would you like it if other data publishers heeded your feedback without you having to lift finger?
-
-We do too.
-
-* [[SADI Semantic Web Services framework]]
-
-
-
-
-* [[FAqT Service]] and [vocabulary](https://github.com/timrdf/DataFAQs/wiki/FAqT-Vocabulary)
-* [[Sample FAqT deployment]]
-* [[FAqT Brick]] of accumulated results
-
-
-About FAqT evaluation services:
-
-* [[SADI Semantic Web Services framework]] - an existing web services framework (that finally got it right!).
-* [[FAqT Service]] - SADI service that evaluates datasets.
-* [[FAqT Vocabulary]] - that FAqTs can/should use to be helpful in a DataFAQs environment.
-* [[Sample FAqT deployment]] - they sit on the web and wait for datasets to evaluate.
-* [[FAqT Brick]] - accumulation of FAqT evaluations of datasets over time.
-* [[DataFAQs Core Services]] - SADI services that provide configurations for a [[FAqT Brick]].
-
-About datasets:
+Take this route:
 
 * [[CKAN]] - An existing dataset cataloging architecture.
 * [[CKAN lodcloud RDF vocabulary]] - an RDFS encoding of the implicit relations encoded by the lodcloud group.
@@ -62,12 +37,28 @@ About datasets:
 * DCAT Data Catalog Vocabulary - another convention from which one can find out about datasets.
 * LOD Cloud - the subset of Linked Data that is in the lodcloud CKAN group.
 
+### I want to write an evaluation service 
+
+Are you trying to use other peoples' data? Are they making it harder than it needs to be for you to use it? Want to let them know? After you go through the hassle of telling them, would you like it if other data publishers heeded your feedback without you having to lift finger?
+
+We do too.
+
+Take this route:
+
+* [[SADI Semantic Web Services framework]] for some developer notes on developing a SADI service.
+* Grab the [[FAqT Service]] template and start writing your evaluation service.
+* As you're designing how you are going to model your evaluation results, consider the [[FAqT Vocabulary]].
+* [[Sample FAqT deployment]] shows how to deploy your FAqT Service
+* [[FAqT Brick]] of accumulated results
+* Understand [[DataFAQs Core Services]] so that you can get an epoch configuration to include your new FAqT Service.
+* Understand how DataFAQs core talks to you while it's running an analysis run (i.e. adding an epoch to the [[FAqT Brick]])
+
 Analyzing what we have:
 
 * [[LODSPeaKr]] - Linked Data publishing kit that we're using to analyze the [[FAqT Brick]].
 * [[Evaluating evaluators]]
 
-Some implementation details:
+### I want nuts and bolts
 
 * [[Installing DataFAQs]]
 * [[DATAFAQS environment variables]]
