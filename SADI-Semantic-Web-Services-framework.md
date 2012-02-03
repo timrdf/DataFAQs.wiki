@@ -5,6 +5,10 @@
 
 ### What we'll cover
 
+This page provides some developer notes helpful for those that want to write a SADI service. Although the focus is on using the python implementation, there are some bits about using java, too. We use python because we've found it much easier to develop, maintain, and deploy.
+
+### Let's get to it
+
 The SADI Semantic Web-Services framework is __web services done right__, and we're excited to incorporate it as a fundamental design element for [DataFAQs](https://github.com/timrdf/DataFAQs/wiki). This page provides some information about how to set up your own SADI service, and thus a DataFAQs FAqT service.
 
 For a walk through on how to talk to an existing SADI service, see the [page on csv2rdf4lod's wiki](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework).
