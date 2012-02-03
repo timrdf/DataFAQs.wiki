@@ -95,3 +95,6 @@ Deploy lodspeakr:
 
 
 ### What's next
+
+* [[Installing DataFAQs]]
+* [[DATAFAQS environment variables]]
