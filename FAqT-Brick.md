@@ -1,5 +1,7 @@
 ### What's first
 
+* [[Getting started]]
+
 ### What we'll cover
 
 This page describes how to invoke a new FAqT Brick epoch, i.e. run an analyses by asking a bunch of evaluation services what they think about some datasets. The result of running an analysis ends up in a triple store and is thus available for query from the [[FAqT Brick Explorer]].
