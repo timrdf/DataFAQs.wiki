@@ -50,7 +50,7 @@ Take this route:
 * DCAT Data Catalog Vocabulary - another convention from which one can find out about datasets.
 * LOD Cloud - the subset of Linked Data that is in the lodcloud CKAN group.
 
-### I want to write an evaluation service 
+### I want to tell people how much I like/dislike their dataset
 
 Are you trying to use other peoples' data? Are they making it harder than it needs to be for you to use it? Want to let them know? After you go through the hassle of telling them, would you like it if other data publishers heeded your feedback without you having to lift finger?
 
