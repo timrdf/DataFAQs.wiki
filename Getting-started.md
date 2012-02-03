@@ -8,13 +8,14 @@ Head to http://aquarius.tw.rpi.edu/datafaqs to see the [332 lodcloud datasets](h
 
 ### I want to know why you're making DataFAQs
 
-Heh. So do we. What is quality? We don't know and want to find out.
+What is quality? We don't know and want to find out. We have some idea about [what makes up quality]([[Data Quality]]), but we're sure others have better and different ideas. DataFAQs is designed so that others can share their views on what makes "good data".
 
-* [[Data Quality]]
-    * [[Assisting vocabulary selection]]
-    * [[Vocabulary annotations]]
-    * [[Use Case: MDSA]]
-    * [[Use Case: Contextual Ontology Evaluation]]
+Some ideas we're kicking around for using DataFAQs:
+
+* [[Assisting vocabulary selection]]
+* [[Vocabulary annotations]]
+* [[Use Case: MDSA]]
+* [[Use Case: Contextual Ontology Evaluation]]
 
 ### I want to evaluate others' datasets with others' existing services
 
