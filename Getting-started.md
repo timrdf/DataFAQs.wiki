@@ -25,12 +25,21 @@ This is the simplest route, since you don't have to worry about publishing data 
 
 ### I want to evaluate my own datasets with others' existing services
 
+If you're publishing data, would you like to know what people think about it? Would you like to get status updates for how well your published data is doing? Would you like concrete, actionable analysis that leads you to publishing your data better?
+
+We do too.
+
 ### I want to write an evaluation service 
 
-* Integration tools
-* [[LOD Cloud]] on [[CKAN]]
-* Validation tools
+Are you trying to use other peoples' data? Are they making it harder than it needs to be for you to use it? Want to let them know? After you go through the hassle of telling them, would you like it if other data publishers heeded your feedback without you having to lift finger?
+
+We do too.
+
 * [[SADI Semantic Web Services framework]]
+
+
+
+
 * [[FAqT Service]] and [vocabulary](https://github.com/timrdf/DataFAQs/wiki/FAqT-Vocabulary)
 * [[Sample FAqT deployment]]
 * [[FAqT Brick]] of accumulated results
@@ -65,9 +74,11 @@ Some implementation details:
 * [[Errors]]
 * [[Prototype deployment details]]
 
-
-
 ### I want some background
+
+* Integration tools
+* [[LOD Cloud]] on [[CKAN]]
+* Validation tools
 
 Related work:
 
