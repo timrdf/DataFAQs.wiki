@@ -342,5 +342,6 @@ Resolved:
 
 ### What's next?
 
+
 * [[FAqT Service]] will describe how to steal our template to create an evaluation service that others can call.
 * [[Sample FAqT deployment]] will describe how to deploy the SADI service that you just developed.
