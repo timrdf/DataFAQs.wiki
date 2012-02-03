@@ -1,3 +1,12 @@
+### What's first
+
+* [[Getting started]]
+
+### What we'll cover
+
+
+### Let's get to it
+
 How will the dataset evaluation service describe its result? The following models overlap in different ways, so the answer to what at FAqT should return is probably a coherent mix of:
 
 * Data Quality Ontology (DQ)
@@ -53,3 +62,6 @@ example: redirect loop exists or does not
 example: percentage of vocab URIs that resolve to RDF descriptions (72% do, service demands 95% for Satisfactory, but a user's query uses vocab within the 95% so Satisfactory).
 
 3) ?
+
+
+### What's next
