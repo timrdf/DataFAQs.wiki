@@ -1,5 +1,6 @@
 ### What's first
 
+* [[Getting started]]
 * [[FAqT Brick Explorer]], to see how we used LODSPeaKr
 
 ### What we'll cover
