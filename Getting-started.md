@@ -12,7 +12,7 @@ What is quality?
 
 We don't know -- and want to find out. Although we have some ideas about [what makes up data quality](Data Quality), we're really sure that others have better and different ideas. That's why DataFAQs is designed so that others can share their views on what makes "good data".
 
-Some ideas we're kicking around for using DataFAQs:
+We're kicking around some ideas for using DataFAQs, and jotting notes here:
 
 * [[Assisting vocabulary selection]]
 * [[Vocabulary annotations]]
