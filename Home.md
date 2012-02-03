@@ -4,6 +4,8 @@
 
 To realize its value, Linked Data must be _used_. But how _good_ is any part of the linked data cloud? Does it suit best practices? Is it complete for a given application? Is it accurate, connected -- consistent? The DataFAQs linked data evaluation framework is being designed to provide automated, asynchronous feedback to Publishers, Curators, and Consumers about relevant portions of the cloud. __Let's accelerate the health of Linked Data.__
 
+
+<center>
 [[Getting started]]
 
-<center><img src="https://github.com/timrdf/DataFAQs/raw/master/doc/DataFAQs-framework.png" alt="DataFAQs framework illustration" width="80%"/></center>
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/DataFAQs-framework.png" alt="DataFAQs framework illustration" width="80%"/></center>
