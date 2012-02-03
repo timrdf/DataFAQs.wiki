@@ -26,6 +26,14 @@ Do you want to get your feet wet?
 
 This is the simplest route, since you don't have to worry about publishing data or writing an evaluation service. After you finish this, you'll probably want to move on to analyze your own datasets or write an evaluation service to reflect an aspect that you think is important for others to know about.
 
+Take this route:
+
+* DataFAQs runs server side, so you'll have to [install it](Installing DataFAQs).
+* [[Prototype deployment details]] walks through the steps we took to set everything up.
+* [[DATAFAQS environment variables]] are used to specify some directory locations and processing options.
+* Once installed, you can create a [[FAqT Brick]] to run an analysis with a default configuration.
+* A list of [[Errors]] and fixes might get you along a little faster.
+
 ### I want to evaluate my own datasets with others' existing services
 
 If you're publishing data, would you like to know what people think about it? Would you like to get status updates for how well your published data is doing? Would you like concrete, actionable analysis that leads you to publishing your better data?
@@ -69,7 +77,6 @@ We use [[FAqT Brick Explorer]]
 
 * [[Installing DataFAQs]]
 * [[DATAFAQS environment variables]]
-* [[Errors]]
 * [[Prototype deployment details]]
 
 ### I want some background
