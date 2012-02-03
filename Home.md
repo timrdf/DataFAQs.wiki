@@ -19,6 +19,7 @@ Why we're doing this:
 
 * [[Data Quality]]
     * [[Assisting vocabulary selection]]
+    * [[Vocabulary annotations]]
     * [[Use Case: MDSA]]
     * [[Use Case: Contextual Ontology Evaluation]]
 
