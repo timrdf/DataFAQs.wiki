@@ -25,7 +25,7 @@ This is the simplest route, since you don't have to worry about publishing data 
 
 ### I want to evaluate my own datasets with others' existing services
 
-If you're publishing data, would you like to know what people think about it? Would you like to get status updates for how well your published data is doing? Would you like concrete, actionable analysis that leads you to publishing your data better?
+If you're publishing data, would you like to know what people think about it? Would you like to get status updates for how well your published data is doing? Would you like concrete, actionable analysis that leads you to publishing your better data?
 
 We do too.
 
