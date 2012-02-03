@@ -8,7 +8,9 @@ Head to http://aquarius.tw.rpi.edu/datafaqs to see the [332 lodcloud datasets](h
 
 ### I want to know why you're making DataFAQs
 
-What is quality? We don't know and want to find out. We have some idea about [what makes up quality]([[Data Quality]]), but we're sure others have better and different ideas. DataFAQs is designed so that others can share their views on what makes "good data".
+What is quality? 
+
+We don't know and want to find out. We have some idea about [what makes up quality]([[Data Quality]]), but we're sure others have better and different ideas. DataFAQs is designed so that others can share their views on what makes "good data".
 
 Some ideas we're kicking around for using DataFAQs:
 
