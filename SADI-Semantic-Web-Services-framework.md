@@ -341,4 +341,4 @@ Resolved:
 
 ### What's next?
 
-* [[Sample FAqT deployment]] will describe how to deploy the SADI service that you just developed (beyond your localhost:9090 deployment when you were developing it).
+* [[Sample FAqT deployment]] will describe how to deploy the SADI service that you just developed.
