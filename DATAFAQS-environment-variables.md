@@ -1,3 +1,11 @@
+### What's first
+
+* [[Getting started]]
+
+### What we'll cover
+
+### Let's get to it
+
 The `df-` scripts used to manage the [[FAqT Brick]] are guided by shell environment variables. This page lists the variables that can influence `df-` scripts.
 
 ### DATAFAQS_BASE_URI
@@ -53,3 +61,5 @@ This is not implemented.
 ### CSV2RDF4LOD_HOME
 
 ### TDBROOT
+
+### What's next
