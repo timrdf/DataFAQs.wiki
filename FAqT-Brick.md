@@ -1,3 +1,10 @@
+### What's first
+
+### What we'll cover
+
+
+### Let's get to it
+
 A FAqT brick contains the materials created when using [[FAqT Service]]s to analyze a set of datasets. A FAqT brick starts as a directory structure whose contents are then loaded into a SPARQL endpoint. Each time an analysis is performed, a new *slice* is added to the brick for the current time frame, or *epoch*. The three dimensions of a FAqT brick are *dataset*, *evaluation service*, and *epoch*, as illustrated below.
 
 <center>
@@ -492,3 +499,8 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
    dcterms:identifier "text/turtle";
 .
 ```
+
+
+### What's next
+
+* More detail and a list of [[DataFAQs Core Services]]s, which provide the configuration for a FAqT Brick.
