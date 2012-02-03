@@ -6,7 +6,7 @@ Head to http://aquarius.tw.rpi.edu/datafaqs to see the [332 lodcloud datasets](h
 
 (We're in the process of transitioning to http://aquarius.tw.rpi.edu/projects/datafaqs.)
 
-### I want to know why you're doing this
+### I want to know why you're making DataFAQs
 
 Heh. So do we.
 
