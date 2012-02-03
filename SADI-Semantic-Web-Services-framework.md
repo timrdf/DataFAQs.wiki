@@ -246,10 +246,6 @@ When using Eclipse Indigo, change the type `doc/generate sadi service.launch` to
 `<launchConfiguration type="org.eclipse.m2e.Maven2LaunchConfigurationType">`
 This is because the zip that the SADI people offer is for older Eclipse.
 
-### What's next?
-
-Check out [[Sample FAqT deployment]] to get our finished SADI service on the web so others can use it.
-
 ### (INCOMPLETE) Example SADI Service: HomologeneClusterConsistency
 
 (Notes on SADI for LOBD with Jim McCusker)
@@ -341,3 +337,8 @@ Resolved:
 * http://code.google.com/p/sadi/wiki/StandardsComparison
 * http://restdesc.org/
 * <http://www.w3.org/mid/08AE3015BD5DF149951910A5E851F010B7B918@MAIL-02.io-informatics.com>
+
+
+### What's next?
+
+* [[Sample FAqT deployment]] will describe how to deploy the SADI service that you just developed (beyond your localhost:9090 deployment when you were developing it).
