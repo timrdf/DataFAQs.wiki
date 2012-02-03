@@ -21,4 +21,4 @@ Quality data...
 
 situate:
 
-* uses vocab annotated with vocab annotations http://www.w3.org/2003/06/sw-vocab-status/ns#
+* uses vocabulary annotated with [[vocabulary annotations]] http://www.w3.org/2003/06/sw-vocab-status/ns#
