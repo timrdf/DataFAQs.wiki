@@ -1,4 +1,6 @@
-### I want to see what results DataFAQs currently has
+### I want to see what results!
+
+Head to http://aquarius.tw.rpi.edu/datafaqs to see our prototype [[FAqT Brick Explorer]].
 
 ### I want to know why you're doing this
 
