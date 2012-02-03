@@ -1,3 +1,10 @@
+### What's first
+
+### What we'll cover
+
+
+### Let's get to it
+
 [[CKAN]]
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/vocab/ckan-lodcloud-rdf-vocabulary.png" alt="using and RDF vocabulary to describe ckan lodcloud dataset listings and using SADI services to produce and consume them to list on ckan using the ckan api"/>
@@ -7,3 +14,5 @@ http://dsi.lod-cloud.net/ shows query of RDF describing lodcloud [[email to publ
 There's an RDFization that takes most of [2](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation) into account at http://semantic.ckan.net/ [[cygri email](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html)].
 
 https://bitbucket.org/ww/ckanrdf/overview
+
+### What's next
