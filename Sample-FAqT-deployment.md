@@ -1,5 +1,6 @@
 ### What's first
 
+* [[Getting started]]
 * Set up the default [[FAqT Brick]] and perform a sample analysis run.
 * [[Sample faqt deployment]]
 
