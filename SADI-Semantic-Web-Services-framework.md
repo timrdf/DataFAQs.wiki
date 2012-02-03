@@ -5,7 +5,7 @@
 
 ### What we'll cover
 
-This page provides some developer notes helpful for those that want to write a SADI service. Although the focus is on using the python implementation, there are some bits about using java, too. We use python because we've found it much easier to develop, maintain, and deploy.
+This page provides some developer notes that try to help those that want to write a SADI service. Although the focus is on using the python implementation, there are some bits about using java, too. We use python because we've found it much easier to develop, maintain, and deploy.
 
 ### Let's get to it
 
