@@ -18,3 +18,7 @@ export DATAFAQS_HOME=/opt/DataFAQs
 requires rapper, csv2rdf4lod-automation, will likely require tdb
 
 ### What's next
+
+* [[DATAFAQS environment variables]]
+* [[Prototype deployment details]]
+
