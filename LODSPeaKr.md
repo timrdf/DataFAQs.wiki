@@ -1,3 +1,13 @@
+### What's first
+
+* [[FAqT Brick Explorer]], to see how we used LODSPeaKr
+
+### What we'll cover
+
+This page provides some DataFAQs-specific developer notes about LODSPeaKr. Though, the best stuff is on Alvaro's [github](ttps://github.com/alangrafu/lodspeakr/wiki).
+
+### Let's get to it
+
 [Alvaro Graves](https://github.com/alangrafu) has a simple Linked Data publishing kit 
 
 * http://lodspeakr.org/
@@ -324,3 +334,6 @@ where {
 } order by ?subset ?s ?g
 ```
 
+### What's next
+
+* We used LODSPeaKr to implement the [[FAqT Brick Explorer]]
