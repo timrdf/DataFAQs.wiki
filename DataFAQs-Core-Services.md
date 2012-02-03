@@ -1,6 +1,6 @@
 ### What's first
 
-## What we'll cover
+### What we'll cover
 
 
 ### Let's get to it
