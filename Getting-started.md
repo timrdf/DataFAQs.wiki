@@ -18,6 +18,7 @@ We're kicking around some ideas for using DataFAQs, and jotting notes here:
 * [[Vocabulary annotations]]
 * [[Use Case: MDSA]]
 * [[Use Case: Contextual Ontology Evaluation]]
+* [[Evaluating evaluators]]
 
 ### I want to evaluate others' datasets with others' existing services
 
@@ -53,10 +54,14 @@ Take this route:
 * Understand [[DataFAQs Core Services]] so that you can get an epoch configuration to include your new FAqT Service.
 * Understand how DataFAQs core talks to you while it's running an analysis run (i.e. adding an epoch to the [[FAqT Brick]])
 
-Analyzing what we have:
+### I want to know how to analyze the results
 
+We do too.
+
+Take this route:
+
+We use [[FAqT Brick Explorer]] 
 * [[LODSPeaKr]] - Linked Data publishing kit that we're using to analyze the [[FAqT Brick]].
-* [[Evaluating evaluators]]
 
 ### I want nuts and bolts
 
