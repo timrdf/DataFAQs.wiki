@@ -1,3 +1,12 @@
+### What's first
+
+* [[Getting started]]
+
+### What we'll cover
+
+
+### Let's get to it
+
 Choose where you would like to install DataFAQs and clone the git repository:
 
 ```
@@ -7,3 +16,5 @@ export DATAFAQS_HOME=/opt/DataFAQs
 ```
 
 requires rapper, csv2rdf4lod-automation, will likely require tdb
+
+### What's next
