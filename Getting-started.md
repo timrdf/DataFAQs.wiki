@@ -8,7 +8,13 @@ Head to http://aquarius.tw.rpi.edu/datafaqs to see the [332 lodcloud datasets](h
 
 ### I want to know why you're making DataFAQs
 
-Heh. So do we.
+Heh. So do we. What is quality? We don't know and want to find out.
+
+* [[Data Quality]]
+    * [[Assisting vocabulary selection]]
+    * [[Vocabulary annotations]]
+    * [[Use Case: MDSA]]
+    * [[Use Case: Contextual Ontology Evaluation]]
 
 ### I want to evaluate others' datasets with others' existing services
 
@@ -26,14 +32,6 @@ This is the simplest route, since you don't have to worry about publishing data 
 * [[Sample FAqT deployment]]
 * [[FAqT Brick]] of accumulated results
 
-
-Why we're doing this:
-
-* [[Data Quality]]
-    * [[Assisting vocabulary selection]]
-    * [[Vocabulary annotations]]
-    * [[Use Case: MDSA]]
-    * [[Use Case: Contextual Ontology Evaluation]]
 
 About FAqT evaluation services:
 
@@ -64,6 +62,10 @@ Some implementation details:
 * [[Errors]]
 * [[Prototype deployment details]]
 
+
+
+### I want some background
+
 Related work:
 
 * Pedantic Web Group
@@ -71,4 +73,3 @@ Related work:
 * Validation tools
 * Testing apparatuses
 * frbr:lebo2012datafaqs
-
