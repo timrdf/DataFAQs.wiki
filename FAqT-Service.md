@@ -219,6 +219,8 @@ After [deploying the service](Sample FAqT deployment to) to its [public home](ht
 
 ### Test ports
 
+This section is used to reserve ports for each FAqT evaluation service, so we can test many at the same time without having collisions.
+
 * 9090 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
 * 9091 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/void-triples.rpy
 * 9092 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/internet-domain.rpy
@@ -240,23 +242,21 @@ After [deploying the service](Sample FAqT deployment to) to its [public home](ht
 * 9108 select-datasets/identity.rpy
 * 9109 access/in-sparql-endpoint.rpy
 
+The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to all it:
 
-invoke with either of:
+```
+if __name__ == '__main__':
+   print resource.name + ' running on port ' + str(resource.dev_port) + '. Invoke it with:'
+   print 'curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:' + str(resource.dev_port) + '/' + resource.name
+   sadi.publishTwistedService(resource, port=resource.dev_port)
+```
+
+which is usually either of:
 
 ```
 curl -H "Content-Type: text/turtle"         -d @my.ttl http://localhost:9090/add-metadata
 curl -H "Content-Type: application/rdf+xml" -d @my.rdf http://localhost:9090/add-metadata
 ```
-
-Including the print below can help you identify the URI of the temporary development:
-
-```
-if __name__ == '__main__':
-   port = 9105
-   print 'curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:' + str(port) + '/' + resource.name
-   sadi.publishTwistedService(resource, port=port)
-```
-
 
 ### What's next
 
