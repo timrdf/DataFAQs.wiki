@@ -78,12 +78,31 @@ In a separate terminal, we can temporarily deploy the service on localhost (igno
 
 ```
 $ cd /opt/DataFAQs/github/DataFAQs/services/sadi/faqt/access
-python in-sparql-endpoint.rpy 
+$ python in-sparql-endpoint.rpy 
 ...
 in-sparql-endpoint running on port 9109. Invoke it with:
 curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9109/in-sparql-endpoint
+```
+
+So, our service is up and ready for someone to ask it what it thinks about a dataset. We can make sure by opening another terminal and asking the service to describe itself:
 
 ```
+$ cd /opt/DataFAQs/github/DataFAQs/services/sadi/faqt/access
+$ curl http://localhost:9109/in-sparql-endpoint
+
+@prefix mygrid: <http://www.mygrid.org.uk/mygrid-moby-service#> .
+...
+<> a <http://www.mygrid.org.uk/mygrid-moby-service#serviceDescription>;
+    rdfs:label "in-sparql-endpoint";
+...
+<#input> a <http://www.mygrid.org.uk/mygrid-moby-service#parameter>;
+    mygrid:objectType <http://rdfs.org/ns/void#Dataset> .
+...
+<#output> a <http://www.mygrid.org.uk/mygrid-moby-service#parameter>;
+    mygrid:objectType <http://purl.org/twc/vocab/datafaqs#EvaluatedDataset> .
+...
+```
+
 
 ### Test ports
 
