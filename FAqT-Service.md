@@ -134,7 +134,7 @@ curl -H "Content-Type: text/turtle" -d @1-good-1-bad-from-lodstat.ttl http://loc
 <http://thedatahub.org/dataset/fu-berlin-stitch> a <http://purl.org/twc/vocab/datafaqs#Unsatisfactory> .
 ```
 
-Because the template that we copied asserts `Unsatisfactory` by default, every dcat:Dataset we send this service will be `Unsatisfactory` until implement the `def process(self, input, output):` function.
+Because the template that we copied asserts `Unsatisfactory` by default, every dcat:Dataset we send this service will be `Unsatisfactory` until we implement the `def process(self, input, output):` function.
 
 To do that, we'll need a bit more than the URI of the dataset. A FAqT Service is allowed to assume that the RDF descriptions it receives about a dcat:Dataset already includes the RDF obtained by the dcat:Dataset's URI dereference. That's because [DataFAQs core](FAqT Brick) does this beforehand as it constructs an evaluation epoch. To avoid setting up a [[FAqT Brick]] now, we can grab the RDF descriptions ourselves:
 
