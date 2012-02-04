@@ -20,6 +20,8 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * s/TEMPLATE-CLASS-NAME/ with a name for the python class
     * s/TEMPLATE-NAME/ with a name for the service (will become part of its external URI)
     * s/dev_port = 9106/ with a port reserved from below (add a new entry)
+    * provide a description in the attribute `serviceDescriptionText`
+    * provide a comment in the attribute `comment`
 * 3) implement it
     * add any new namespace prefixes that you want to use (e.g. `ns.register(sd='http://www.w3.org/ns/sparql-service-description#')`)
     * make sure the return values of `getInputClass` and `getOutputClass` reflect your SADI service.
