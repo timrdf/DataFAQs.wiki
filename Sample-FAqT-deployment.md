@@ -45,6 +45,7 @@ i.setServiceParent(sc)
 **Step 2**: The above configuration is used to start Twisted like this:
 
 ```
+cd /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf
 sudo kill -9 `sudo cat twistd.pid`
 export X_CKAN_API_Key=
 twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
