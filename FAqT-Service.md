@@ -139,8 +139,8 @@ Because the template that we copied asserts `Unsatisfactory` by default, every d
 To do that, we'll need a bit more than the URI of the dataset. A FAqT Service is allowed to assume that the RDF descriptions it receives about a dcat:Dataset already includes the RDF obtained by the dcat:Dataset's URI dereference. That's because [DataFAQs core](FAqT Brick) does this beforehand as it constructs an evaluation epoch. To avoid setting up a [[FAqT Brick]] now, we can grab the RDF descriptions ourselves:
 
 ```
-bash-3.2$ curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/fu-berlin-stitch > fu-berlin-stitch.rdf
-bash-3.2$ curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/2000-us-census-rdf > 2000-us-census-rdf.rdf
+$ curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/fu-berlin-stitch > fu-berlin-stitch.rdf
+$ curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/2000-us-census-rdf > 2000-us-census-rdf.rdf
 ```
 
 In there, we see the association between the dataset we're trying to evaluate and the endpoint that we want to make sure works:
