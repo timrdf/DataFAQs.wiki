@@ -256,8 +256,6 @@ if __name__ == '__main__':
 ```
 
 
-### See also
-
-* [[Sample FAqT deployment]]
-
 ### What's next
+
+* [[Sample FAqT deployment]] to see how we use twistd to deploy the FAqT evaluation service from a working copy of the github repository.
