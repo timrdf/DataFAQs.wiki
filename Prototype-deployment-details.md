@@ -97,9 +97,7 @@ Deploy lodspeakr:
     * Answer 1/3: `http://aquarius.tw.rpi.edu/datafaqs/`
     * Answer 2/3: (hit enter for default)
     * Answer 3/3: `http://sparql.tw.rpi.edu:3030/datafaqs/query`
-* http://aquarius.tw.rpi.edu/datafaqs/DataFAQs-lodspeakr
-* http://aquarius.tw.rpi.edu/datafaqs-view/special/index showed classes in default graph (we aren't using the default graph)
-
+* http://aquarius.tw.rpi.edu/datafaqs
 
 ### What's next
 
