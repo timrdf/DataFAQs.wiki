@@ -12,18 +12,18 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 ### How to create a FAqT service
 
-* choose the name and path of the service, e.g. [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy).rpy
+* 1) choose the name and path of the service, e.g. [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy).rpy
     * This path will be relative to the source code root AND the deployment URI.
     * e.g. https://github.com/timrdf/DataFAQs/blob/master/ ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy)) and
     *      http://sparql.tw.rpi.edu/services/datafaqs/ ([deployed](http://sparql.tw.rpi.edu/services/datafaqs/))
-* copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) (e.g. to named-graphs.rpy) and fill it in
+* 2) copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) (e.g. to named-graphs.rpy) and fill it in
     * s/TEMPLATE-CLASS-NAME/ with a name for the python class
     * s/TEMPLATE-NAME/ with a name for the service (will become part of its external URI)
     * s/dev_port = 9106/ with a port reserved from below (add a new entry)
-* implement it
+* 3) implement it
     * add any new namespace prefixes that you want to use (e.g. `ns.register(sd='http://www.w3.org/ns/sparql-service-description#')`)
     * make sure the return values of `getInputClass` and `getOutputClass` reflect your SADI service.
-* test it
+*4)  test it
     * create sample inputs in `<TEMPLATE-NAME>-materials/sample-inputs/` (e.g. [mondeca.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs-materials/sample-inputs/mondeca.ttl))
     * temporarily deploy the service on localhost (e.g. `python named-graphs.rpy`)
     * invoke the service
