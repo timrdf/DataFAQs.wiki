@@ -1,7 +1,7 @@
 ### What's first
 
 * [[Getting started]]
-* [[FAqT Brick]], the accumulation of evaluations that is configured by invoking DataFAQs Core Services.
+* DataFAQs Core Services provide the "lists" of evaluation services and datasets to evaluate for a particular evaluation epoch of a [[FAqT Brick]]. An "evaluation epoch configuration" is a list DataFAQs Core Services and the RDF file to input to them.
 
 ### What we'll cover
 
