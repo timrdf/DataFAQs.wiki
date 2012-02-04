@@ -103,5 +103,5 @@ Deploy lodspeakr:
 
 ### What's next
 
-* [[Installing DataFAQs]]
-* [[DATAFAQS environment variables]]
+* [[FAqT Brick]] to walk through the creation of an evaluation epoch.
+* [[DATAFAQS environment variables]] needed when an FAqT Brick evaluation epoch is created.
