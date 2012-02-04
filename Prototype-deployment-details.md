@@ -1,8 +1,11 @@
 ### What's first
 
 * [[Getting started]]
+* [[Sample FAqT deployment]]
 
 ### What we'll cover
+
+This page covers the details for how the [[FAqT Brick]] at and the [[FAqT Brick Explorer]] at were set up. It can be used as a template for setting up other FAqT Brick and explorers. This DOES NOT cover how to deploy [[FAqT Service]]s; it assumes that it has already been done.
 
 ### Let's get to it
 
