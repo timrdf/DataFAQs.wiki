@@ -114,7 +114,7 @@ $ cd in-sparql-endpoint-materials/sample-inputs
 $ curl -s http://prefix.cc/dcat,datafaqs.file.n3 > 1-good-1-bad-from-lodstat.ttl
 ```
 
-Then make `1-good-1-bad-from-lodstat.ttl` list the two datasets that we want to evaluate. The type needs to match the typed returned by your evaluation service's `getInputClass` function (which is used to create the service description above).
+Then make `1-good-1-bad-from-lodstat.ttl` list the two datasets that we want to evaluate. The type needs to match the type returned by your evaluation service's `getInputClass` function (which is used to create the service description above).
 
 ```
 @prefix dcat:     <http://www.w3.org/ns/dcat#> .
@@ -122,6 +122,14 @@ Then make `1-good-1-bad-from-lodstat.ttl` list the two datasets that we want to 
 
 <http://thedatahub.org/dataset/fu-berlin-stitch>   a dcat:Dataset .
 <http://thedatahub.org/dataset/2000-us-census-rdf> a dcat:Dataset .
+```
+
+```
+curl -H "Content-Type: text/turtle" -d @1-good-1-bad-from-lodstat.ttl http://localhost:9109/in-sparql-endpoint
+
+<http://thedatahub.org/dataset/2000-us-census-rdf> a <http://purl.org/twc/vocab/datafaqs#Unsatisfactory> .
+
+<http://thedatahub.org/dataset/fu-berlin-stitch> a <http://purl.org/twc/vocab/datafaqs#Unsatisfactory> .
 ```
 
 ### Test ports
