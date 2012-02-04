@@ -221,6 +221,8 @@ $ curl -sH "Content-Type: application/rdf+xml" -d @2000-us-census-rdf.rdf http:/
 
 After [deploying the service](Sample FAqT deployment to) to its [public home](http://sparql.tw.rpi.edu/services/datafaqs/faqt/access/in-sparql-endpoint), we can register it at the [SADI registry](http://sadiframework.org/registry/register/) and see it listed at http://sadiframework.org/registry/services.
 
+If you want to run an evaluation epoch with just the `in-sparql-endpoint` evaluation service and the two datasets in the example, use [this epoch configuration](https://github.com/timrdf/DataFAQs/blob/master/doc/examples/lodstat-1-good-1-bad/faqt-brick/epoch.ttl).
+
 ### Test ports
 
 This section is used to reserve ports for each FAqT evaluation service, so we can test many at the same time without having collisions.
