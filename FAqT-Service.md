@@ -124,6 +124,8 @@ Then make `1-good-1-bad-from-lodstat.ttl` list the two datasets that we want to 
 <http://thedatahub.org/dataset/2000-us-census-rdf> a dcat:Dataset .
 ```
 
+Next, send the descriptions of the datasets to the evaluation service and see what it thinks about them:
+
 ```
 curl -H "Content-Type: text/turtle" -d @1-good-1-bad-from-lodstat.ttl http://localhost:9109/in-sparql-endpoint
 
