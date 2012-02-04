@@ -103,7 +103,7 @@ $ curl http://localhost:9109/in-sparql-endpoint
 ...
 ```
 
-From this, we see that the evaluation service accepts RDF descriptions of dcat:Datasets and returns RDF descriptions of the same instances that will then be typed as datafaqs:EvaluatedDataset. 
+From this, we see that the evaluation service accepts RDF descriptions of dcat:Datasets and returns RDF descriptions of the same instances that will then be typed as datafaqs:EvaluatedDataset. This conforms to the design of the [[SADI Semantic Web Services framework]].
 
 Let's make the sample input using the examples we are using from LODStats:
 
