@@ -114,7 +114,7 @@ $ cd in-sparql-endpoint-materials/sample-inputs
 $ curl -s http://prefix.cc/dcat,datafaqs.file.n3 > 1-good-1-bad-from-lodstat.ttl
 ```
 
-Then make `1-good-1-bad-from-lodstat.ttl` list the two datasets that we want to evaluate. The type needs to match the type returned by your evaluation service's `getInputClass` function (which is used to create the service description above). We'll include a third that we know doesn't have an endpoint, so we are sure we can handle that case as well.
+Then make `1-good-1-bad-from-lodstat.ttl` list the two datasets that we want to evaluate. The type needs to match the type returned by your evaluation service's `getInputClass` function (which is used to create the service description above).
 
 ```
 @prefix dcat:     <http://www.w3.org/ns/dcat#> .
@@ -122,7 +122,6 @@ Then make `1-good-1-bad-from-lodstat.ttl` list the two datasets that we want to 
 
 <http://thedatahub.org/dataset/fu-berlin-stitch>     a dcat:Dataset .
 <http://thedatahub.org/dataset/2000-us-census-rdf>   a dcat:Dataset .
-<http://dbpedia.org/resource/Jujube_(confectionery)> a dcat:Dataset .
 ```
 
 Next, send the descriptions of the datasets to the evaluation service and see what it thinks about them:
