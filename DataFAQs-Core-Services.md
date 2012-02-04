@@ -1,6 +1,7 @@
 ### What's first
 
 * [[Getting started]]
+* [[FAqT Brick]], the accumulation of evaluations that is configured by invoking DataFAQs Core Services.
 
 ### What we'll cover
 
@@ -189,4 +190,4 @@ Sample output 1:
 
 ### What's next
 
-* d
+* [[FAqT Brick]], the accumulation of evaluations that is configured by invoking DataFAQs Core Services.
