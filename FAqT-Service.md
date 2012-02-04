@@ -34,11 +34,10 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 In this section, we'll walk through a second example. The FAqT service that we create here will reproduce some of the analysis that [LODStats](http://aksw.org/projects/LODStats) does. On 4 Feb 2012, [they report](http://stats.lod2.eu/) that [59 datasets](http://stats.lod2.eu/rdfdoc/?valid=1&sparql=1) were accessible via SPARQL endpoints and [142 datasets](http://stats.lod2.eu/rdfdoc/?errors=1&sparql=1) had SPARQL endpoint errors.
 
-We'll pick [one successful dataset](http://stats.lod2.eu/rdfdoc/view/147) and [one unsuccessful dataset](http://stats.lod2.eu/rdfdoc/view/134) from their lists and try to reproduce their results.
+We'll pick [one successful dataset](http://stats.lod2.eu/rdfdoc/view/147) and [one unsuccessful dataset](http://stats.lod2.eu/rdfdoc/view/134) from their lists and try to reproduce their results:
 
-http://thedatahub.org/dataset/fu-berlin-stitch reports an "successful" endpoint at http://www4.wiwiss.fu-berlin.de/stitch/sparql
-
-http://thedatahub.org/dataset/2000-us-census-rdf reports an "unsuccessful" endpoint at http://www.rdfabout.com/sparql 
+* http://thedatahub.org/dataset/fu-berlin-stitch reports an "successful" endpoint at http://www4.wiwiss.fu-berlin.de/stitch/sparql
+* http://thedatahub.org/dataset/2000-us-census-rdf reports an "unsuccessful" endpoint at http://www.rdfabout.com/sparql 
 
 First, we'll choose the relative URI of our new FAqT evaluation service:
 
