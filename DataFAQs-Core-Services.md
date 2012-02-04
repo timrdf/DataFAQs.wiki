@@ -145,7 +145,7 @@ Sample output 2:
 [services/sadi/core/select-datasets/identity](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/identity and returns the list of datasets that it is given. The example below receives the datasets and returns the same instances.
 
 * **input class**: dcat:Dataset
-* **output class**: datafaqs:DatasetCollection
+* **output class**: dcat:Dataset
 
 Sample input 1 ([thedTODOqs.ttl](https://githubTODOub-datafaqs.ttl)):
 
