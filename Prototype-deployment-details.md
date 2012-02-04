@@ -5,7 +5,7 @@
 
 ### What we'll cover
 
-This page covers the details for how to set up the [[FAqT Brick]] at http://sparql.tw.rpi.edu/datafaqs/dump (and  http://sparql.tw.rpi.edu:3030/datafaqs/query) and the [[FAqT Brick Explorer]] at http://aquarius.tw.rpi.edu/datafaqs. It can be used as a template for setting up other FAqT Brick and explorers. This DOES NOT cover how to deploy [[FAqT Service]]s; it assumes that it has already been done.
+This page covers the details for how to set up the [[FAqT Brick]] at http://sparql.tw.rpi.edu/datafaqs/dump (and  http://sparql.tw.rpi.edu:3030/datafaqs/query) and the [[FAqT Brick Explorer]] at http://aquarius.tw.rpi.edu/datafaqs. It can be used as a template for setting up other FAqT Bricks and explorers. This DOES NOT cover how to deploy [[FAqT Service]]s; it assumes that it has already been done.
 
 ### Let's get to it
 
