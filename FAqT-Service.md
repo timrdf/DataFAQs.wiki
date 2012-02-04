@@ -103,6 +103,16 @@ $ curl http://localhost:9109/in-sparql-endpoint
 ...
 ```
 
+From this, we see that the evaluation service accepts RDF descriptions of dcat:Datasets and returns RDF descriptions of the same instances that will then be typed as datafaqs:EvaluatedDataset. 
+
+Let's make the sample input using the examples we are using from LODStats:
+
+```
+$ cd /opt/DataFAQs/services/sadi/faqt/access/
+/opt/DataFAQs/services/sadi/faqt/access/$ mkdir -p in-sparql-endpoint-materials/sample-inputs
+/opt/DataFAQs/services/sadi/faqt/access/$ cd in-sparql-endpoint-materials/sample-inputs
+/opt/DataFAQs/services/sadi/faqt/access/in-sparql-endpoint-materials/sample-inputs$ curl -s http://prefix.cc/dcat,datafaqs.file.n3 > 1-good-1-bad-from-lodstat.ttl
+```
 
 ### Test ports
 
