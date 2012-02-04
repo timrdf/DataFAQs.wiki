@@ -4,6 +4,8 @@
 
 ### What we'll cover
 
+This page will walk you through the steps to create a new FAqT evaluation service. By creating and deploying an evaluation service, others will be able to ask what you think about their dataset by calling your service. 
+
 ### Let's get to it
 
 A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service that accepts any dataset URI and returns an RDF-encoded evaluation using the [[FAqT Vocabulary]]. If a FAqT Service is invoked during an evaluation epoch, it becomes part of the [[FAqT Brick]] that accumulates evaluation results.
