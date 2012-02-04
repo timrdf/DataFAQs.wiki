@@ -215,7 +215,7 @@ $ curl -sH "Content-Type: application/rdf+xml" -d @2000-us-census-rdf.rdf http:/
     void:sparqlEndpoint <http://www.rdfabout.com/sparql> .
 ```
 
-After deploying the service to its [public home](http://sparql.tw.rpi.edu/services/datafaqs/faqt/access/in-sparql-endpoint), we can register it at the [SADI registry](http://sadiframework.org/registry/register/) and see it listed at http://sadiframework.org/registry/services.
+After [deploying the service](Sample FAqT deployment to) to its [public home](http://sparql.tw.rpi.edu/services/datafaqs/faqt/access/in-sparql-endpoint), we can register it at the [SADI registry](http://sadiframework.org/registry/register/) and see it listed at http://sadiframework.org/registry/services.
 
 ### Test ports
 
