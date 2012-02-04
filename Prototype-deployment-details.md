@@ -5,7 +5,7 @@
 
 ### What we'll cover
 
-This page covers the details for how the [[FAqT Brick]] at and the [[FAqT Brick Explorer]] at were set up. It can be used as a template for setting up other FAqT Brick and explorers. This DOES NOT cover how to deploy [[FAqT Service]]s; it assumes that it has already been done.
+This page covers the details for how the [[FAqT Brick]] at http://sparql.tw.rpi.edu/datafaqs/dump and the [[FAqT Brick Explorer]] at http://aquarius.tw.rpi.edu/datafaqs were set up. It can be used as a template for setting up other FAqT Brick and explorers. This DOES NOT cover how to deploy [[FAqT Service]]s; it assumes that it has already been done.
 
 ### Let's get to it
 
@@ -37,6 +37,10 @@ fuseki is needed to expose the tdb triple store as a SPARQL endpoint
 * `cd /opt/fuseki`
 * `wget http://openjena.org/repo/org/openjena/fuseki/0.2.0/fuseki-0.2.0.zip`
 * `gunzip`
+
+virtuoso can also be used in addition to -- or in place of -- fuseki.
+
+* TODO describe after we've migrated to datafaqs.aquarius.tw
 
 rapper is needed to retrieve and reserialize RDF (and count triples)
 
