@@ -168,7 +168,7 @@ _augment-datasets_ accept void:Datasets and return references to other locations
 
 [services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/augment-datasets/with-preferred-uri-and-ckan-meta-void and includes two references if available. The first is the con:preferredURI of the dataset and the second is the VoID file. Both of these are drawn from the original CKAN description.
 
-* **input class**: datafaqs:CKANDataset
+* **input class**: dcat:Dataset
 * **output class**: datafaqs:WithReferences
 
 Sample input 1 ([datafaqs-3.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void-materials/sample-inputs/datafaqs-3.ttl)):
