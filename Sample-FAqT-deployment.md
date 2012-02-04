@@ -1,7 +1,7 @@
 ### What's first
 
 * [[Getting started]]
-* If you're not ready to make and deploy your own [[FAqT Service]], then try using the defaults when making your own [[FAqT Brick]].
+* If you're not ready to make and deploy your own [[FAqT Service]], then try using the default FAqT evaluation services when making your own [[FAqT Brick]].
 * [[FAqT Service]]s use the [[SADI Semantic Web Services framework]], so it would be good to be familiar with that.
 * [[FAqT Service]] walks through how to create a FAqT evaluation service, which we'll deploy during this page. 
 
@@ -14,8 +14,6 @@ We'll deploy the FAqT evaluation services in the [github repository](https://git
 When [developing an example](SADI Semantic Web Services framework) [[FAqT Service]] in python, we deployed it temporarily by invoking the script from the command line, which put it on localhost on port 9090. Although this is really convenient for development, it is not suitable for long-term public deployment. This page describes how to make a finished SADI service implementation available on the web for others to use.
 
 As an example, we'll show how we deployed [services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy) on one of [TWC](http://tw.rpi.edu/)'s machines, http://sparql.tw.rpi.edu.
-
-If you are planning to configure and collect your own analyses (i.e., building your own [[FAqT Brick]]), then you might want to set that up and create a default [[FAqT Brick]], which calls existing [[FAqT Service]]s. After you're done with that, you can come back here to deploy a [[FAqT Service]], which you can include in your FAqT Brick by tweaking its configuration.
 
 **Step 1**: First, we'll get DataFAQs' source code, putting it in `/opt`:
 
