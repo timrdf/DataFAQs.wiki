@@ -140,8 +140,8 @@ To do that, we'll need a bit more than the URI of the dataset. A FAqT Service is
 
 ```
 cd /opt/DataFAQs/services/sadi/faqt/access/in-sparql-endpoint-materials/sample-inputs/
-$ curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/fu-berlin-stitch > fu-berlin-stitch.rdf
-$ curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/2000-us-census-rdf > 2000-us-census-rdf.rdf
+curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/fu-berlin-stitch > fu-berlin-stitch.rdf
+curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/2000-us-census-rdf > 2000-us-census-rdf.rdf
 ```
 
 In there, we see the association between the dataset we're trying to evaluate and the endpoint that we want to make sure works:
