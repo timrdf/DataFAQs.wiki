@@ -196,7 +196,24 @@ Seeing the input that we'll be processing, we can implement the function:
       output.save()
 ```
 
-Redeploy the service (`python in-sparql-endpoint.rpy`) and call it
+Redeploy the service (`python in-sparql-endpoint.rpy`) and call it for each dataset:
+
+```
+$ curl -sH "Content-Type: application/rdf+xml" -d @fu-berlin-stitch.rdf http://localhost:9109/in-sparql-endpoint
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<http://thedatahub.org/dataset/fu-berlin-stitch> a <http://purl.org/twc/vocab/datafaqs#Satisfactory>;
+    void:sparqlEndpoint <http://www4.wiwiss.fu-berlin.de/stitch/sparql> .
+
+$ curl -sH "Content-Type: application/rdf+xml" -d @2000-us-census-rdf.rdf http://localhost:9109/in-sparql-endpoint
+@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<http://thedatahub.org/dataset/2000-us-census-rdf> a <http://purl.org/twc/vocab/datafaqs#Unsatisfactory>;
+    datafaqs:error """
+""";
+    void:sparqlEndpoint <http://www.rdfabout.com/sparql> .
+```
 
 ### Test ports
 
