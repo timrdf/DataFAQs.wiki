@@ -155,6 +155,36 @@ In there, we see the association between the dataset we're trying to evaluate an
 ...
 ```
 
+Seeing the input that we'll be processing, we can implement the function:
+
+```
+   def process(self, input, output):
+
+      print 'processing ' + input.subject
+
+      if input.void_sparqlEndpoint:
+         print '  endpoint: ' + input.void_sparqlEndpoint
+         ####
+         # Query a SPARQL endpoint
+         store   = Store(reader = 'sparql_protocol', endpoint = input.void_sparqlEndpoint)
+         session = Session(store)
+         session.enable_logging = False
+         result = session.default_store.execute_sparql('select distinct ?type where {[] a ?type} limit 1')
+         if result:
+            for binding in result['results']['bindings']:
+               type = binding['type']['value']
+               output.rdf_type.append(ns.DATAFAQS['Satisfactory'])
+               print '     ' + type
+         ####
+
+      if ns.DATAFAQS['Satisfactory'] not in output.rdf_type:
+         output.rdf_type.append(ns.DATAFAQS['Unsatisfactory'])
+
+      output.save()
+```
+
+Redeploy the service (`python in-sparql-endpoint.rpy`) and call it
+
 ### Test ports
 
 * 9090 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
