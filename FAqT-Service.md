@@ -74,6 +74,17 @@ Then, we'll copy the [template](https://github.com/timrdf/DataFAQs/blob/master/s
  :% s/9090/9109/gc
 ```
 
+In a separate terminal, we can temporarily deploy the service on localhost (ignore the `DeprecationWarning` for the md5 and sha modules):
+
+```
+$ cd /opt/DataFAQs/github/DataFAQs/services/sadi/faqt/access
+python in-sparql-endpoint.rpy 
+...
+in-sparql-endpoint running on port 9109. Invoke it with:
+curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9109/in-sparql-endpoint
+
+```
+
 ### Test ports
 
 * 9090 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
