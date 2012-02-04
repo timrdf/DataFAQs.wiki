@@ -196,7 +196,7 @@ Seeing the input that we'll be processing, we can implement the function:
       output.save()
 ```
 
-Redeploy the service (`python in-sparql-endpoint.rpy`) and call it for each dataset:
+Redeploy the service (`python in-sparql-endpoint.rpy`) and call it for each dataset to see that we can reproduce the results that LODStat reports (fu-berlin-stitch good, 2000-us-census-rdf bad):
 
 ```
 $ curl -sH "Content-Type: application/rdf+xml" -d @fu-berlin-stitch.rdf http://localhost:9109/in-sparql-endpoint
