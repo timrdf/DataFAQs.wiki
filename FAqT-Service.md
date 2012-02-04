@@ -33,7 +33,8 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 In this section, we'll walk through a second example. The FAqT service that we create here will reproduce some of the analysis that [LODStats](http://aksw.org/projects/LODStats) does. On 4 Feb 2012, [they report](http://stats.lod2.eu/) that [59 datasets](http://stats.lod2.eu/rdfdoc/?valid=1&sparql=1) were accessible via SPARQL endpoints and [142 datasets](http://stats.lod2.eu/rdfdoc/?errors=1&sparql=1) had SPARQL endpoint errors.
 
-http://stats.lod2.eu/rdfdoc/view/147
+We'll pick [one successful dataset](http://stats.lod2.eu/rdfdoc/view/147) and [one unsuccessful dataset](http://stats.lod2.eu/rdfdoc/view/134) from their lists and try to reproduce their results.
+
 
 ### Test ports
 
