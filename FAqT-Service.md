@@ -29,6 +29,12 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * invoke the service
         * modify the example call that the service offers: `curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9106/named-graphs`
 
+### A second example
+
+In this section, we'll walk through a second example. This FAqT service that we will create will reproduce some of the analysis that [LODStats](http://aksw.org/projects/LODStats) does. On 4 Feb 2012, [they report](http://stats.lod2.eu/) that [59 datasets](http://stats.lod2.eu/rdfdoc/?valid=1&sparql=1) were accessible via SPARQL endpoints and [142 datasets](http://stats.lod2.eu/rdfdoc/?errors=1&sparql=1) had SPARQL endpoint errors.
+
+http://stats.lod2.eu/rdfdoc/view/147
+
 ### Test ports
 
 * 9090 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
