@@ -39,6 +39,41 @@ http://thedatahub.org/dataset/fu-berlin-stitch reports an "successful" endpoint 
 
 http://thedatahub.org/dataset/2000-us-census-rdf reports an "unsuccessful" endpoint at http://www.rdfabout.com/sparql 
 
+First, we'll choose the relative URI of our new FAqT evaluation service:
+
+```
+services/sadi/faqt/access/in-sparql-endpoint
+```
+
+We'll make a new directory in our [github repository](https://github.com/timrdf/DataFAQs):
+
+```
+/opt/DataFAQs$ ls
+
+bin
+doc
+lib
+ontology
+queries
+readme.md
+services
+ui
+
+/opt/DataFAQs$ mkdir services/sadi/faqt/access/
+/opt/DataFAQs$ cd services/sadi/faqt/access/
+```
+
+Then, we'll copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) and change the names and development port:
+
+```
+/opt/DataFAQs/services/sadi/faqt/access/$ cp ../../faqt-template.rpy in-sparql-endpoint.rpy
+
+/opt/DataFAQs/services/sadi/faqt/access/$ vi in-sparql-endpoint.rpy
+:% s/TEMPLATE-NAME/in-sparql-endpoint/gc
+:% s/TEMPLATE-CLASS-NAME/InSPARQLEndpoint/gc
+:% s/9090/9109/gc
+```
+
 ### Test ports
 
 * 9090 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
@@ -60,6 +95,7 @@ http://thedatahub.org/dataset/2000-us-census-rdf reports an "unsuccessful" endpo
 * 9106 faqt/sparql-service-description/named-graphs.rpy
 * 9107 csv2rdf4lod-as-ckan.rpy
 * 9108 select-datasets/identity.rpy
+* 9109 access/in-sparql-endpoint.rpy
 
 
 invoke with either of:
