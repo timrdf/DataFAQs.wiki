@@ -74,7 +74,7 @@ Then, we'll copy the [template](https://github.com/timrdf/DataFAQs/blob/master/s
  :% s/9090/9109/gc
 ```
 
-In a separate terminal, we can temporarily deploy the service on localhost (ignore the `DeprecationWarning` for the md5 and sha modules):
+In a second terminal, we can temporarily deploy the service on localhost (ignore the `DeprecationWarning` for the md5 and sha modules):
 
 ```
 $ cd /opt/DataFAQs/github/DataFAQs/services/sadi/faqt/access
@@ -84,7 +84,7 @@ in-sparql-endpoint running on port 9109. Invoke it with:
 curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9109/in-sparql-endpoint
 ```
 
-So, our service is up and ready for someone to ask it what it thinks about a dataset. We can make sure by opening another terminal and asking the service to describe itself:
+So, our service is up and ready for someone to ask it what it thinks about a dataset. We can make sure by opening a third terminal and asking the service to describe itself:
 
 ```
 $ cd /opt/DataFAQs/github/DataFAQs/services/sadi/faqt/access
