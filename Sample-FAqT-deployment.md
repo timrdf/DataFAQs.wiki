@@ -1,6 +1,7 @@
 ### What's first
 
 * [[Getting started]]
+* If you're not ready to make and deploy your own [[FAqT Service]], then try using the defaults when making your own [[FAqT Brick]].
 * [[FAqT Service]]s use the [[SADI Semantic Web Services framework]], so it would be good to be familiar with that.
 * [[FAqT Service]] walks through how to create a FAqT evaluation service, which we'll deploy during this page. 
 
