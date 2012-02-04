@@ -110,8 +110,8 @@ Let's make the sample input using the examples we are using from LODStats:
 ```
 $ cd /opt/DataFAQs/services/sadi/faqt/access/
 /opt/DataFAQs/services/sadi/faqt/access/$ mkdir -p in-sparql-endpoint-materials/sample-inputs
-/opt/DataFAQs/services/sadi/faqt/access/$ cd in-sparql-endpoint-materials/sample-inputs
-/opt/DataFAQs/services/sadi/faqt/access/in-sparql-endpoint-materials/sample-inputs$ curl -s http://prefix.cc/dcat,datafaqs.file.n3 > 1-good-1-bad-from-lodstat.ttl
+$ cd in-sparql-endpoint-materials/sample-inputs
+$ curl -s http://prefix.cc/dcat,datafaqs.file.n3 > 1-good-1-bad-from-lodstat.ttl
 ```
 
 ### Test ports
