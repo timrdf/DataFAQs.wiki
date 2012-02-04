@@ -14,8 +14,8 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 * choose the name and path of the service, e.g. [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy).rpy
     * This path will be relative to the source code root AND the deployment URI.
-    * e.g. https://github.com/timrdf/DataFAQs/blob/master/ [source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy) and
-    *      http://sparql.tw.rpi.edu/services/datafaqs/ [deployed](http://sparql.tw.rpi.edu/services/datafaqs/)
+    * e.g. https://github.com/timrdf/DataFAQs/blob/master/ ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy)) and
+    *      http://sparql.tw.rpi.edu/services/datafaqs/ ([deployed](http://sparql.tw.rpi.edu/services/datafaqs/))
 * copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) (e.g. to named-graphs.rpy) and fill it in
     * s/TEMPLATE-CLASS-NAME/ with a name for the python class
     * s/TEMPLATE-NAME/ with a name for the service (will become part of its external URI)
