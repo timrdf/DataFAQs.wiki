@@ -45,7 +45,7 @@ First, we'll choose the relative URI of our new FAqT evaluation service:
 services/sadi/faqt/access/in-sparql-endpoint
 ```
 
-We'll make a new directory in our [github repository](https://github.com/timrdf/DataFAQs):
+We'll make a new directory in our [github repository](https://github.com/timrdf/DataFAQs) (you could do yours in your fork of this repository if you'd like):
 
 ```
 /opt/DataFAQs$ ls
