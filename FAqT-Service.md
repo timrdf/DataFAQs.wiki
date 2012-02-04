@@ -69,9 +69,9 @@ Then, we'll copy the [template](https://github.com/timrdf/DataFAQs/blob/master/s
 /opt/DataFAQs/services/sadi/faqt/access/$ cp ../../faqt-template.rpy in-sparql-endpoint.rpy
 
 /opt/DataFAQs/services/sadi/faqt/access/$ vi in-sparql-endpoint.rpy
-:% s/TEMPLATE-NAME/in-sparql-endpoint/gc
-:% s/TEMPLATE-CLASS-NAME/InSPARQLEndpoint/gc
-:% s/9090/9109/gc
+ :% s/TEMPLATE-NAME/in-sparql-endpoint/gc
+ :% s/TEMPLATE-CLASS-NAME/InSPARQLEndpoint/gc
+ :% s/9090/9109/gc
 ```
 
 ### Test ports
