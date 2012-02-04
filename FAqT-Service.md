@@ -23,7 +23,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 * 3) implement it
     * add any new namespace prefixes that you want to use (e.g. `ns.register(sd='http://www.w3.org/ns/sparql-service-description#')`)
     * make sure the return values of `getInputClass` and `getOutputClass` reflect your SADI service.
-*4)  test it
+* 4)  test it
     * create sample inputs in `<TEMPLATE-NAME>-materials/sample-inputs/` (e.g. [mondeca.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs-materials/sample-inputs/mondeca.ttl))
     * temporarily deploy the service on localhost (e.g. `python named-graphs.rpy`)
     * invoke the service
