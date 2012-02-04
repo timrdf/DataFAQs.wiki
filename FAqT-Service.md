@@ -74,8 +74,8 @@ Then, we'll copy the [template](https://github.com/timrdf/DataFAQs/blob/master/s
  :% s/TEMPLATE-NAME/in-sparql-endpoint/gc
  :% s/TEMPLATE-CLASS-NAME/InSPARQLEndpoint/gc
  :% s/9090/9109/gc
-   serviceDescriptionText = 'Queries into the void:sparqlEndpoint of the dcat:Dataset and reports if the endpoint is there.'
-   comment                = 'Initial purpose was to evaluate LOD datasets.'
+serviceDescriptionText = 'Queries into the void:sparqlEndpoint of the dcat:Dataset and reports if the endpoint is there.'
+comment                = 'Initial purpose was to evaluate LOD datasets.'
 ```
 
 In a second terminal, we can temporarily deploy the service on localhost (ignore the `DeprecationWarning` for the md5 and sha modules):
