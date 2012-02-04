@@ -181,6 +181,7 @@ In there, we see the association between the dataset we're trying to evaluate an
 invoke with either of:
 
 ```
+cd /opt/DataFAQs/services/sadi/faqt/access/in-sparql-endpoint-materials/sample-inputs/
 curl -H "Content-Type: text/turtle"         -d @my.ttl http://localhost:9090/add-metadata
 curl -H "Content-Type: application/rdf+xml" -d @my.rdf http://localhost:9090/add-metadata
 ```
