@@ -96,7 +96,7 @@ $ curl http://localhost:9109/in-sparql-endpoint
     rdfs:label "in-sparql-endpoint";
 ...
 <#input> a <http://www.mygrid.org.uk/mygrid-moby-service#parameter>;
-    mygrid:objectType <http://rdfs.org/ns/void#Dataset> .
+    mygrid:objectType <http://www.w3.org/ns/dcat#Dataset>  .
 ...
 <#output> a <http://www.mygrid.org.uk/mygrid-moby-service#parameter>;
     mygrid:objectType <http://purl.org/twc/vocab/datafaqs#EvaluatedDataset> .
