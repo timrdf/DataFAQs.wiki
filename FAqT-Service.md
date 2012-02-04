@@ -159,23 +159,36 @@ Seeing the input that we'll be processing, we can implement the function:
 
 ```
    def process(self, input, output):
-
       print 'processing ' + input.subject
 
       if input.void_sparqlEndpoint:
-         print '  endpoint: ' + input.void_sparqlEndpoint
-         ####
-         # Query a SPARQL endpoint
-         store   = Store(reader = 'sparql_protocol', endpoint = input.void_sparqlEndpoint)
-         session = Session(store)
-         session.enable_logging = False
-         result = session.default_store.execute_sparql('select distinct ?type where {[] a ?type} limit 1')
-         if result:
-            for binding in result['results']['bindings']:
-               type = binding['type']['value']
-               output.rdf_type.append(ns.DATAFAQS['Satisfactory'])
-               print '     ' + type
-         ####
+         output.void_sparqlEndpoint = input.void_sparqlEndpoint.first
+         result = {}
+         try:
+            print '          ',
+            print input.void_sparqlEndpoint.first
+            queries = [ 'select distinct ?type where { graph ?g { [] a ?type } } limit 1', 
+                        'select distinct ?type where {[] a ?type} limit 1' ]
+            for query in queries:
+               if ns.DATAFAQS['Satisfactory'] not in output.rdf_type:
+                  store   = Store(reader = 'sparql_protocol', endpoint = input.void_sparqlEndpoint.first)
+                  session = Session(store)
+                  session.enable_logging = False
+                  result = session.default_store.execute_sparql(query)
+                  if result['results'] != None:
+                     for binding in result['results']['bindings']:
+                        type = binding['type']['value']
+                        output.rdf_type.append(ns.DATAFAQS['Satisfactory'])
+                        print '          ',
+                        print type
+         except:
+            print '           BAD ENDPOINT'
+            output.rdf_type.append(ns.DATAFAQS['Unsatisfactory'])
+            output.datafaqs_error = result.read()
+      else:
+         print '           NO ENDPOINT'
+         output.rdf_type.append(ns.DATAFAQS['Unsatisfactory'])
+         output.datafaqs_error = 'Dataset was not described with predicate void:sparqlEndpoint.'
 
       if ns.DATAFAQS['Satisfactory'] not in output.rdf_type:
          output.rdf_type.append(ns.DATAFAQS['Unsatisfactory'])
