@@ -2,6 +2,7 @@
 
 * [[Getting started]]
 * DataFAQs Core Services provide the "lists" of evaluation services and datasets to evaluate for a particular evaluation epoch of a [[FAqT Brick]]. An "evaluation epoch configuration" is a list DataFAQs Core Services and the RDF file to input to them.
+* DataFAQs Core Services are SADI services, so it would be good to be familiar with the [[SADI Semantic Web Services framework]].
 
 ### What we'll cover
 
