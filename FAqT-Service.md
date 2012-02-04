@@ -248,7 +248,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9108 select-datasets/identity.rpy
 * 9109 access/in-sparql-endpoint.rpy
 
-The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to all it:
+The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
 ```
 if __name__ == '__main__':
