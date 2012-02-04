@@ -134,6 +134,8 @@ curl -H "Content-Type: text/turtle" -d @1-good-1-bad-from-lodstat.ttl http://loc
 <http://thedatahub.org/dataset/fu-berlin-stitch> a <http://purl.org/twc/vocab/datafaqs#Unsatisfactory> .
 ```
 
+The template that we copied asserts `Unsatisfactory` by default, so every dcat:Dataset we send this service will be `Unsatisfactory` because we haven't implemented the `def process(self, input, output):` function yet.
+
 ### Test ports
 
 * 9090 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
@@ -172,6 +174,13 @@ if __name__ == '__main__':
    port = 9105
    print 'curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:' + str(port) + '/' + resource.name
    sadi.publishTwistedService(resource, port=port)
+```
+
+A FAqT Service is allowed to assume that the RDF descriptions it receives about a dcat:Dataset already includes the RDF obtained by the dcat:Dataset's URI dereference. That's because [DataFAQs core](FAqT Brick) does this beforehand as it constructs an evaluation epoch.
+
+```
+bash-3.2$ curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/fu-berlin-stitch > fu-berlin-stitch.rdf
+bash-3.2$ curl -sH "Accept: application/rdf+xml" -L http://thedatahub.org/dataset/2000-us-census-rdf > 2000-us-census-rdf.rdf
 ```
 
 ### See also
