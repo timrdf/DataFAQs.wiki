@@ -6,7 +6,7 @@
 
 ### What we'll cover
 
-We'll deploy the services in the [github repository](https://github.com/timrdf/DataFAQs) from a public web server using twistd. Once deployed, they can be listed at the [SADI registry](http://sadiframework.org/registry) and become part of future [evaluation epochs](FAqT Brick).
+We'll deploy the FAqT evaluation services in the [github repository](https://github.com/timrdf/DataFAQs) from a public web server using twistd. Once deployed, they can be listed at the [SADI registry](http://sadiframework.org/registry) and become part of future [evaluation epochs](FAqT Brick).
 
 ### Let's get to it
 
