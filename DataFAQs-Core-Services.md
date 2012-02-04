@@ -19,6 +19,8 @@ The following namespaces are used throughout this page:
 
 ```
 @prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+@prefix dcat:     <http://www.w3.org/ns/dcat#> .
+@prefix void:     <http://rdfs.org/ns/void#> .
 @prefix dcterms:  <http://purl.org/dc/terms/> .
 @prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -26,7 +28,7 @@ The following namespaces are used throughout this page:
 
 ## select-faqts (2)
 
-A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the void:Datasets during this epoch slice.
+A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the dcat:Datasets during this epoch slice.
 
 ### select-faqts/identity (1/2)
 
@@ -79,11 +81,11 @@ where {
 ...
 ```
 
-## select-datasets (1)
+## select-datasets (2)
 
 The void:Datasets to evaluate are provided by a *select-datasets* service.
 
-### select-datasets/by-ckan-group (1/1)
+### select-datasets/by-ckan-group (1/2)
 
 [services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group and returns the list of datasets that are in a CKAN group at thedatahub.org. The first example below receives the datasets in the "datafaqs" group on ckan.org, while the second receives the datasets in the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)).
 
@@ -138,6 +140,25 @@ Sample output 2:
    a datafaqs:CKANDataset .
 ...
 ```
+### select-datasets/identity (2/2)
+
+[services/sadi/core/select-datasets/identity](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/identity and returns the list of datasets that it is given. The example below receives the datasets and returns the same instances.
+
+* **input class**: dcat:Dataset
+* **output class**: datafaqs:DatasetCollection
+
+Sample input 1 ([thedTODOqs.ttl](https://githubTODOub-datafaqs.ttl)):
+
+```
+<http://ckTDOOtafaqs> a <http://purl.orTODO
+```
+
+Sample output:
+
+```
+TODO
+```
+
 
 ## augment-datasets (1)
 
