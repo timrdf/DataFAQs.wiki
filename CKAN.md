@@ -78,7 +78,7 @@ The Data Hub can be used for any kind of dataset, and the [LOD Cloud](http://the
 * Describe your dataset according to [Guidelines for Collecting Metadata on Linked Datasets in CKAN](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
 * Tag newly added data sets with **lod** ([lodcloud group](http://thedatahub.org/group/lodcloud), [Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
 
-After you validate to level three, cygri or Anja need to add it to the lodcloud group, which is done by [[public-lod email]([http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html)]: 
+After you validate to level three, cygri or Anja need to add it to the lodcloud group, which is done by [public-lod email](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html): 
 
 * If you write an email to me or Anja, then we add it as soon as we get around to it.
 * If you don't write an email, then it will be added whenever we do the next update of the diagram.
@@ -91,8 +91,6 @@ The following figure illustrates the major resources that can be used to figure 
 <a href="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/lodcloud-hypermap.pdf">
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/lodcloud-hypermap.png" alt="hypermap showing the web sites that support the lodcloud datahub group"/>
 </a>
-
-<br/>
 
 ### Getting back what you put in
 
