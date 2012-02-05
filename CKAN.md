@@ -88,7 +88,11 @@ After you validate to level three, cygri or Anja need to add it to the lodcloud 
 The following figure illustrates the major resources that can be used to figure out how to publish a Linked Data set to the lodcloud group. Clicking on the image will lead to a higher resolution PDF version with links.
 
 
-<a href="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/lodcloud-hypermap.pdf"><img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/lodcloud-hypermap.png" alt="hypermap showing the web sites that support the lodcloud datahub group"/></a>
+<a href="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/lodcloud-hypermap.pdf">
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/lodcloud-hypermap.png" alt="hypermap showing the web sites that support the lodcloud datahub group"/>
+</a>
+
+<br/>
 
 ### Getting back what you put in
 
