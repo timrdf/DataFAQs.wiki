@@ -1,6 +1,7 @@
 ### What's first
 
 * [[Getting started]]
+* [[CKAN]], if you're writing a service that uses their API.
 
 ### What we'll cover
 
