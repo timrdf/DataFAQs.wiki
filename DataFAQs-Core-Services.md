@@ -166,16 +166,43 @@ TODO
 * **input class**: moat:Tag
 * **output class**: moat:Tag
 
-Sample input 1 ([thedTODOqs.ttl](https://githubTODOub-datafaqs.ttl)):
+Sample input 1 ([ckan-lod.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-tag-materials/sample-inputs/ckan-lod.ttl)):
 
 ```
-<http://ckTDOOtafaqs> a <http://purl.orTODO
+@prefix moat: <http://moat-project.org/ns#> .
+
+<http://ckan.net/tag/lod>
+    moat:name "lod" ;
+    a moat:Tag .
 ```
 
 Sample output:
 
 ```
-TODO
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<http://ckan.net/tag/lod> a <http://moat-project.org/ns#Tag>;
+    dcterms:hasPart 
+        <http://thedatahub.org/dataset/2000-us-census-rdf>,
+        <http://thedatahub.org/dataset/addgene>,
+        <http://thedatahub.org/dataset/aemet>,
+        <http://thedatahub.org/dataset/agrovoc-skos>,
+...
+<http://thedatahub.org/dataset/2000-us-census-rdf> 
+   a <http://purl.org/twc/vocab/datafaqs#CKANDataset>,
+     <http://www.w3.org/ns/dcat#Dataset> .
+
+<http://thedatahub.org/dataset/addgene> 
+   a <http://purl.org/twc/vocab/datafaqs#CKANDataset>,
+     <http://www.w3.org/ns/dcat#Dataset> .
+
+<http://thedatahub.org/dataset/aemet> 
+   a <http://purl.org/twc/vocab/datafaqs#CKANDataset>,
+     <http://www.w3.org/ns/dcat#Dataset> .
+
+<http://thedatahub.org/dataset/agrovoc-skos>
+   a <http://purl.org/twc/vocab/datafaqs#CKANDataset>,
+     <http://www.w3.org/ns/dcat#Dataset> .
 ```
 
 ## augment-datasets (1)
