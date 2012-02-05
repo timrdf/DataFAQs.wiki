@@ -5,6 +5,6 @@ How does the LOD Cloud use provenance?
 * [104 of the 142](http://thedatahub.org/dataset?q=tags%3Aprovenance-metadata+groups%3Alodcloud) are in the **lodcloud** group. 
 * Only [one of the 142](http://thedatahub.org/dataset?q=tags%3Aprovenance-metadata+tags%3Alodcloud) has the **lodcloud** tag.
 
-For a dataset that claims to have provenance, how do find it? And if we find something that *looks* like provenance, how do we know we found everything that the tagger considered to be provenance?
+For a dataset that claims to have provenance, how do we find it? And if we find something that *looks* like provenance, how do we know we found everything that the tagger considered to be provenance?
 
 We could *ask* the contact person. How many of the 142 datasets have email contact info?
