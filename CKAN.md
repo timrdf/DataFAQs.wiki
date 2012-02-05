@@ -457,4 +457,4 @@ Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and
 ### What's next
 
 * [[FAqT Service]] if you're ready to write an evaluation service.
-* [[SADI Semantic Web Services framework]] to see how the custom CKAN API can be exposed in the semantic web.
+* [[SADI Semantic Web Services framework]]
