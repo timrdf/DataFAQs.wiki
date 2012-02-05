@@ -16,6 +16,7 @@ We're kicking around some ideas for using DataFAQs, and jotting notes here:
 
 * [[Assisting vocabulary selection]]
 * [[Vocabulary annotations]]
+* [[Use Case: Analyzing the use of provenance in LOD Cloud]]
 * [[Use Case: MDSA]]
 * [[Use Case: Contextual Ontology Evaluation]]
 * [[Evaluating evaluators]]
