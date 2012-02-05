@@ -13,7 +13,7 @@
 
 DataFAQs Core Services are [SADI](SADI Semantic Web Services framework) services, so to understand what they do we need to understand the RDF instance data that they accept and return. This page outlines each DataFAQs Core Service, links to any deployed instances of the service, cites the input and output classes, and provides sample input and output instance data. 
 
-All five DataFAQs Core Services described on this page are listed in the [SADI registry](http://sadiframework.org/registry/services/) and available for SPARQL query from <http://biordf.net/sparql>'s named graph `http://sadiframework.org/registry/`. http://aquarius.tw.rpi.edu/datafaqs/configure-epoch is an initial interface to configure an epoch slice by selecting services to list FAqT evaluation services and datasets to evaluate.
+All six DataFAQs Core Services described on this page are listed in the [SADI registry](http://sadiframework.org/registry/services/) and available for SPARQL query from <http://biordf.net/sparql>'s named graph `http://sadiframework.org/registry/`. http://aquarius.tw.rpi.edu/datafaqs/configure-epoch is an initial interface to configure an epoch slice by selecting services to list FAqT evaluation services and datasets to evaluate.
 
 The following namespaces are used throughout this page:
 
@@ -81,11 +81,11 @@ where {
 ...
 ```
 
-## select-datasets (2)
+## select-datasets (3)
 
 The void:Datasets to evaluate are provided by a *select-datasets* service.
 
-### select-datasets/by-ckan-group (1/2)
+### select-datasets/by-ckan-group (1/3)
 
 [services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group and returns the list of datasets that are in a CKAN group at thedatahub.org. The first example below receives the datasets in the "datafaqs" group on ckan.org, while the second receives the datasets in the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)).
 
@@ -140,7 +140,7 @@ Sample output 2:
    a datafaqs:CKANDataset .
 ...
 ```
-### select-datasets/identity (2/2)
+### select-datasets/identity (2/3)
 
 [services/sadi/core/select-datasets/identity](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/identity and returns the list of datasets that it is given. The example below receives the datasets and returns the same instances.
 
@@ -159,6 +159,26 @@ Sample output:
 TODO
 ```
 
+### select-datasets/by-ckan-group (3/3)
+
+TODO
+
+[services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group and returns the list of datasets in thedatahub.org that are tagged with the given moat:Tag. The first example below receives the datasets with the "lod" tag on ckan.org, this tag is used for datasets that are on their way to being the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)) after they meet certain criteria.
+
+* **input class**: moat:Tag
+* **output class**: moat:Tag
+
+Sample input 1 ([thedTODOqs.ttl](https://githubTODOub-datafaqs.ttl)):
+
+```
+<http://ckTDOOtafaqs> a <http://purl.orTODO
+```
+
+Sample output:
+
+```
+TODO
+```
 
 ## augment-datasets (1)
 
