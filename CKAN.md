@@ -456,5 +456,6 @@ Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and
 
 ### What's next
 
+* Some [[DataFAQs Core Services]] use the CKAN API or the semantic.ckan form to get dataset listings and descriptions.
 * [[FAqT Service]] if you're ready to write an evaluation service.
 * [[SADI Semantic Web Services framework]]
