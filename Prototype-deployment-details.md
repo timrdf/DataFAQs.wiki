@@ -79,7 +79,7 @@ Link the [[FAqT Brick]] to the web:
 If tdb didn't load during epoch creation, load the triple store:
 
 * `df-load-triple-store.sh --recursive-by-sd-name` (loads the named graphs)
-* `df-load-triple-store.sh --graph http://www.w3.org/ns/sparql-service-description#NamedGraph --recursive-meta` (loads the metadata graph)
+* `df-load-triple-store.sh --graph http://www.w3.org/ns/sparql-service-description#NamedGraph --recursive-meta` (loads the metadata)
 
 Turn on the SPARQL endpoint:
 
