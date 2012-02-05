@@ -40,6 +40,7 @@ fuseki is needed to expose the tdb triple store as a SPARQL endpoint
 
 virtuoso can also be used in addition to -- or in place of -- fuseki.
 
+* Follow http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso
 * TODO describe after we've migrated to datafaqs.aquarius.tw
 
 rapper is needed to retrieve and reserialize RDF (and count triples)
