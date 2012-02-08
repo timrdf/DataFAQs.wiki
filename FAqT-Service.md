@@ -250,6 +250,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9109 access/in-sparql-endpoint.rpy
 * 9110 core/select-dataset/by-ckan-tag.rpy
 * 9111 contributor-email.rpy
+* 9112 fake-goef-coverage.rpy
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
