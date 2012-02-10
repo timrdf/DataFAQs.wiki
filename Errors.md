@@ -13,9 +13,11 @@ We'll show typical error messages that we've seen and tell you how to remedy the
 ### Hashing modules are deprecated
 
 ```
-/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/internet/_sslverify.py:5: DeprecationWarning: the md5 module is deprecated; use hashlib instead
+/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/internet/_sslverify.py:5:
+ DeprecationWarning: the md5 module is deprecated; use hashlib instead
   import itertools, md5
-/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/python/filepath.py:12: DeprecationWarning: the sha module is deprecated; use the hashlib module instead
+/System/Library/Frameworks/Python.framework/Versions/2.6/Extras/lib/python/twisted/python/filepath.py:12:
+ DeprecationWarning: the sha module is deprecated; use the hashlib module instead
   import sha
 
 ```
