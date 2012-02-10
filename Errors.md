@@ -74,6 +74,14 @@ From http://packages.python.org/SuRF/install.html
 easy_install surf
 ```
 
+### SuRF's sparql_protocol is not installed
+
+```
+  File "/usr/local/lib/python2.6/dist-packages/SuRF-1.1.4_r352-py2.6.egg/surf/store.py", line 85, in __init__
+    raise PluginNotFoundException('The <%s> READER plugin was not found' % (reader))
+surf.plugin.manager.PluginNotFoundException: The <sparql_protocol> READER plugin was not found
+```
+
 ### SADI is not installed
 
 ```
@@ -83,6 +91,12 @@ Traceback (most recent call last):
     import sadi
 ImportError: No module named sadi
 
+```
+
+From http://packages.python.org/SuRF/install.html#installing-surf-plugins
+
+```
+easy_install -U surf.sparql_protocol
 ```
 
 See [[SADI Semantic Web Services framework]] for the command to the latest install sadi.py [in the downloads section](http://code.google.com/p/sadi/downloads/list):
