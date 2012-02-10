@@ -196,3 +196,7 @@ predicate_counter = 0
         dataset['extras']['number of different predicate'] = predicate_counter
 
 ```
+
+### What's next
+
+* [[Prototype deployment details]] walks through how to install DataFAQs.
