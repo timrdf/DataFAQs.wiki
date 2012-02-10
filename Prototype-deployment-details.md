@@ -11,6 +11,10 @@ This page covers the details for how to set up the [[FAqT Brick]] at http://spar
 
 ### sparql.tw
 
+Get some fundamentals:
+
+* `sudo apt-get install git-core curl raptor-utils unzip openjdk-6-jdk openjdk-6-jre gawk`
+
 Get the DataFAQs utilities:
 
 * `cd /opt`
