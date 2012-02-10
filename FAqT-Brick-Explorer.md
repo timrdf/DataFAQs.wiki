@@ -45,6 +45,8 @@ When loading http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-21, show:
 
 Configuration Graphs for a given epoch (fill in ?epoch). These graphs list the FAqT evaluation services to apply, the Datasets to evaluate, and references from which to obtain additional dataset descriptions.
 
+[model query](https://github.com/timrdf/DataFAQs-lodspeakr/blob/master/models/type.datafaqs:Epoch/html.queries/configurations.query):
+
 ```
 prefix dcterms:  <http://purl.org/dc/terms/>
 prefix void:     <http://rdfs.org/ns/void#>
@@ -70,6 +72,8 @@ where {
 ```
 
 FAqT self-descriptions provided during a given epoch (fill in ?epoch):
+
+[model query](https://github.com/timrdf/DataFAQs-lodspeakr/blob/master/models/type.datafaqs:Epoch/html.queries/faqt_service_self_descriptions.query):
 
 ```
 prefix foaf:     <http://xmlns.com/foaf/0.1/>
@@ -100,6 +104,8 @@ where {
 
 Dataset descriptions accumulated from dereferencing their URI, their preferredURI, and their VoID file. Other sources of descriptions may be included, based on the behavior of the DatasetReferencer service invoked.
 
+[model query](https://github.com/timrdf/DataFAQs-lodspeakr/blob/master/models/type.datafaqs:Epoch/html.queries/dataset_descriptions.query):
+
 ```
 prefix foaf:     <http://xmlns.com/foaf/0.1/>
 prefix void:     <http://rdfs.org/ns/void#>
@@ -126,6 +132,8 @@ where {
 ```
 
 The evaluations returned by the FAqT service evaluations when given the Dataset descriptions within the given epoch (fill in ?epoch).
+
+[model query](https://github.com/timrdf/DataFAQs-lodspeakr/blob/master/models/type.datafaqs:Epoch/html.queries/evaluations.query):
 
 ```
 prefix foaf:     <http://xmlns.com/foaf/0.1/>
