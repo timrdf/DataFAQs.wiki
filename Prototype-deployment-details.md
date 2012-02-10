@@ -70,6 +70,7 @@ export PATH=$PATH`/opt/DataFAQs/bin/df-situate-paths.sh`
 Create an epoch (see [[FAqT Brick]]):
 
 * `cd /srv/DataFAQs/default/faqt-brick`
+* `ln -s /opt/DataFAQs/doc/examples/default/faqt-brick/epoch.ttl`
 * `/opt/DataFAQs/bin/df-epoch.sh`
 
 Link the [[FAqT Brick]] to the web:
