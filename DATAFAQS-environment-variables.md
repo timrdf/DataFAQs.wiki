@@ -6,7 +6,7 @@
 
 ### Let's get to it
 
-The `df-` scripts used to manage the [[FAqT Brick]] are guided by shell environment variables. This page lists the variables that can influence `df-` scripts.
+The `df-` scripts used to manage the [[FAqT Brick]] are guided by shell environment variables. This page lists the variables that can influence `df-` scripts. [df-vars.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-vars.sh) will show you all variables that can affect the operations, along with their current values and their defaults if not set.
 
 ### DATAFAQS_BASE_URI
 
