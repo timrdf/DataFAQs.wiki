@@ -4,8 +4,11 @@
 
 ### What we'll cover
 
+We'll show typical error messages that we've seen and tell you how to remedy them.
 
 ### Let's get to it
+
+[bin/install-datafaqs-dependencies.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/install-datafaqs-dependencies.sh) can be used to install some dependencies.
 
 ### Hashing modules are deprecated
 
