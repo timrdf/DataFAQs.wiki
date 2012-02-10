@@ -162,6 +162,26 @@ where {
 } order by desc(?account) ?gn ?epoch
 ```
 
+How many epochs has each evaluation service been used?
+
+[model query](https://github.com/timrdf/DataFAQs-lodspeakr/blob/master/models/service.faqt-service/html.queries/main.query):
+
+```
+prefix dcterms:    <http://purl.org/dc/terms/>
+prefix void:       <http://rdfs.org/ns/void#>
+prefix sd:         <http://www.w3.org/ns/sparql-service-description#>
+prefix prov:       <http://www.w3.org/ns/prov-o/>
+prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#>
+
+select distinct ?local ?service (count(distinct ?ephemeral) as ?count)
+where {
+  graph ?gn {
+    ?ephemeral prov:specializationOf ?service .
+                                     ?service a datafaqs:FAqTService .
+    ?local     prov:alternateOf      ?service .
+  }
+} group by ?service ?local
+```
 
 How many things have ephemeral versions of more abstract things? TODO: the same ephemeral is specialization of two distinct abstracts. BAD.
 
@@ -340,6 +360,7 @@ where {
    }
 } order by ?subset ?s ?g
 ```
+
 
 
 ### What's next
