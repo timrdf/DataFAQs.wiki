@@ -15,7 +15,7 @@ DATAFAQS_BASE_URI                                     !!! -- MUST BE SET -- !!! 
   
 DATAFAQS_LOG_DIR                                      (not required)
   
-DATAFAQS_PUBLISH_METADATA_GRAPH_NAME                  (will default to: http://www.w3.org/ns/sparql-service-description#NamedGraph)
+DATAFAQS_PUBLISH_METADATA_GRAPH_NAME                  (will default to: http://www.w3.org/ns/sparql-servi...)
 DATAFAQS_PUBLISH_TDB                                  (will default to: false)
 DATAFAQS_PUBLISH_TDB_DIR                              (will default to: VVV/publish/tdb/)
   
