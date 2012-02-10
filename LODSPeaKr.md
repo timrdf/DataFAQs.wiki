@@ -16,6 +16,13 @@ This page provides some DataFAQs-specific developer notes about LODSPeaKr. Thoug
 
 This page has my DataFAQs-specific notes about lodspeakr. I'm putting the more general stuff onto his wiki directly. I've forked Alvaro's lodspeakr at https://github.com/timrdf/DataFAQs-lodspeakr to contain datafaqs-specific models and views. The plan it to always merge his latest into mine, with the only difference being my models and views.
 
+Flush the meta/db.sqlite
+
+```
+sqlite3 meta/db.sqlite
+sqlite> delete from document;
+^D
+```
 
 ### What's next
 
