@@ -34,6 +34,21 @@ http://www.rdflib.net/2.4.0/ and http://code.google.com/p/rdflib/
 easy_install -U rdflib==2.4.0
 ```
 
+### SuRF is not installed
+
+```
+Traceback (most recent call last):
+ File "/opt/DataFAQs/bin/df-core.py", line 13, in <module>
+   from surf import *
+ImportError: No module named surf
+```
+
+From http://packages.python.org/SuRF/install.html
+
+```
+easy_install surf
+```
+
 ### SADI is not installed
 
 ```
