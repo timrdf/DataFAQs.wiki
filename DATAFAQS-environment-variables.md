@@ -8,6 +8,30 @@
 
 The `df-` scripts used to manage the [[FAqT Brick]] are guided by shell environment variables. This page lists the variables that can influence `df-` scripts. [df-vars.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-vars.sh) will show you all variables that can affect the operations, along with their current values and their defaults if not set.
 
+```
+CSV2RDF4LOD_HOME                                      /opt/csv2rdf4lod-automation
+DATAFAQS_HOME                                         /opt/DataFAQs
+DATAFAQS_BASE_URI                                     !!! -- MUST BE SET -- !!! source datafaqs-source-me.sh
+  
+DATAFAQS_LOG_DIR                                      (not required)
+  
+DATAFAQS_PUBLISH_METADATA_GRAPH_NAME                  (will default to: http://www.w3.org/ns/sparql-service-description#NamedGraph)
+DATAFAQS_PUBLISH_TDB                                  (will default to: false)
+DATAFAQS_PUBLISH_TDB_DIR                              (will default to: VVV/publish/tdb/)
+  
+DATAFAQS_PUBLISH_VIRTUOSO                             (will default to: false)
+CSV2RDF4LOD_CONVERT_DATA_ROOT                         (not required, but vload will copy files when loading)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME                     (will default to: /opt/virtuoso)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH                (will default to: /opt/virtuoso/bin/isql)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT                     (will default to: 1111)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME                 (will default to: dba)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD                 (will default to: dba)
+  
+CSV2RDF4LOD_CONCURRENCY                               (will default to: 1)
+  
+see documentation for variables in: https://github.com/timrdf/DataFAQs/wiki/DATAFAQS-environment-variables
+```
+
 ### DATAFAQS_BASE_URI
 
 This is the namespace within which published results will be available. For example `http://sparql.tw.rpi.edu` is the namespace of
