@@ -13,7 +13,7 @@ This page covers the details for how to set up the [[FAqT Brick]] at http://spar
 
 Get some fundamentals:
 
-* `sudo apt-get install git-core curl raptor-utils unzip openjdk-6-jdk openjdk-6-jre gawk`
+* run [bin/install-datafaqs-dependencies.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/install-datafaqs-dependencies.sh) 
 
 Get the DataFAQs utilities:
 
