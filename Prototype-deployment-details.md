@@ -57,7 +57,7 @@ Set up a [[FAqT Brick]]:
 * `sudo chown youruser:yourgroup /srv/DataFAQs` (with your user name and group, so you don't have to be root to run an epoch)
 * `mkdir -p /srv/DataFAQs/default/faqt-brick`
 
-Set the following [environment variables](DATAFAQS environment variables) in `/srv/DataFAQs/default/faqt-brick/datafaqs-source-me.sh` (or, soft link [default/faqt-brick/datafaqs-source-me.sh](https://github.com/timrdf/DataFAQs/blob/master/doc/examples/default/faqt-brick/datafaqs-source-me.sh) into /srv/DataFAQs/default/faqt-brick):
+Set the following [environment variables](DATAFAQS environment variables) in `/srv/DataFAQs/default/faqt-brick/datafaqs-source-me.sh` (or, link/copy [default/faqt-brick/datafaqs-source-me.sh](https://github.com/timrdf/DataFAQs/blob/master/doc/examples/default/faqt-brick/datafaqs-source-me.sh)):
 
 ```
 export DATAFAQS_HOME="/opt/DataFAQs"
