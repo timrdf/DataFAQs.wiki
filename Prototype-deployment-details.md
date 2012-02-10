@@ -50,7 +50,7 @@ rapper is needed to retrieve and reserialize RDF (and count triples)
 Set up a [[FAqT Brick]]:
 
 * `sudo mkdir /srv/DataFAQs`
-* `sudo chown user:group /srv/DataFAQs` (with your user name and group, so you don't have to be root to run an epoch)
+* `sudo chown youruser:yourgroup /srv/DataFAQs` (with your user name and group, so you don't have to be root to run an epoch)
 * `mkdir -p /srv/DataFAQs/default/faqt-brick`
 
 Set the following [environment variables](DATAFAQS environment variables) in `/srv/DataFAQs/default/faqt-brick/datafaqs-source-me.sh`:
