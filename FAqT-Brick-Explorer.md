@@ -25,7 +25,7 @@ FAqT Brick Explorers that are out in the wild:
 * under the hood services
     * http://aquarius.tw.rpi.edu/datafaqs/service-history gives the inputs that have been given to a service
 
-### Notes
+### Goals
 
 When loading http://sparql.tw.rpi.edu/datafaqs/epoch, show:
 
