@@ -11,7 +11,8 @@ A list of ideas for what should be shown and a list of queries exploring how to 
 
 FAqT Brick Explorers that are out in the wild:
 
-* http://aquarius.tw.rpi.edu/datafaqs
+* http://aquarius.tw.rpi.edu/datafaqs (just the lodspeakr, queries sparql.tw's TDB or datafaqs.aquarius.tw's Virtuoso)
+* http://aquarius.tw.rpi.edu/projects/datafaqs/ (running on the datafaqs VM)
 
 ### Pieces of DataFAQs' lodspeakr
 
