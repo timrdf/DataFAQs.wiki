@@ -51,6 +51,20 @@ See [[SADI Semantic Web Services framework]] for the command to the latest insta
 sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.4-py2.6.egg 
 ```
 
+(not sure if the following error matters)
+
+```
+Installed /Library/Python/2.7/site-packages/sadi-0.1.4-py2.6.egg
+Processing dependencies for sadi==0.1.4
+Searching for sadi==0.1.4
+Reading http://pypi.python.org/simple/sadi/
+Couldn't find index page for 'sadi' (maybe misspelled?)
+Scanning index of all packages (this may take a while)
+Reading http://pypi.python.org/simple/
+No local packages or download links found for sadi==0.1.4
+error: Could not find suitable distribution for Requirement.parse('sadi==0.1.4')
+```
+
 ### pyparsing not installed
 
 ```
