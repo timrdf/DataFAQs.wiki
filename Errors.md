@@ -34,6 +34,26 @@ http://www.rdflib.net/2.4.0/ and http://code.google.com/p/rdflib/
 easy_install -U rdflib==2.4.0
 ```
 
+### rdfextras not installed 
+
+```
+   results = graph.query(queries[type], initNs=prefixes)
+ File "build/bdist.macosx-10.7-intel/egg/rdflib/graph.py", line 884, in query
+ File "build/bdist.macosx-10.7-intel/egg/rdflib/plugin.py", line 96, in get
+ File "build/bdist.macosx-10.7-intel/egg/rdflib/plugin.py", line 59, in getClass
+ImportError: No module named rdfextras.sparql.query
+```
+
+(very poor documentation on this)
+
+* http://code.google.com/p/rdfextras/
+* http://readthedocs.org/docs/rdfextras/en/latest/
+
+
+```
+sudo easy_install rdfextras
+```
+
 ### SuRF is not installed
 
 ```
