@@ -110,4 +110,4 @@ Deploy lodspeakr:
 
 * If you run into any errors, see [[Errors]] for how to fix them.
 * [[FAqT Brick]] to walk through the creation of an evaluation epoch.
-* [[DATAFAQS environment variables]] needed when an FAqT Brick evaluation epoch is created.
+* [[DATAFAQS environment variables]] needed when a FAqT Brick evaluation epoch is created.
