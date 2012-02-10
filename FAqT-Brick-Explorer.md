@@ -5,6 +5,8 @@
 
 ### What we'll cover
 
+A list of ideas for what should be shown and a list of queries exploring how to get the right data to show.
+
 ### Let's get to it
 
 FAqT Brick Explorers that are out in the wild:
