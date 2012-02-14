@@ -41,6 +41,8 @@ When loading http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-21, show:
 * list the faqts and the size of the self-describing graphs across epochs.
 * list the datasets and the size of the description graphs across epochs.
 
+http://www.w3.org/2006/07/SWD/SKOS/reference/20090315/implementation.html (and the RDFa validator)
+
 ### Queries
 
 Configuration Graphs for a given epoch (fill in ?epoch). These graphs list the FAqT evaluation services to apply, the Datasets to evaluate, and references from which to obtain additional dataset descriptions.
