@@ -18,6 +18,7 @@ http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation re
 * <http://ideas.okfn.org/ideas/375/opendata-validation-service> "The project aims at providing a web app to check for "Openness" of data catalogs and individual entries..." openness" as a dimension of quality...
 * http://aksw.org/projects/LODStats, http://stats.lod2.eu, http://stats.lod2.eu/rdfdoc/?errors=1, http://stats.lod2.eu/stats (see doc/email)
 * SEALS http://www.seals-project.eu/
+* http://www.oeg-upm.net/oops
 
 
 
