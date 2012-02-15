@@ -20,6 +20,7 @@ We're kicking around some ideas for using DataFAQs, and jotting notes here:
 * [[Use Case: MDSA]]
 * [[Use Case: Contextual Ontology Evaluation]]
 * [[Evaluating evaluators]]
+* [[Use Case: LOGD converted catalog]]
 
 ### I want to evaluate others' datasets with others' existing services
 
