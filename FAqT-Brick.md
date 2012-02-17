@@ -309,7 +309,7 @@ df-epoch.sh --reuse-epoch datafaqs:latest
 
 For a given epoch, the following files contain graphs that are interesting for analysis. They need to be named and loaded into a triple store so that they can be available for SPARQL query.
 
-_(todo: the rdf config with provo describing core services)_
+_(todo: describe rdf config with provo describing core services [e.g.](https://github.com/timrdf/DataFAQs/blob/master/doc/examples/default/faqt-brick/epoch.ttl))_
 
 ```
  []
