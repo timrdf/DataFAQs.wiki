@@ -506,4 +506,5 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
 
 ### What's next
 
-* More detail and a list of [[DataFAQs Core Services]]s, which provide the configuration for a FAqT Brick.
+* [[DataFAQs Core Services]]s which provide the configuration for a FAqT Brick.
+* [[FAqT Brick Explorer]] provides a web application that lets users see the evaluation results in a FAqT Brick.
