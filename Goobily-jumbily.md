@@ -1,0 +1,1 @@
+DataFAQs strives to minimize the entry cost for publishers, consumers, and curators of Linked Data so that each may provide one-time contributions that continue to benefit the community. 
