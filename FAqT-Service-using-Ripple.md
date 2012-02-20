@@ -1,3 +1,16 @@
+### What's first
+
+* [[FAqT Service]] describes how to implement one using Python/SUrF/rdflib
+* http://ripple.fortytwo.net/
+
+### What we'll cover
+
+Figuring out how to use Ripple to implement a FAqT Service.
+
+### Let's get to it
+
 https://github.com/timrdf/DataFAQs/issues/72
 
-http://ripple.fortytwo.net/
+### What's next
+
+* [[FAqT Brick]] 
