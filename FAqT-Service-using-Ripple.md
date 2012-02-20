@@ -13,4 +13,4 @@ https://github.com/timrdf/DataFAQs/issues/72
 
 ### What's next
 
-* [[FAqT Brick]] 
+* Configure a [[FAqT Brick]] to invoke your new Ripple FAqT Service.
