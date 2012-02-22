@@ -8,6 +8,7 @@
 * LODStat
 * SEALS
 * http://www.w3.org/mid/316ADBDBFE4F4D4AA4FEEF7496ECAEF9077010D1@EVS1.ac.nuigalway.ie
+* wang & strong (1996 – beyond accuracy)
 
 chimaera papers - KSL-99-17 has more details on the tests.
 
