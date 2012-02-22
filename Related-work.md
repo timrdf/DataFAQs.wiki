@@ -4,7 +4,9 @@
 * http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Quality_Criteria_for_Linked_Data_sources
 * Jiao's validator
 * "slope of enlightment" lifesci list discussions http://www.gartner.com/id=1758314
-* [[Pedantic web]] patterns
+* [[Pedantic Web Group]] patterns
+* LODStat
+* SEALS
 
 KSL-00-08
 http://ksl.stanford.edu/KSL_Abstracts/KSL-00-08.html
