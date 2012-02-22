@@ -24,6 +24,8 @@ sqlite> delete from document;
 ^D
 ```
 
+<img src="https://github.com/timrdf/DataFAQs/raw/master/doc/lodspeakr/lodspeakr.png" alt="lodspeakr model and view mapping"/>
+
 ### What's next
 
 * We used LODSPeaKr to implement the [[FAqT Brick Explorer]]
