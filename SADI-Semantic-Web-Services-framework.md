@@ -151,7 +151,7 @@ will return owl:sameAs triples to instances from a [query against LOGD's SPARQL 
 
 Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
 
-http://sadiframework.org/registry/ allows others to submit SADI service URIs, whose descriptions are available from a [SPARQL endpoint](http://sadiframework.org/registry/sparql/). These are listed under the [Resources](http://sadiframework.org/content/links-and-docs/) tab of their homepage.
+http://sadiframework.org/registry/ allows others to submit SADI service URIs, whose descriptions are available from a [SPARQL endpoint](http://biordf.net/sparql) in the graph named `<http://sadiframework.org/registry/>`. A wrapper to that endpoint is available [here](http://sadiframework.org/registry/sparql/). SADI services registered at http://sadiframework.org/registry/ are listed at http://sadiframework.org/registry/services. See also the [Resources](http://sadiframework.org/content/links-and-docs/) tab. 
 
 ### SADI using Java
 
