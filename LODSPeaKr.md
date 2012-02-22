@@ -24,6 +24,8 @@ sqlite> delete from document;
 ^D
 ```
 
+I had to create the following diagram to keep track of the tokens that lodspeakr wants me to mention in different places. After seeing the disconnection, I proposed https://github.com/alangrafu/lodspeakr/issues/69
+
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/lodspeakr/lodspeakr.png" alt="lodspeakr model and view mapping"/>
 
 ### What's next
