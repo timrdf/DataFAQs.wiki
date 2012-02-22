@@ -1,1 +1,1 @@
-* Linked Data on the Web (LDOW2012) at WWW
+* Linked Data on the Web (LDOW2012) at WWW http://events.linkeddata.org/ldow2012/
