@@ -89,7 +89,7 @@ Take this route:
 * [[LOD Cloud]] on [[CKAN]]
 * Validation tools
 
-Related work:
+[[Related work]]:
 
 * Pedantic Web Group
 * Integration tools
