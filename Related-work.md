@@ -22,3 +22,6 @@ KSL-99-17
 http://ksl.stanford.edu/KSL_Abstracts/KSL-99-17.html
 Fikes, R. & Rice, J. The Stanford KSL Knowledge Base Merging Critical Component Experiment. Knowledge Systems Laboratory, October, 1999.
 
+Jan Demter, Sören Auer, Michael Martin, Jens Lehmann: LODStats – An
+Extensible Framework for High-performance Dataset Analytics, submitted
+to ESWC2012
