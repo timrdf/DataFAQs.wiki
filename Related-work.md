@@ -9,6 +9,7 @@ A [very nice taxonomy of quality aspects](http://sourceforge.net/apps/mediawiki/
 The [[Pedantic Web Group]] works to get errors and bad practices fixed by engaging the data publishers.
 
 [SEALS](http://www.seals-project.eu/) is a rather complete infrastructure, but focuses on tools not data.
+
 * García-Castro R.; Esteban-Gutiérrez M.; Gómez-Pérez A. "Towards an Infrastructure for the Evaluation of Semantic Technologies". eChallenges e-2010 Conference (e-2010). pp. 1-8. Warsaw, Poland. 27-29 October 2010.
 
 * Linked Data on the Web (LDOW2012) at WWW http://events.linkeddata.org/ldow2012/
@@ -16,6 +17,7 @@ The [[Pedantic Web Group]] works to get errors and bad practices fixed by engagi
 * Jiao's validator
 
 [LODStats](http://aksw.org/projects/LODStats) is a python based triple streaming processor. Does it give consumers a voice, or are they just centralized?
+
 * Jan Demter, Sören Auer, Michael Martin, Jens Lehmann: LODStats – An Extensible Framework for High-performance Dataset Analytics, submitted to ESWC2012
 
 * Helena's [announcement](http://www.w3.org/mid/316ADBDBFE4F4D4AA4FEEF7496ECAEF9077010D1@EVS1.ac.nuigalway.ie) for her [Survey of Linked Data Quality Metrics](http://bit.ly/A-survey-of-Linked-Data-Quality-Metrics)
