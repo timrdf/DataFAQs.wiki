@@ -13,6 +13,8 @@ Linked Data on the Web (LDOW2012) at WWW http://events.linkeddata.org/ldow2012/
 
 * Helena's [announcement](http://www.w3.org/mid/316ADBDBFE4F4D4AA4FEEF7496ECAEF9077010D1@EVS1.ac.nuigalway.ie) for her [Survey of Linked Data Quality Metrics](http://bit.ly/A-survey-of-Linked-Data-Quality-Metrics)
 
+Bernard Vatant's [discussion](http://blog.hubjects.com/2012/02/is-your-linked-data-vocabulary-5-star_9588.html) about unresolvable vocabulary in LOD.
+
 ### Tools
 
 
@@ -28,6 +30,29 @@ Mondeca hosts a [dashbord showing SPARQL endpoint status](http://labs.mondeca.co
 [LODStats](http://aksw.org/projects/LODStats) is a python based triple streaming processor. Does it give consumers a voice, or are they just centralized?
 
 * Jan Demter, Sören Auer, Michael Martin, Jens Lehmann: LODStats – An Extensible Framework for High-performance Dataset Analytics, submitted to ESWC2012
+
+### Conferences and Workshops 
+
+I-SEMANTICS 2012
+
+Quality of Semantic Data on the Web
++	Provenance information for the Web of Data
++	Large scale ontology inspection and repair
++	Co-reference detection and dataset reconciliation
++	Maintenance of Linked Data models
++	Trust, privacy and security in Semantic Web applications
+
+LDOW2012 workshop 
+
+ * evaluating quality and trustworthiness of Linked Data
+
+International Conference on Dublin Core and Metadata Applications 2012
+
+* Metadata quality (methods, tools, and practices)
+
+SePublica2012 an ESWC2012 Workshop
+
+Provenance, quality, privacy and trust of scientific information
 
 ### Work before Linked Data ###
 
