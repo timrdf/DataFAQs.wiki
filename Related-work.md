@@ -4,7 +4,7 @@ Mondeca hosts a [dashbord showing SPARQL endpoint status](http://labs.mondeca.co
 
 [http://semwebquality.org](http://semwebquality.org/mediawiki/index.php?title=SemWebQuality.org) has some very nice materials regarding data quality.
 
-A [very nice taxonomy of quality aspects](http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Quality_Criteria_for_Linked_Data_sources) by Hargig and Flemming.
+A [very nice taxonomy of quality aspects](http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Quality_Criteria_for_Linked_Data_sources) by Hartig and Flemming.
 
 The [[Pedantic Web Group]] works to get errors and bad practices fixed by engaging the data publishers.
 
