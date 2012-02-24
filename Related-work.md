@@ -9,7 +9,7 @@ A [very nice taxonomy of quality aspects](http://sourceforge.net/apps/mediawiki/
 
 The [[Pedantic Web Group]] works to get errors and bad practices fixed by engaging the data publishers.
 
-* Helena's [announcement](http://www.w3.org/mid/316ADBDBFE4F4D4AA4FEEF7496ECAEF9077010D1@EVS1.ac.nuigalway.ie) for her [Survey of Linked Data Quality Metrics](http://bit.ly/A-survey-of-Linked-Data-Quality-Metrics)
+Helena Deus [announced](http://www.w3.org/mid/316ADBDBFE4F4D4AA4FEEF7496ECAEF9077010D1@EVS1.ac.nuigalway.ie) her [Survey of Linked Data Quality Metrics](http://bit.ly/A-survey-of-Linked-Data-Quality-Metrics)
 
 Bernard Vatant's [discussion](http://blog.hubjects.com/2012/02/is-your-linked-data-vocabulary-5-star_9588.html) about unresolvable vocabulary in LOD.
 
