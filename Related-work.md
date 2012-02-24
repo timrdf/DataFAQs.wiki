@@ -1,15 +1,13 @@
 ### Discussions 
 
 
-There have been some discussions about the semantic web's "[slope of enlightment](http://www.gartner.com/id=1758314)" [on the lifesci list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/2011Dec/0024.html).
+There have been some discussions about the semantic web reaching the "[slope of enlightment](http://www.gartner.com/id=1758314)" [on the lifesci list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/2011Dec/0024.html).
 
 [http://semwebquality.org](http://semwebquality.org/mediawiki/index.php?title=SemWebQuality.org) has some very nice materials regarding data quality.
 
 A [very nice taxonomy of quality aspects](http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Quality_Criteria_for_Linked_Data_sources) by Hartig and Flemming.
 
 The [[Pedantic Web Group]] works to get errors and bad practices fixed by engaging the data publishers.
-
-Linked Data on the Web (LDOW2012) at WWW http://events.linkeddata.org/ldow2012/
 
 * Helena's [announcement](http://www.w3.org/mid/316ADBDBFE4F4D4AA4FEEF7496ECAEF9077010D1@EVS1.ac.nuigalway.ie) for her [Survey of Linked Data Quality Metrics](http://bit.ly/A-survey-of-Linked-Data-Quality-Metrics)
 
@@ -49,6 +47,8 @@ Quality of Semantic Data on the Web
 +	Co-reference detection and dataset reconciliation
 +	Maintenance of Linked Data models
 +	Trust, privacy and security in Semantic Web applications
+
+Linked Data on the Web (LDOW2012) at WWW http://events.linkeddata.org/ldow2012/
 
 LDOW2012 workshop 
 
