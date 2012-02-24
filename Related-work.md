@@ -15,6 +15,8 @@ Linked Data on the Web (LDOW2012) at WWW http://events.linkeddata.org/ldow2012/
 
 Bernard Vatant's [discussion](http://blog.hubjects.com/2012/02/is-your-linked-data-vocabulary-5-star_9588.html) about unresolvable vocabulary in LOD.
 
+[Gov LD cookbook](http://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook#Ingredients_for_High_Quality_Linked_Data)
+
 ### Tools
 
 
@@ -32,6 +34,10 @@ Mondeca hosts a [dashbord showing SPARQL endpoint status](http://labs.mondeca.co
 * Jan Demter, Sören Auer, Michael Martin, Jens Lehmann: LODStats – An Extensible Framework for High-performance Dataset Analytics, submitted to ESWC2012
 
 Linked Open Vocabularies http://labs.mondeca.com/dataset/lov/details/vocabulary_geosp.html accepts new vocabularies to evaluate at http://labs.mondeca.com/dataset/lov/suggest/ and has [documentation](http://labs.mondeca.com/dataset/lov/Recommendations_Vocabulary_Design.pdf) for how to publish vocab.
+
+[URI debugger](http://linkeddata.informatik.hu-berlin.de/uridbg/index.php?url=http%3A%2F%2Fpurl.org%2Fobo%2Fowl%2FHAO%23HAO_0000000&useragentheader=&acceptheader=)
+
+[Sindice Inspector Tool](http://sindice.com/)
 
 ### Conferences and Workshops 
 
