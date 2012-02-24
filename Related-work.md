@@ -31,6 +31,8 @@ Mondeca hosts a [dashbord showing SPARQL endpoint status](http://labs.mondeca.co
 
 * Jan Demter, Sören Auer, Michael Martin, Jens Lehmann: LODStats – An Extensible Framework for High-performance Dataset Analytics, submitted to ESWC2012
 
+Linked Open Vocabularies http://labs.mondeca.com/dataset/lov/details/vocabulary_geosp.html
+
 ### Conferences and Workshops 
 
 I-SEMANTICS 2012
