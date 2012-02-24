@@ -1,6 +1,6 @@
 There have been some discussions about the semantic web's "[slope of enlightment](http://www.gartner.com/id=1758314)" [on the lifesci list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/2011Dec/0024.html).
 
-Mondeca hosts a [dashbord showing SPARQL endpoint status](http://labs.mondeca.com/sparqlEndpointsStatus/) for all SPARQL endpoints mentioned in http://thedatahub.org/group/lodcloud.
+Mondeca hosts a [dashbord showing SPARQL endpoint status](http://labs.mondeca.com/sparqlEndpointsStatus/) for all SPARQL endpoints mentioned in http://thedatahub.org/group/lodcloud (Dr. Pierre-Yves Vandenbussche).
 
 [http://semwebquality.org](http://semwebquality.org/mediawiki/index.php?title=SemWebQuality.org) has some very nice materials regarding data quality.
 
