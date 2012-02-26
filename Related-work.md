@@ -1,9 +1,10 @@
 ### Discussions 
 
-
 There have been some discussions about the semantic web reaching the "[slope of enlightment](http://www.gartner.com/id=1758314)" [on the lifesci list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/2011Dec/0024.html).
 
 [http://semwebquality.org](http://semwebquality.org/mediawiki/index.php?title=SemWebQuality.org) has some very nice materials regarding data quality.
+
+http://qualitywebdata.org/ by Michael Hausenblas, but hasn't been active for a while.
 
 A [very nice taxonomy of quality aspects](http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Quality_Criteria_for_Linked_Data_sources) by Hartig and Flemming.
 
