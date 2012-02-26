@@ -44,12 +44,12 @@ Linked Open Vocabularies http://labs.mondeca.com/dataset/lov/details/vocabulary_
 
 I-SEMANTICS 2012
 
-Quality of Semantic Data on the Web
-+	Provenance information for the Web of Data
-+	Large scale ontology inspection and repair
-+	Co-reference detection and dataset reconciliation
-+	Maintenance of Linked Data models
-+	Trust, privacy and security in Semantic Web applications
+* Quality of Semantic Data on the Web
+    * Provenance information for the Web of Data
+    * Large scale ontology inspection and repair
+    * Co-reference detection and dataset reconciliation
+    * Maintenance of Linked Data models
+    * Trust, privacy and security in Semantic Web applications
 
 Linked Data on the Web (LDOW2012) at WWW http://events.linkeddata.org/ldow2012/
 
@@ -63,7 +63,9 @@ International Conference on Dublin Core and Metadata Applications 2012
 
 SePublica2012 an ESWC2012 Workshop
 
-Provenance, quality, privacy and trust of scientific information
+* Provenance, quality, privacy and trust of scientific information
+
+Journal of Web Semantics Special Issue on Evaluation of Semantic Technologies
 
 ### Work before Linked Data ###
 
