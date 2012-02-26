@@ -1,3 +1,5 @@
+[W3C RDF Validation Service http://www.w3.org/RDF/Validator/] checks the syntax of the given text or the text at a given URI.
+
 ### Vapour
 
 http://validator.linkeddata.org/vapour
