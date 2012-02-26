@@ -16,6 +16,8 @@ Bernard Vatant's [discussion](http://blog.hubjects.com/2012/02/is-your-linked-da
 
 [Gov LD cookbook](http://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook#Ingredients_for_High_Quality_Linked_Data)
 
+[Survey of ontology libraries](http://www.websemanticsjournal.org/index.php/ps/article/view/217) by Natasha Noy.
+
 ### Tools
 
 
