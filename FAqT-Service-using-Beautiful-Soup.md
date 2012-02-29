@@ -155,7 +155,7 @@ you'll get something like:
     vann:preferredNamespacePrefix "wp" .
 ```
 
-Which tells us that prefix.cc doesn't have namespaces defined for four prefixed used.
+which tells us that prefix.cc doesn't have namespaces defined for four prefixed used.
 
 
 ### What is next
