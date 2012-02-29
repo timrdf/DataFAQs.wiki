@@ -9,7 +9,7 @@ We'll show how to include the Beautiful Soup API in your FAqT or SADI service so
 
 ### Let's get to it
 
-[Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/) is a python library to walk HTML documents. [ScraperWiki](https://scraperwiki.com/) uses it to ease scraping web pages, and is a handy way familiarize with and try out Beautiful Soup.
+[Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/) is a python library to walk HTML documents. [ScraperWiki](https://scraperwiki.com/) uses the API to ease scraping web pages, and is a handy way familiarize with and try out Beautiful Soup.
 
 First, we'll follow the steps in [[FAqT Service]] to copy the faqt-template and make it our own. [This commit](https://github.com/timrdf/DataFAQs/commit/2f7666c4cae1ce226e881b771beef455c4e75c8b) shows the SADI service implementation *before* we do anything with Beautiful Soup. The commit also shows the example HTML that we're trying to parse and the RDF describing the web page, which is submitted to the `wikitable-gspo` service. This provides the materials that we need to implement the scraping functionality.
 
