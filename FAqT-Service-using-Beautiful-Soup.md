@@ -1,5 +1,6 @@
 ### What is first
 
+* [[Getting started]]
 * [[FAqT Service]] introduces how to start implementing a FAqT Service.
 * FAqT Services follow the design of the [[SADI Semantic Web Services framework]].
 
