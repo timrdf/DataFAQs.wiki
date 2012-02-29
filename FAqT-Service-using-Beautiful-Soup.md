@@ -97,4 +97,12 @@ and replace the template strings, respectively:
 
 [This commit](https://github.com/timrdf/DataFAQs/commit/90ff76a4cc26c7923fda052eac7ad1ca041b34af) shows how the metadata template was filled out. The [wikitable-gspo.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/util/wikitable-gspo.ttl) file was created by running `tic.sh wikitable-gspo.rpy > wikitable-gspo.ttl` (see [turtle in comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments)).
 
+## Try it out yourself
+
+Run these two commands to find out what CURIEs http://www.w3.org/2011/prov/wiki/ProvRDF mentions in tables.
+```
+curl -O https://raw.github.com/timrdf/DataFAQs/master/services/sadi/util/wikitable-gspo-materials/sample-inputs/provrdf.ttl
+curl -H "Content-Type: text/turtle" -d @provrdf.ttl http://sparql.tw.rpi.edu/services/datafaqs/util/wikitable-gspo
+```
+
 ### What is next
