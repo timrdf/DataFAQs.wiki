@@ -82,4 +82,11 @@ processing http://www.w3.org/2011/prov/wiki/ProvRDF
       FETCHED prefix.cc namespace for prov : http://www.w3.org/ns/prov-o/
 ```
 
+Finally, we want to include the right metadata about the service. We gather up the:
+
+* Source code: https://raw.github.com/timrdf/DataFAQs/master/services/sadi/util/wikitable-gspo.rpy
+* Source code homepage: https://github.com/timrdf/DataFAQs/blob/master/services/sadi/util/wikitable-gspo.rpy
+* Deployed service URI: http://sparql.tw.rpi.edu/services/datafaqs/util/wikitable-gspo
+
+
 ### What is next
