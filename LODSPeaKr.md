@@ -43,6 +43,10 @@ change https://github.com/timrdf/prov-lodspeakr/blob/master/utils/install :
 lodspeakr_repository="git://github.com/alangrafu/lodspeakr.git"
 ```
 
+```
+lodspeakr_repository="git@github.com:timrdf/prov-lodspeakr.git"
+```
+
 
 
 ### What's next
