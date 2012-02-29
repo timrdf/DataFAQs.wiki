@@ -273,5 +273,7 @@ curl -H "Content-Type: application/rdf+xml" -d @my.rdf http://localhost:9090/add
 
 ### What's next
 
+* [[FAqT Service using Ripple]]
+* [[FAqT Service using Beautiful Soup]]
 * [[Sample FAqT deployment]] to see how we use twistd to deploy the FAqT evaluation service from a working copy of the github repository.
 * [[FAqT Brick]]s accumulate evaluations provided by FAqT Services.
