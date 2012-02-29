@@ -36,7 +36,7 @@ I had to create the following diagram to keep track of the tokens that lodspeakr
 
 check out lodspeakr, mv the files into the new github. commit citing his url.
 
-make a URL to point to your install (e.g. http:purl.org/twc/projects/prov-lodspeakr/install -> https://raw.github.com/timrdf/prov-lodspeakr/master/utils/install)
+make a URL to point to your install (e.g. http://purl.org/twc/projects/prov-lodspeakr/install -> https://raw.github.com/timrdf/prov-lodspeakr/master/utils/install)
 
 change https://github.com/timrdf/prov-lodspeakr/blob/master/utils/install :
 ```
