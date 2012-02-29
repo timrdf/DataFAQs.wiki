@@ -253,6 +253,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9112 fake-goef-coverage.rpy
 * 9113 select-datasets/via-sparql-query.rpy
 * 9114 logd-catalog-listing.rpy
+* 9115 wikitable-gspo.rpy
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
