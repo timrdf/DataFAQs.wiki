@@ -134,7 +134,7 @@ you'll get something like:
         <http://xmlns.com/wot/0.1/PubKey>,
         <http://xmlns.com/wot/0.1/SigEvent>,
         <http://xmlns.com/wot/0.1/signer>;
-    rdfs:seeAlso <http://code.google.com/p/surfrdf/7e6f38eb-5c2a-435a-ac0a-463b4be1df7c>,
+        <http://code.google.com/p/surfrdf/7e6f38eb-5c2a-435a-ac0a-463b4be1df7c>,
         <http://code.google.com/p/surfrdf/93dcc518-7eb0-4990-bc04-58b13862ebb3>,
         <http://code.google.com/p/surfrdf/bf4d3286-05df-44f7-ba11-5357fc5c7f67>,
         <http://code.google.com/p/surfrdf/e676d982-1592-4926-8ce7-58587795f8e0> .
