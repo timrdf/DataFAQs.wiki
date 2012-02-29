@@ -140,9 +140,22 @@ you'll get something like:
 
 <http://code.google.com/p/surfrdf/7e6f38eb-5c2a-435a-ac0a-463b4be1df7c> 
     a <http://purl.org/twc/vocab/datafaqs#Error>;
-    vann:preferredNamespacePrefix "pav"; 
-.
+    vann:preferredNamespacePrefix "pav" .
+
+<http://code.google.com/p/surfrdf/93dcc518-7eb0-4990-bc04-58b13862ebb3> 
+    a <http://purl.org/twc/vocab/datafaqs#Error>;
+    vann:preferredNamespacePrefix "premis" .
+
+<http://code.google.com/p/surfrdf/bf4d3286-05df-44f7-ba11-5357fc5c7f67> 
+    a <http://purl.org/twc/vocab/datafaqs#Error>;
+    vann:preferredNamespacePrefix "Provenance" .
+
+<http://code.google.com/p/surfrdf/e676d982-1592-4926-8ce7-58587795f8e0> 
+    a <http://purl.org/twc/vocab/datafaqs#Error>;
+    vann:preferredNamespacePrefix "wp" .
 ```
+
+Which tells us that prefix.cc doesn't have namespaces defined for four prefixed used.
 
 
 ### What is next
