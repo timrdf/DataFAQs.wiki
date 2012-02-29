@@ -13,7 +13,7 @@ We'll show how to include the Beautiful Soup API in your FAqT or SADI service so
 
 First, we'll follow the steps in [[FAqT Service]] to copy the faqt-template and make it our own. [This commit](https://github.com/timrdf/DataFAQs/commit/2f7666c4cae1ce226e881b771beef455c4e75c8b) shows the SADI service implementation *before* we do anything with Beautiful Soup. The commit also shows the example HTML that we're trying to parse and the RDF describing the web page, which is submitted to the `wikitable-gspo` service. This provides the materials that we need to implement the scraping functionality.
 
-Next, make sure you have Beautiful Soup installed. We stuck to version 3 and avoided the beta.
+Next, make sure you have Beautiful Soup installed ([ref](http://www.crummy.com/software/BeautifulSoup/)). We stuck to version 3 and avoided the beta.
 
 ```
 bash-3.2$ easy_install BeautifulSoup
@@ -26,5 +26,10 @@ Processing dependencies for BeautifulSoup
 Finished processing dependencies for BeautifulSoup
 ```
 
+Add the following import to your FAqT/SADI service ([ref](http://www.crummy.com/software/BeautifulSoup/bs3/documentation.html#Quick%20Start)):
+
+```
+from BeautifulSoup import BeautifulSoup          # For processing HTML
+```
 
 ### What is next
