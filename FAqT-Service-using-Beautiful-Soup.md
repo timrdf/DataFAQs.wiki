@@ -57,7 +57,9 @@ bash-3.2$ cat provrdf.ttl
 <http://www.w3.org/2011/prov/wiki/ProvRDF>                       a foaf:Document .
 <http://dvcs.w3.org/hg/prov/raw-file/default/primer/Primer.html> a foaf:Document .
 <http://dvcs.w3.org/hg/prov/raw-file/default/paq/prov-aq.html>   a foaf:Document .
+```
 
+```
 bash-3.2$ curl -H "Content-Type: text/turtle" -d @provrdf.ttl http://localhost:9115/wikitable-gpso
 
 @prefix dcterms: <http://purl.org/dc/terms/> .
