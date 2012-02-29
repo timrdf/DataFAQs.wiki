@@ -95,6 +95,6 @@ and replace the template strings, respectively:
 * `#TEMPLATE/path/to/public/HOMEPAGE-FOR/source-code.rpy`
 * `#TEMPLATE/path/to/where/source-code.rpy/is/deployed/for/invocation`
 
-[This commit](https://github.com/timrdf/DataFAQs/commit/90ff76a4cc26c7923fda052eac7ad1ca041b34af) shows how the metadata template was filled out. The `wikitable-gspo.ttl` file was created by running `tic.sh wikitable-gspo.rpy > wikitable-gspo.ttl` (see [turtle in comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments)).
+[This commit](https://github.com/timrdf/DataFAQs/commit/90ff76a4cc26c7923fda052eac7ad1ca041b34af) shows how the metadata template was filled out. The [wikitable-gspo.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/util/wikitable-gspo.ttl) file was created by running `tic.sh wikitable-gspo.rpy > wikitable-gspo.ttl` (see [turtle in comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments)).
 
 ### What is next
