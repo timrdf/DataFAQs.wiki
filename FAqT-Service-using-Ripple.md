@@ -14,3 +14,4 @@ https://github.com/timrdf/DataFAQs/issues/72
 ### What's next
 
 * Configure a [[FAqT Brick]] to invoke your new Ripple FAqT Service.
+* [[FAqT Service using Beautiful Soup]] in case you need to scrape some HTML
