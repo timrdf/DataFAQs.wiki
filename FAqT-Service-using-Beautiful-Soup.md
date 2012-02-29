@@ -45,7 +45,7 @@ Next, we fetch the web page, create the soup object, and print it (just to see t
       print soup.prettify()
 ```
 
-Finally, implement the scrape that we need. [This commit](https://github.com/timrdf/DataFAQs/commit/69eb0530194abaead7029dacbd848a5f89198be7) shows the implementation we needed to add to find CURIEs mentioned in html tables.
+Finally, implement the scrape that we need. [This commit](https://github.com/timrdf/DataFAQs/commit/69eb0530194abaead7029dacbd848a5f89198be7) shows the implementation we needed to add to find CURIEs mentioned in html tables. Thanks to Richard Cyganiak for http://prefix.cc/. We use it to look up namespaces for the curies we find.
 
 The following commands show how to invoke the final service.
 
