@@ -1,0 +1,15 @@
+### What is first
+
+* [[FAqT Service]] introduces how to start implementing a FAqT Service
+
+### What we'll cover
+
+We'll show how to include Beautiful Soup API in your FAqT or SADI service so that you can scrape a web page from within the service. We'll create an example SADI service that scrapes wikimedia tables to find RDFS/OWL vocabulary listed, which we created to help the W3C prov-wg develop their OWL ontology.
+
+### Let's get to it
+
+[Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/) is a python library to walk HTML documents. [ScraperWiki](https://scraperwiki.com/) uses it to ease scraping web pages, and is a handy way familiarize with and try out Beautiful Soup.
+
+First, we'll follow the steps in [[FAqT Service]] to copy the faqt-template and make it our own. [This commit](https://github.com/timrdf/DataFAQs/commit/2f7666c4cae1ce226e881b771beef455c4e75c8b) shows the SADI service implementation *before* we do anything with Beautiful Soup. The commit also shows the example HTML that we're trying to parse and the RDF describing the web page, which is submitted to the `wikitable-gspo` service.
+
+### What is next
