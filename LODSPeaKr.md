@@ -28,6 +28,23 @@ I had to create the following diagram to keep track of the tokens that lodspeakr
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/lodspeakr/lodspeakr.png" alt="lodspeakr model and view mapping"/>
 
+### forking lodspeakr
+
+1) fork on github
+
+2) if you already have, make a new github repos
+
+check out lodspeakr, mv the files into the new github. commit citing his url.
+
+make a URL to point to your install (e.g. http:purl.org/twc/projects/prov-lodspeakr/install -> https://raw.github.com/timrdf/prov-lodspeakr/master/utils/install)
+
+change https://github.com/timrdf/prov-lodspeakr/blob/master/utils/install :
+```
+lodspeakr_repository="git://github.com/alangrafu/lodspeakr.git"
+```
+
+
+
 ### What's next
 
 * We used LODSPeaKr to implement the [[FAqT Brick Explorer]]
