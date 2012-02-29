@@ -112,5 +112,36 @@ Last I checked, it gives:
 <http://www.w3.org/2011/prov/wiki/ProvRDF> dcterms:subject <http://www.w3.org/ns/prov-o/Entity> .
 ```
 
+Or, if you want to check your own web page, replace `http://www.w3.org/2011/prov/wiki/ProvRDF` in `provrdf.ttl` and send it off again:
+
+```
+cp provrdf.ttl my-page.ttl
+# replace http://www.w3.org/2011/prov/wiki/ProvRDF with, e.g. 
+# http://www.w3.org/2005/Incubator/prov/wiki/Provenance_Vocabulary_Mappings
+curl -H "Content-Type: text/turtle" -d @my-page.ttl http://sparql.tw.rpi.edu/services/datafaqs/util/wikitable-gspo
+```
+
+you'll get something like:
+
+```
+<http://www.w3.org/2005/Incubator/prov/wiki/Provenance_Vocabulary_Mappings> a <http://purl.org/twc/vocab/datafaqs#Satisfactory>;
+    dcterms:subject 
+        <http://inference-web.org/2.0/pml-justification.owl#InferenceStep>,
+        <http://inference-web.org/2.0/pml-justification.owl#IsConsequentOf>,
+        ...
+        <http://xmlns.com/wot/0.1/PubKey>,
+        <http://xmlns.com/wot/0.1/SigEvent>,
+        <http://xmlns.com/wot/0.1/signer>;
+    rdfs:seeAlso <http://code.google.com/p/surfrdf/7e6f38eb-5c2a-435a-ac0a-463b4be1df7c>,
+        <http://code.google.com/p/surfrdf/93dcc518-7eb0-4990-bc04-58b13862ebb3>,
+        <http://code.google.com/p/surfrdf/bf4d3286-05df-44f7-ba11-5357fc5c7f67>,
+        <http://code.google.com/p/surfrdf/e676d982-1592-4926-8ce7-58587795f8e0> .
+
+<http://code.google.com/p/surfrdf/7e6f38eb-5c2a-435a-ac0a-463b4be1df7c> 
+    a <http://purl.org/twc/vocab/datafaqs#Error>;
+    vann:preferredNamespacePrefix "pav"; 
+.
+```
+
 
 ### What is next
