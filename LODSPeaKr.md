@@ -73,6 +73,8 @@ From github.com:alangrafu/lodspeakr
  * [new branch]      test_sqlite -> alvaro/test_sqlite
 ```
 
+make sure to do this before changing README and utils/install (or else:)
+
 ```
 bash-3.2$ git merge alvaro/master
 Auto-merging README
