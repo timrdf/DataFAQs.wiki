@@ -73,6 +73,15 @@ From github.com:alangrafu/lodspeakr
  * [new branch]      test_sqlite -> alvaro/test_sqlite
 ```
 
+```
+bash-3.2$ git merge alvaro/master
+Auto-merging README
+CONFLICT (add/add): Merge conflict in README
+Auto-merging utils/install
+CONFLICT (add/add): Merge conflict in utils/install
+Automatic merge failed; fix conflicts and then commit the result.
+```
+
 ### What's next
 
 * We used LODSPeaKr to implement the [[FAqT Brick Explorer]]
