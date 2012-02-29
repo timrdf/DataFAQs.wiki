@@ -47,7 +47,31 @@ lodspeakr_repository="git://github.com/alangrafu/lodspeakr.git"
 lodspeakr_repository="git@github.com:timrdf/prov-lodspeakr.git"
 ```
 
+Tie into the Alvaro's original lodspeakr so you can get his latest changes.
 
+```
+bash-3.2$ pwd
+/Users/lebot/afrl/phd/prov-wg/github/prov-lodspeakr
+bash-3.2$ git remote add alvaro git@github.com:alangrafu/lodspeakr.git
+bash-3.2$ git fetch alvaro
+warning: no common commits
+remote: Counting objects: 2218, done.
+remote: Compressing objects: 100% (992/992), done.
+remote: Total 2218 (delta 1197), reused 2069 (delta 1056)
+Receiving objects: 100% (2218/2218), 668.72 KiB | 762 KiB/s, done.
+Resolving deltas: 100% (1197/1197), done.
+From github.com:alangrafu/lodspeakr
+ * [new branch]      development -> alvaro/development
+ * [new branch]      experimental -> alvaro/experimental
+ * [new branch]      hotfixes   -> alvaro/hotfixes
+ * [new branch]      master     -> alvaro/master
+ * [new branch]      multiple_queries -> alvaro/multiple_queries
+ * [new branch]      newNaming  -> alvaro/newNaming
+ * [new branch]      priority_of_queries -> alvaro/priority_of_queries
+ * [new branch]      test       -> alvaro/test
+ * [new branch]      test_multiple_queries -> alvaro/test_multiple_queries
+ * [new branch]      test_sqlite -> alvaro/test_sqlite
+```
 
 ### What's next
 
