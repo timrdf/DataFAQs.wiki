@@ -32,4 +32,17 @@ Add the following import to your FAqT/SADI service ([ref](http://www.crummy.com/
 from BeautifulSoup import BeautifulSoup          # For processing HTML
 ```
 
+Next, we fetch the web page, create the soup object, and print it (just to see that we got it). Killing and rerunning `python wikitable-gspo.rpy` and calling it with `curl -H "Content-Type: text/turtle" -d @provrdf.ttl http://localhost:9115/wikitable-gpso` will show the html on the service's console.
+
+```
+   def process(self, input, output):
+
+      print 'processing ' + input.subject
+
+      page = urllib2.urlopen(input.subject)
+      soup = BeautifulSoup(page)
+      print soup.prettify()
+```
+
+
 ### What is next
