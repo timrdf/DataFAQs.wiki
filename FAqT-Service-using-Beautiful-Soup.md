@@ -44,5 +44,42 @@ Next, we fetch the web page, create the soup object, and print it (just to see t
       print soup.prettify()
 ```
 
+Finally, implement the scrape that we need. [This commit](https://github.com/timrdf/DataFAQs/commit/69eb0530194abaead7029dacbd848a5f89198be7) shows the implementation we needed to add to find CURIEs mentioned in html tables.
+
+The following commands show how to invoke the final service.
+
+```
+bash-3.2$ cat provrdf.ttl 
+
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+<http://www.w3.org/2011/prov/wiki/ProvRDF>                       a foaf:Document .
+<http://dvcs.w3.org/hg/prov/raw-file/default/primer/Primer.html> a foaf:Document .
+<http://dvcs.w3.org/hg/prov/raw-file/default/paq/prov-aq.html>   a foaf:Document .
+
+bash-3.2$ curl -H "Content-Type: text/turtle" -d @provrdf.ttl http://localhost:9115/wikitable-gpso
+
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<http://dvcs.w3.org/hg/prov/raw-file/default/paq/prov-aq.html> 
+   a <http://purl.org/twc/vocab/datafaqs#Unsatisfactory> .
+
+<http://dvcs.w3.org/hg/prov/raw-file/default/primer/Primer.html> 
+   a <http://purl.org/twc/vocab/datafaqs#Unsatisfactory> .
+
+<http://www.w3.org/2011/prov/wiki/ProvRDF> 
+   a <http://purl.org/twc/vocab/datafaqs#Satisfactory>;
+   dcterms:subject <http://www.w3.org/ns/prov-o/Entity> .
+```
+
+Meanwhile, the service reports:
+
+```
+processing http://dvcs.w3.org/hg/prov/raw-file/default/primer/Primer.html
+processing http://dvcs.w3.org/hg/prov/raw-file/default/paq/prov-aq.html
+processing http://www.w3.org/2011/prov/wiki/ProvRDF
+   document contained curie prov:Entity
+      FETCHED prefix.cc namespace for prov : http://www.w3.org/ns/prov-o/
+```
 
 ### What is next
