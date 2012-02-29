@@ -75,7 +75,7 @@ bash-3.2$ curl -H "Content-Type: text/turtle" -d @provrdf.ttl http://localhost:9
    dcterms:subject <http://www.w3.org/ns/prov-o/Entity> .
 ```
 
-Meanwhile, the service reports:
+Meanwhile, the service prints:
 
 ```
 processing http://dvcs.w3.org/hg/prov/raw-file/default/primer/Primer.html
