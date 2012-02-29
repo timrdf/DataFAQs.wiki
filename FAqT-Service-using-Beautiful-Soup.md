@@ -5,7 +5,7 @@
 
 ### What we'll cover
 
-We'll show how to include the Beautiful Soup API in your FAqT or SADI service so that you can scrape a web page from within the service. We'll create an example SADI service that scrapes wikimedia tables to find RDFS/OWL vocabulary listed, which we created to help the W3C prov-wg develop their OWL ontology.
+We'll show how to include the Beautiful Soup API in your FAqT or SADI service so that you can scrape a web page from within the service. We'll create an example SADI service that scrapes wikimedia tables to find RDFS/OWL vocabulary listed. We created this service to help the W3C prov-wg develop and document their OWL ontology.
 
 ### Let's get to it
 
