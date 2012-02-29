@@ -104,5 +104,11 @@ You can ignore all the stuff above and just run these two commands to find out w
 curl -O https://raw.github.com/timrdf/DataFAQs/master/services/sadi/util/wikitable-gspo-materials/sample-inputs/provrdf.ttl
 curl -H "Content-Type: text/turtle" -d @provrdf.ttl http://sparql.tw.rpi.edu/services/datafaqs/util/wikitable-gspo
 ```
+Last I checked, it gives:
+
+```
+<http://www.w3.org/2011/prov/wiki/ProvRDF> dcterms:subject <http://www.w3.org/ns/prov-o/Entity> .
+```
+
 
 ### What is next
