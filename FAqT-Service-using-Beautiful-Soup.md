@@ -124,7 +124,8 @@ curl -H "Content-Type: text/turtle" -d @my-page.ttl http://sparql.tw.rpi.edu/ser
 you'll get something like:
 
 ```
-<http://www.w3.org/2005/Incubator/prov/wiki/Provenance_Vocabulary_Mappings> a <http://purl.org/twc/vocab/datafaqs#Satisfactory>;
+<http://www.w3.org/2005/Incubator/prov/wiki/Provenance_Vocabulary_Mappings> 
+    a <http://purl.org/twc/vocab/datafaqs#Satisfactory>;
     dcterms:subject 
         <http://inference-web.org/2.0/pml-justification.owl#InferenceStep>,
         <http://inference-web.org/2.0/pml-justification.owl#IsConsequentOf>,
