@@ -111,6 +111,7 @@ Last I checked, it gives:
 ```
 <http://www.w3.org/2011/prov/wiki/ProvRDF> dcterms:subject <http://www.w3.org/ns/prov-o/Entity> .
 ```
+### Check your own page
 
 Or, if you want to check your own web page, replace `http://www.w3.org/2011/prov/wiki/ProvRDF` in `provrdf.ttl` and send it off again:
 
