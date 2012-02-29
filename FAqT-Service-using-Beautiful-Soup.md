@@ -88,5 +88,12 @@ Finally, we want to include the right metadata about the service. We gather up t
 * Source code homepage: https://github.com/timrdf/DataFAQs/blob/master/services/sadi/util/wikitable-gspo.rpy
 * Deployed service URI: http://sparql.tw.rpi.edu/services/datafaqs/util/wikitable-gspo
 
+and replace the template strings, respectively:
+
+* `#TEMPLATE/path/to/public/source-code.rpy`
+* `#TEMPLATE/path/to/public/HOMEPAGE-FOR/source-code.rpy`
+* `#TEMPLATE/path/to/where/source-code.rpy/is/deployed/for/invocation`
+
+[This commit](https://github.com/timrdf/DataFAQs/commit/90ff76a4cc26c7923fda052eac7ad1ca041b34af) shows how the metadata template was filled out. The wikitable-gspo.ttl file was created by running `tic.sh wikitable-gspo.rpy > wikitable-gspo.ttl`.
 
 ### What is next
