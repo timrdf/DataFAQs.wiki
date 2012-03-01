@@ -30,9 +30,11 @@ I had to create the following diagram to keep track of the tokens that lodspeakr
 
 ### forking lodspeakr
 
-1) fork on github
+If you want to use lodspeakr for a specific project, it is nice to fork the original and add your models and views. But if you want to do that for more than one project, github doesnt' let you fork lodspeakr twice. So, you'll have to use the command line tools to get around it.
 
-2) if you already have, make a new github repos
+1) fork on github - the easiest way (but only works if you want to fork once).
+
+2) if you already have a fork via github's web site, you can still fork it from the command line.
 
 check out lodspeakr, mv the files into the new github. commit citing his url.
 
