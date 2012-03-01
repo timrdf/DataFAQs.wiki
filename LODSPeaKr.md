@@ -75,6 +75,17 @@ From github.com:alangrafu/lodspeakr
  * [new branch]      test_sqlite -> alvaro/test_sqlite
 ```
 
+remove `models/*` and `views/*` from the .gitignore, since they matter now.
+
+```
+lebot@aquarius:/var/www/prov-wg/prov-lodspeakr$ cat .gitignore 
+settings.inc.php
+*~
+cache/*
+meta/*
+meta/db.sqlite
+```
+
 make sure to do this before changing README and utils/install (or else:)
 
 ```
