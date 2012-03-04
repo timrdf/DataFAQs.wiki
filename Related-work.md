@@ -42,6 +42,10 @@ Linked Open Vocabularies http://labs.mondeca.com/dataset/lov/details/vocabulary_
 
 ### Conferences and Workshops 
 
+1st International Workshop on Learning Analytics and Linked Data (#LALD2012) in conjunction with the 2nd Conference on Learning Analytics and Knowledge (LAK’12)
+
+* Workshop website: http://lald.linkededucation.org/
+
 I-SEMANTICS 2012
 
 * Quality of Semantic Data on the Web
