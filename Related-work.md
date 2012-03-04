@@ -40,6 +40,8 @@ Linked Open Vocabularies http://labs.mondeca.com/dataset/lov/details/vocabulary_
 
 [Sindice Inspector Tool](http://sindice.com/)
 
+http://ckan.org/2012/01/09/qa-on-thedatahub/
+
 ### Conferences and Workshops 
 
 1st International Workshop on Learning Analytics and Linked Data (#LALD2012) in conjunction with the 2nd Conference on Learning Analytics and Knowledge (LAK’12)
