@@ -71,7 +71,7 @@ SePublica2012 an ESWC2012 Workshop
 
 * Provenance, quality, privacy and trust of scientific information
 
-Journal of Web Semantics Special Issue on Evaluation of Semantic Technologies
+Journal of Web Semantics Special Issue on Evaluation of Semantic Technologies. Special Issue on Visualisation of and Interaction with Semantic Web Data. Special issue of the International Journal on Semantic Web and Information Systems http://www.ijswis.org/?q=node%2F41 Editors: Matthew Rowe , Aba-Sah Dadzie
 
 ### Work before Linked Data ###
 
