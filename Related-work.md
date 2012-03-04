@@ -84,3 +84,10 @@ KSL-99-17
 http://ksl.stanford.edu/KSL_Abstracts/KSL-99-17.html
 Fikes, R. & Rice, J. The Stanford KSL Knowledge Base Merging Critical Component Experiment. Knowledge Systems Laboratory, October, 1999.
 
+### Sort
+
+<http://openorg.ecs.soton.ac.uk/wiki/Namespace#Linked_Open_Data> for
+referring to Timber's 5-star scheme came up in Edinburg last May.
+
+We stubbed in something
+<http://logd.tw.rpi.edu/lab/project/logd_internaltional_ogd_catalog/metadata_design>
