@@ -1,3 +1,5 @@
+<center>See my [latest talk](frbr:twed2012) on DataFAQs!</center>
+
 What do you want to do?
 
 ### I want to see results!
