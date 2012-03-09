@@ -1,5 +1,11 @@
 Lena is doing cool stuff.
 
+multiple datasets talk about molecules, such as:
+
+* http://thedatahub.org/dataset/chebi
+* http://thedatahub.org/dataset/drugbank
+* http://thedatahub.org/dataset?q=kegg
+
 http://srvgal78.deri.ie:8080/sparql.jsp hits http://srvgal78.deri.ie:8080/granatum/query with:
 
 ```
