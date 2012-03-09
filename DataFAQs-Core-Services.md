@@ -219,6 +219,14 @@ Sample output:
      <http://www.w3.org/ns/dcat#Dataset> .
 ```
 
+Sample input 2: get the datasets in thedatahub.org with the "lifesciences" tag. This example gives the POST content directly in the curl call (be sure to include a space before the @ symbol).
+
+```
+curl 
+  -H "Content-type: text/turtle" 
+  -d ' @prefix moat: <http://moat-project.org/ns#> . <http://ckan.net/tag/lifesciences> moat:name "lifesciences" ; a moat:Tag .' http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets
+```
+
 ## augment-datasets (1)
 
 _augment-datasets_ accept void:Datasets and return references to other locations that provide descriptions of the dataset. To get a larger description of the dataset, these references should be obtained.
