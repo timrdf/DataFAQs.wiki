@@ -173,11 +173,6 @@ Sample output 2:
 
 ### select-datasets/by-ckan-tag (4/4)
 
-[services/sadi/core/select-datasets/by-ckan-tag](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-tag.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-tag and returns the list of datasets in thedatahub.org that are tagged with the given moat:Tag. The first example below receives the datasets with the "lod" tag on ckan.org, this tag is used for datasets that are on their way to being the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)) after they meet certain criteria.
-
-* **input class**: moat:Tag
-* **output class**: moat:Tag
-
 Sample input 1 ([ckan-lod.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-tag-materials/sample-inputs/ckan-lod.ttl)):
 
 ```
@@ -187,6 +182,13 @@ Sample input 1 ([ckan-lod.ttl](https://github.com/timrdf/DataFAQs/blob/master/se
     moat:name "lod" ;
     a moat:Tag .
 ```
+
+* **input class**: moat:Tag
+* **output class**: moat:Tag
+
+[services/sadi/core/select-datasets/by-ckan-tag](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-tag.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-tag and returns the list of datasets in thedatahub.org that are tagged with the given moat:Tag. The first example below receives the datasets with the "lod" tag on ckan.org, this tag is used for datasets that are on their way to being the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)) after they meet certain criteria.
+
+`curl -H "Content-type: text/turtle" @ckan-lod.ttl` http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-tag`
 
 Sample output:
 
