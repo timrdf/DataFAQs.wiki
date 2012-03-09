@@ -22,6 +22,24 @@ prefix void: <http://rdfs.org/ns/void#>
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 prefix dcat: <http://www.w3.org/ns/dcat#>
 construct {
+?sparqlEndpoint a void:Dataset ; a dcat:Dataset ; void:sparqlEndpoint ?sparqlEndpoint .
+}
+where {
+
+service <http://hcls.deri.org:8080/openrdf-sesame/repositories/memory> {
+?sparqlEndpoint void:class ?class .
+?class rdfs:label ?classLabel .
+}
+filter regex(?classLabel, "compound|molecule|drug", "i")
+
+}
+```
+
+```
+prefix void: <http://rdfs.org/ns/void#>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix dcat: <http://www.w3.org/ns/dcat#>
+construct {
 ?databugSp a void:Dataset ; a dcat:Dataset ; void:sparqlEndpoint ?sparqlEndpoint .
 }
 where {
