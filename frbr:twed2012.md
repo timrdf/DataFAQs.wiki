@@ -6,6 +6,8 @@ An introduction to the conceptual design of the DataFAQs Linked Data quality eva
 * Evaluation services (using SADI)
 * Exploring evaluations (using LODSPeaKr)
 
+### Talk materials 
+
 [slides (pdf)](https://github.com/timrdf/DataFAQs/blob/master/doc/presentations/2012.03.07_lebo-datafaqs-twed.ppt.pdf?raw=true)
 
 [video of full talk](http://www.ustream.tv/recorded/20950609) with highlights:
