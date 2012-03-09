@@ -247,7 +247,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9106 faqt/sparql-service-description/named-graphs.rpy
 * 9107 csv2rdf4lod-as-ckan.rpy
 * 9108 select-datasets/identity.rpy
-* 9109 access/in-sparql-endpoint.rpy
+* 9109 [access/in-sparql-endpoint.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/access/in-sparql-endpoint.rpy) [deployed](http://sparql.tw.rpi.edu/services/datafaqs/faqt/access/in-sparql-endpoint)
 * 9110 core/select-dataset/by-ckan-tag.rpy
 * 9111 contributor-email.rpy
 * 9112 fake-goef-coverage.rpy
