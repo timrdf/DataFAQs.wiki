@@ -1,4 +1,4 @@
-<center>See my [latest talk](frbr:twed2012) on DataFAQs!</center>
+See my [latest talk](frbr:twed2012) on DataFAQs!
 
 What do you want to do?
 
