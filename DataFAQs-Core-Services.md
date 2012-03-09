@@ -7,6 +7,7 @@
 
 ### What we'll cover
 
+Two FAqT Service Selectors, four Dataset Selectors, and one Dataset Referencer: their source code, what they do, where they are deployed and can be invoked, and an example use for each
 
 ### Let's get to it
 
@@ -82,7 +83,7 @@ where {
 ...
 ```
 
-## select-datasets (3)
+## select-datasets (4)
 
 ### select-datasets/identity (1/4)
 
