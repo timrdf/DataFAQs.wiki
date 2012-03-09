@@ -256,6 +256,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9115 wikitable-gspo.rpy
 * 9116 wikitable-fol.rpy
 * 9117 rdf2asn.rpy
+* 9118 lena-example.rpy
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
