@@ -2,9 +2,7 @@ What do you want to do?
 
 ### I want to see results!
 
-Head to http://aquarius.tw.rpi.edu/datafaqs to see the [332 lodcloud datasets](http://thedatahub.org/group/lodcloud) (those in the [LOD Cloud diagram](http://richard.cyganiak.de/2007/10/lod/)).
-
-(We're in the process of transitioning to http://aquarius.tw.rpi.edu/projects/datafaqs.)
+Head to http://aquarius.tw.rpi.edu/projects/datafaqs to see the [332 lodcloud datasets](http://thedatahub.org/group/lodcloud) (those in the [LOD Cloud diagram](http://richard.cyganiak.de/2007/10/lod/)).
 
 ### I want to know why you're making DataFAQs
 
