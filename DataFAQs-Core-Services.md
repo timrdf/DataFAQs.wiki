@@ -7,7 +7,12 @@
 
 ### What we'll cover
 
-Two FAqT Service Selectors, four Dataset Selectors, and one Dataset Referencer: their source code, what they do, where they are deployed and can be invoked, and an example use for each
+We cover the core services that are used to compose a list of datasets to evaluate and a list of evaluation services to perform the evaluations. There are two FAqT Service Selectors, four Dataset Selectors, and one Dataset Referencer, and we'll cover each by showing:
+
+* their source code, 
+* what they do, 
+* where they are deployed and can be invoked, and 
+* an example use 
 
 ### Let's get to it
 
