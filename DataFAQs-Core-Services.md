@@ -84,9 +84,31 @@ where {
 
 ## select-datasets (3)
 
+### select-datasets/identity (1/4)
+
+[services/sadi/core/select-datasets/identity](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/identity and returns the list of datasets that it is given. The example below receives the datasets and returns the same instances.
+
+* **input class**: dcat:Dataset
+* **output class**: dcat:Dataset
+
+Sample input 1 ([thedTODOqs.ttl](https://githubTODOub-datafaqs.ttl)):
+
+```
+<http://ckTDOOtafaqs> a <http://purl.orTODO
+```
+
+Sample output:
+
+```
+TODO
+```
+
 The void:Datasets to evaluate are provided by a *select-datasets* service.
 
-### select-datasets/by-ckan-group (1/3)
+
+### select-datasets/via-sparql-query (2/4)
+
+### select-datasets/by-ckan-group (3/4)
 
 [services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group and returns the list of datasets that are in a CKAN group at thedatahub.org. The first example below receives the datasets in the "datafaqs" group on ckan.org, while the second receives the datasets in the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)).
 
@@ -141,28 +163,11 @@ Sample output 2:
    a datafaqs:CKANDataset .
 ...
 ```
-### select-datasets/identity (2/3)
 
-[services/sadi/core/select-datasets/identity](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/identity and returns the list of datasets that it is given. The example below receives the datasets and returns the same instances.
 
-* **input class**: dcat:Dataset
-* **output class**: dcat:Dataset
+### select-datasets/by-ckan-tag (4/4)
 
-Sample input 1 ([thedTODOqs.ttl](https://githubTODOub-datafaqs.ttl)):
-
-```
-<http://ckTDOOtafaqs> a <http://purl.orTODO
-```
-
-Sample output:
-
-```
-TODO
-```
-
-### select-datasets/by-ckan-group (3/3)
-
-[services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-group and returns the list of datasets in thedatahub.org that are tagged with the given moat:Tag. The first example below receives the datasets with the "lod" tag on ckan.org, this tag is used for datasets that are on their way to being the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)) after they meet certain criteria.
+[services/sadi/core/select-datasets/by-ckan-tag](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-tag.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/by-ckan-tag and returns the list of datasets in thedatahub.org that are tagged with the given moat:Tag. The first example below receives the datasets with the "lod" tag on ckan.org, this tag is used for datasets that are on their way to being the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)) after they meet certain criteria.
 
 * **input class**: moat:Tag
 * **output class**: moat:Tag
