@@ -4,11 +4,11 @@ This listing is ordered from most specific to more holistic validation.
 
 http://validator.linkeddata.org/vapour
 
-### Check an RDF file
+### Check syntax of an RDF file
 
 [W3C RDF Validation Service](http://www.w3.org/RDF/Validator/) checks the syntax of the given text or the text at a given URI.
 
-### Check a thedatahub.org dataset for worthiness in the "lodcloud" group 
+### Check a CKAN/thedatahub.org dataset for lodcloud group worthiness
 
 LOD Cloud validator 
 
