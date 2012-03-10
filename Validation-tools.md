@@ -16,7 +16,7 @@ The [CKAN LOD Validator](http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator
 
 http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation results.
 
-### Mondeca's SPARQL Endpoint Status
+### Check the dataset's SPARQL endpoint with Mondeca
 
 [Status page](http://labs.mondeca.com/sparqlEndpointsStatus/) created from their [SPARQL endpoint](http://labs.mondeca.com/sparqlEndpointsStatus/endpoint/endpoint.html)
 
