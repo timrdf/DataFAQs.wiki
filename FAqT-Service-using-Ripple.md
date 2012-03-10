@@ -17,7 +17,7 @@ https://github.com/timrdf/DataFAQs/issues/72
 
 if you request results in a quads format (e.g. TriG), you'll see the actual cached named graphs
 
-in the Ripple distro:
+in the Ripple distro (from [downloads](https://github.com/joshsh/ripple/downloads)):
 
 cd ripple-demo
 
