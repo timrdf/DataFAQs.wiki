@@ -18,7 +18,7 @@ http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation re
 
 ### Mondeca's SPARQL Endpoint Status
 
-http://labs.mondeca.com/sparqlEndpointsStatus/
+[Status page](http://labs.mondeca.com/sparqlEndpointsStatus/) created from their [SPARQL endpoint](http://labs.mondeca.com/sparqlEndpointsStatus/endpoint/endpoint.html)
 
 ### Others
 
