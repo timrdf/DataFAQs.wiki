@@ -1,21 +1,30 @@
-[W3C RDF Validation Service](http://www.w3.org/RDF/Validator/) checks the syntax of the given text or the text at a given URI.
+This listing is ordered from most specific to more holistic validation.
 
-### Vapour
+### Check a URI with Vapour
 
 http://validator.linkeddata.org/vapour
 
-### LOD Cloud validator 
+### Check an RDF file
+
+[W3C RDF Validation Service](http://www.w3.org/RDF/Validator/) checks the syntax of the given text or the text at a given URI.
+
+### Check a thedatahub.org dataset for worthiness in the "lodcloud" group 
+
+LOD Cloud validator 
 
 The [CKAN LOD Validator](http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/validate.php) checks that the description of your data set is complete. 
 
 http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation results.
+
+### Mondeca's SPARQL Endpoint Status
+
+http://labs.mondeca.com/sparqlEndpointsStatus/
 
 ### Others
 
 * http://linkeddata.informatik.hu-berlin.de/uridbg/
 * https://github.com/cgueret/LinkedData-QA
 * https://github.com/cgueret/CKAN-network-builder
-* http://labs.mondeca.com/sparqlEndpointsStatus/
 * http://ckan.org/2012/01/09/qa-on-thedatahub/
 * <http://ideas.okfn.org/ideas/375/opendata-validation-service> "The project aims at providing a web app to check for "Openness" of data catalogs and individual entries..." openness" as a dimension of quality...
 * http://aksw.org/projects/LODStats, http://stats.lod2.eu, http://stats.lod2.eu/rdfdoc/?errors=1, http://stats.lod2.eu/stats (see doc/email)
