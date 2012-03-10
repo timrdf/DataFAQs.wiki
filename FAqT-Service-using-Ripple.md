@@ -17,6 +17,14 @@ https://github.com/timrdf/DataFAQs/issues/72
 
 if you request results in a quads format (e.g. TriG), you'll see the actual cached named graphs
 
+in the Ripple distro:
+
+cd ripple-demo
+
+./ripple.sh
+
+and https://github.com/joshsh/ripple/wiki
+
 ### What's next
 
 * Configure a [[FAqT Brick]] to invoke your new Ripple FAqT Service.
