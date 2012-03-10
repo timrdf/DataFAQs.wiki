@@ -11,6 +11,12 @@ Figuring out how to use Ripple to implement a FAqT Service.
 
 https://github.com/timrdf/DataFAQs/issues/72
 
+```
+ rc.removeStatements(null, null, null, null)
+```
+
+if you request results in a quads format (e.g. TriG), you'll see the actual cached named graphs
+
 ### What's next
 
 * Configure a [[FAqT Brick]] to invoke your new Ripple FAqT Service.
