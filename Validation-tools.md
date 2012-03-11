@@ -22,7 +22,7 @@ http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation re
 
 ### SPARQL query about CKAN/thedatahub.org datasets
 
-[query](http://semantic.ckan.net/snorql/?query=SELECT+DISTINCT+%3Fsource+%3Fsource_size+%3Ftarget+%3Ftarget_size+%3Fedge_thickness+%0D%0AWHERE+{%0D%0A++%3Fsource+%0D%0A+++++void%3Asubset+%3Flinkset%0D%0A++.%0D%0A++%3Flinkset%0D%0A+++++a+void%3ALinkset%3B%0D%0A+++++void%3Atarget+%3Fsource%3B%0D%0A+++++void%3Atarget+%3Ftarget%0D%0A++.%0D%0A++optional{%3Flinkset+void%3Atriples+%3Fedge_thickness}%0D%0A++optional{%3Fsource++void%3Atriples+%3Fsource_size}%0D%0A++optional{%3Ftarget++void%3Atriples+%3Ftarget_size}%0D%0A++filter%28%3Fsource+!%3D+%3Ftarget%29%0D%0A}%0D%0ALIMIT+10) http://semantic.ckan.net/snorql/
+http://semantic.ckan.net/snorql/
 
 ```
 SELECT DISTINCT * WHERE {
@@ -33,7 +33,7 @@ LIMIT 10
 
 ### Get the LODCloud source data
 
-http://semantic.ckan.net/snorql/
+[query](http://semantic.ckan.net/snorql/?query=SELECT+DISTINCT+%3Fsource+%3Fsource_size+%3Ftarget+%3Ftarget_size+%3Fedge_thickness+%0D%0AWHERE+{%0D%0A++%3Fsource+%0D%0A+++++void%3Asubset+%3Flinkset%0D%0A++.%0D%0A++%3Flinkset%0D%0A+++++a+void%3ALinkset%3B%0D%0A+++++void%3Atarget+%3Fsource%3B%0D%0A+++++void%3Atarget+%3Ftarget%0D%0A++.%0D%0A++optional{%3Flinkset+void%3Atriples+%3Fedge_thickness}%0D%0A++optional{%3Fsource++void%3Atriples+%3Fsource_size}%0D%0A++optional{%3Ftarget++void%3Atriples+%3Ftarget_size}%0D%0A++filter%28%3Fsource+!%3D+%3Ftarget%29%0D%0A}%0D%0ALIMIT+10) http://semantic.ckan.net/snorql/
 
 ```
 SELECT DISTINCT ?source ?source_size ?target ?target_size ?edge_thickness 
