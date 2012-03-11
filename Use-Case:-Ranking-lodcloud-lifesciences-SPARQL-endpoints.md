@@ -61,3 +61,7 @@ service <http://semantic.ckan.net/sparql> {
 }
 }
 ```
+
+Select just one (by identity): https://raw.github.com/timrdf/DataFAQs/master/services/sadi/faqt/access/lena-example-materials/sample-inputs/chebi-endpoint.ttl
+
+Select everything in lifesciences (by tag): https://raw.github.com/timrdf/DataFAQs/master/services/sadi/core/select-datasets/by-ckan-tag-materials/sample-inputs/ckan-lifesciences.ttl
