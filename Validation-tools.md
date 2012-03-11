@@ -20,13 +20,36 @@ http://www4.wiwiss.fu-berlin.de/lodcloud/ckan/validator/ shows the validation re
 
 [Status page](http://labs.mondeca.com/sparqlEndpointsStatus/) created from their [SPARQL endpoint](http://labs.mondeca.com/sparqlEndpointsStatus/endpoint/endpoint.html)
 
-### Get RDF descriptions of CKAN/thedatahub.org
+### SPARQL query about CKAN/thedatahub.org datasets
 
 http://semantic.ckan.net/snorql/
 
 ```
 SELECT DISTINCT * WHERE {
   ?s a dcat:Dataset; dc:isPartOf <http://ckan.net/group/datafaqs> .
+}
+LIMIT 10
+```
+
+### Get the LODCloud source data
+
+http://semantic.ckan.net/snorql/
+
+```
+SELECT DISTINCT ?source ?source_size ?target ?target_size ?edge_thickness 
+WHERE {
+  ?source 
+     void:subset ?linkset
+  .
+  ?linkset
+     a void:Linkset;
+     void:target ?source;
+     void:target ?target
+  .
+  filter(?source != ?target)
+  optional{?linkset void:triples ?edge_thickness}
+  optional{?source  void:triples ?source_size}
+  optional{?target  void:triples ?target_size}
 }
 LIMIT 10
 ```
