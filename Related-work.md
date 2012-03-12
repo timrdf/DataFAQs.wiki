@@ -42,6 +42,8 @@ Linked Open Vocabularies http://labs.mondeca.com/dataset/lov/details/vocabulary_
 
 http://ckan.org/2012/01/09/qa-on-thedatahub/
 
+http://lod2.eu/Project/WIQA.html
+
 ### Conferences and Workshops 
 
 1st International Workshop on Learning Analytics and Linked Data (#LALD2012) in conjunction with the 2nd Conference on Learning Analytics and Knowledge (LAK’12)
