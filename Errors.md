@@ -1,7 +1,7 @@
 ### What's first
 
 * [[Getting started]]
-* Many errors occur if you do not have the appropriate dependencies. The script [bin/install-datafaqs-dependencies.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/install-datafaqs-dependencies.sh) can be used to install many dependencies. The script can be run anywhere.
+* If you don't have the appropriate dependencies, you'll get a lot of errors. Use [bin/install-datafaqs-dependencies.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/install-datafaqs-dependencies.sh) to install many of the dependencies. The script can be run from anywhere.
 
 ### What we'll cover
 
