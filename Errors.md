@@ -10,7 +10,7 @@ We'll show typical error messages that we've seen and tell you how to remedy the
 
 ### Install DataFAQs' dependencies
 
-Many errors occur if you do not have the appropriate dependencies. The script [bin/install-datafaqs-dependencies.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/install-datafaqs-dependencies.sh) can be used to install many dependencies.
+Many errors occur if you do not have the appropriate dependencies. The script [bin/install-datafaqs-dependencies.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/install-datafaqs-dependencies.sh) can be used to install many dependencies. The script can be run anywhere.
 
 ### Hashing modules are deprecated
 
