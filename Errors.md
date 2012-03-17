@@ -33,6 +33,12 @@ Traceback (most recent call last):
 ImportError: No module named rdflib
 ```
 
+```
+sudo easy_install -U rdflib==3.2.0
+```
+
+(the older way:)
+
 http://www.rdflib.net/2.4.0/ and http://code.google.com/p/rdflib/
 
 ```
