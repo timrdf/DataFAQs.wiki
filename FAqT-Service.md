@@ -21,7 +21,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * s/TEMPLATE-CLASS-NAME/ with a name for the python class
     * s/TEMPLATE-NAME/ with a name for the service (will become part of its external URI)
     * s/dev_port = 9106/ with a port reserved from below (add a new entry)
-    * s/result.protegedc_creator    = 'lebot@rpi.edu'/ with your email address
+    * s/result.protegedc_creator    = ''/ with your email address
     * provide a description in the attribute `serviceDescriptionText`
     * provide a comment in the attribute `comment`
 * 3) implement it
