@@ -82,6 +82,8 @@ easy_install surf
 surf.plugin.manager.PluginNotFoundException: The <sparql_protocol> READER plugin was not found
 ```
 
+Not sure how to fix this, http://packages.python.org/SuRF/install.html should help (but we're already installing these).
+
 ### SADI is not installed
 
 ```
