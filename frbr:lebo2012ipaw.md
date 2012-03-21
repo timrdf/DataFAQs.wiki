@@ -1,4 +1,4 @@
-This page provide supplemental material for our IPAW 2012 paper, "Resolving Incongruent Granularity in Open Provenance Environments". If you'd like to know something that isn't here, contact http://tw.rpi.edu/instances/TimLebo
+This page provides supplemental material for our IPAW 2012 paper, "Resolving Incongruent Granularity in Open Provenance Environments". If you'd like to know something that isn't here, contact http://tw.rpi.edu/instances/TimLebo
 
 ### Tools mentioned in Section 3
 
