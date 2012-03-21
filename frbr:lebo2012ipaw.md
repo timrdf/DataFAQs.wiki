@@ -15,7 +15,7 @@ The following URLs were abbreviated for space considerations:
 
 * e.g. http://logd.tw.rpi.edu/source/mta-info/dataset/station-table/version/2010-Dec-20 (a dataset's URI)
 * e.g. http://logd.tw.rpi.edu/source/mta-info/dataset/station-table/version/2010-Dec-20/station_2 (a data element URI - responds to RDF conneg) 
-* e.g. http://logd.tw.rpi.edu/source/mta-info/dataset/station-table/vocab/ (namespace for the dataset's vocabulary)
+* e.g. http://logd.tw.rpi.edu/source/mta-info/dataset/station-table/vocab/ (namespace for the dataset's vocabulary - classes and predicates)
 
 ### Tools and Service mentioned in Section 5
 
