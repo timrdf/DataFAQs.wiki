@@ -9,7 +9,9 @@ Many of the links on this page refer to materials in https://github.com/timrdf/c
 * conversions: csv2rdf4lod asserts provenance during conversion. It knows where the inputs and outputs will be stored on the web and describes them.
 * publishings: pvload.sh uses pcurl.sh to retrieve an RDF file at a URL, loads it into the given named graph, and inserts provenance about the URL retrieval and graph load into the same named graph. files are placed into htdocs to suit the locations asserted by the converter. Discussed at [Named graphs that know where they came from](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Named-graphs-that-know-where-they-came-from).
 
-## Service mentioned in Section 5
+### Tools and Service mentioned in Section 5
 
 * [named-graph-derivation.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/provenance/named-graph-derivation.rpy) implements the SADI service that provides the PROV-O abstraction of the granular PML captured by csv2rdf4lod.
 * https://github.com/alangrafu/lodspeakr/wiki was used to create [views](http://aquarius.tw.rpi.edu/prov-wg-dev/provenance/http/logd.tw.rpi.edu/source/lebot/dataset/golfers/version/2012-Mar-17) of the main provenance for each stage of conversion.
+* A [SADI hello world](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework) as a client
+* [Making a SADI service](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework)
