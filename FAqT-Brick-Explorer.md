@@ -363,7 +363,9 @@ where {
 } order by ?subset ?s ?g
 ```
 
+### use
 
+* http://square.github.com/crossfilter/
 
 ### What's next
 
