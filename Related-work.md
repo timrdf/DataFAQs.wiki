@@ -18,6 +18,8 @@ Bernard Vatant's [discussion](http://blog.hubjects.com/2012/02/is-your-linked-da
 
 [Survey of ontology libraries](http://www.websemanticsjournal.org/index.php/ps/article/view/217) by Natasha Noy.
 
+Aidan Hogan, Jürgen Umbrich, Andreas Harth, Richard Cyganiak, Axel Polleres, Stefan Decker "An empirical survey of Linked Data conformance" Journal of Web Semantics 2012 (to appear). http://sw.deri.org/~aidanh/docs/ldstudy12.pdf http://www.sciencedirect.com/science/article/pii/S1570826812000352?v=s5
+
 ### Tools
 
 
