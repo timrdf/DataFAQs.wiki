@@ -48,6 +48,8 @@ http://lod2.eu/Project/WIQA.html
 
 ### Conferences and Workshops 
 
+18th International Conference on Knowledge Engineering and Knowledge Management (EKAW 2012) National University of Ireland Galway Quadrangle October 8-12, 2012. http://ekaw2012.ekaw.org
+
 1st International Workshop on Learning Analytics and Linked Data (#LALD2012) in conjunction with the 2nd Conference on Learning Analytics and Knowledge (LAK’12)
 
 * Workshop website: http://lald.linkededucation.org/
