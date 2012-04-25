@@ -3,7 +3,7 @@ Tim Lebo
 
 ### Slides
 
-* [pdf](https://github.com/timrdf/DataFAQs/raw/master/doc/presentations/2012.04.25_lebo-datafaqs-issues.ppt.pdf)
+* [pdf (7MB)](https://github.com/timrdf/DataFAQs/raw/master/doc/presentations/2012.04.25_lebo-datafaqs-issues.ppt.pdf)
 
 ### Title
 
