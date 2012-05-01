@@ -48,6 +48,12 @@ http://lod2.eu/Project/WIQA.html
 
 http://swse.deri.org/RDFAlerts/ (Aidan Hogan) superseded by http://inspector.sindice.com/
 
+https://github.com/cygri/make-void died in 2010; it is limited to files that fit in memory.
+
+[RDFStats](http://dl.acm.org/citation.cfm?id=1674635.1674691) http://rdfstats.sourceforge.net/ died in 2012
+
+
+
 ### Conferences and Workshops 
 
 18th International Conference on Knowledge Engineering and Knowledge Management (EKAW 2012) National University of Ireland Galway Quadrangle October 8-12, 2012. http://ekaw2012.ekaw.org
