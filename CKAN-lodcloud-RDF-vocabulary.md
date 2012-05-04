@@ -21,4 +21,12 @@ https://bitbucket.org/ww/ckanrdf/overview
 
 From URI: <http://purl.org/twc/arrayexpress/E-AFMX-1> use thedatahub local identifier `arrayexpress-e-afmx-1`, which gets a URI: <http://thedatahub.org/en/dataset/arrayexpress-e-afmx-1>
 
+Step 1: add to a group
+
+POST [this](https://github.com/timrdf/DataFAQs/commit/34f8703f77eccd5a68f6fccae1d4a0b5ef8e5305) to http://sparql.tw.rpi.edu/services/datafaqs/ckan/add-metadata:
+
+```
+d
+```
+
 ### What's next
