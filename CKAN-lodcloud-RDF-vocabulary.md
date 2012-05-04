@@ -19,6 +19,6 @@ https://bitbucket.org/ww/ckanrdf/overview
 
 ### Adding all descriptions to ArrayExpress experiment E-AFMX-1 "from scratch"
 
-From URI: <http://purl.org/twc/arrayexpress/E-AFMX-1> use thedatahub local identifier: `arrayexpress-e-afmx-1`, which gets a URI: <http://thedatahub.org/en/dataset/arrayexpress-e-afmx-1>
+From URI: <http://purl.org/twc/arrayexpress/E-AFMX-1> use thedatahub local identifier `arrayexpress-e-afmx-1`, which gets a URI: <http://thedatahub.org/en/dataset/arrayexpress-e-afmx-1>
 
 ### What's next
