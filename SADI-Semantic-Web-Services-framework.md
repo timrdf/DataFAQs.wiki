@@ -344,6 +344,40 @@ Resolved:
 * <http://www.w3.org/mid/08AE3015BD5DF149951910A5E851F010B7B918@MAIL-02.io-informatics.com>
 * http://www.w3.org/mid/EFA3516724DFF7419395367D7ADCE633286B3424FF@DCPWVMBXC1VS2.mdanderson.edu
 
+### Debugging in the interpreter
+
+```
+bash-3.2$ python
+Python 2.7.1 (r271:86832, Jun 16 2011, 16:59:05) 
+[GCC 4.2.1 (Based on Apple Inc. build 5658) (LLVM build 2335.15.00)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from surf import *
+>>> store = Store(reader="rdflib", writer="rdflib", rdflib_store="IOMemory")
+>>> session = Session(store)
+>>> store.reader.graph.parse(open('arrayexpress-e-afmx-1.ttl'),format='n3')
+<Graph identifier=_5ed9652e-1b37-4793-8b4a-f61edb081bb6 (<class 'rdflib.graph.Graph'>)>
+>>> query='''prefix void:     <http://rdfs.org/ns/void#>
+... prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+... prefix dcterms:  <http://purl.org/dc/terms/>
+... select distinct ?group
+... where { 
+...    <http://thedatahub.org/en/dataset/arrayexpress-e-afmx-1> 
+...       a datafaqs:CKANDataset; 
+...       dcterms:isPartOf ?group .
+...    ?group a datafaqs:CKANGroup .
+... }
+... '''
+>>> results = store.execute_sparql(query)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "/Library/Python/2.7/site-packages/SuRF-1.1.4_r352-py2.7.egg/surf/store.py", line 200, in execute_sparql
+    return self.reader.execute_sparql(sparql_query, format = format)
+  File "/Library/Python/2.7/site-packages/surf.rdflib-1.0.0_r338-py2.7.egg/surf_rdflib/reader.py", line 87, in execute_sparql
+  File "/System/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/json/__init__.py", line 326, in loads
+  File "/System/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/json/decoder.py", line 360, in decode
+TypeError: expected string or buffer
+```
+
 ### What's next?
 
 If you're planning to just use existing evaluation services:
