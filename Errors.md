@@ -94,6 +94,24 @@ sudo easy_install -U surf.rdflib
 
 http://packages.python.org/SuRF/install.html
 
+### SuRF's allegro_franz is not installed
+
+```
+  File "surf-ag.rpy", line 9, in <module>
+    repository = 'datafaqs')
+  File "/Library/Python/2.7/site-packages/SuRF-1.1.4_r352-py2.7.egg/surf/store.py", line 85, in __init__
+    raise PluginNotFoundException('The <%s> READER plugin was not found' % (reader))
+surf.plugin.manager.PluginNotFoundException: The <allegro_franz> READER plugin was not found
+```
+
+From http://packages.python.org/SuRF/install.html#installing-surf-plugins:
+
+```
+easy_install -U surf.allegro_franz
+```
+
+
+
 ### SADI is not installed
 
 ```
