@@ -68,6 +68,8 @@ Although "tagging" some CKAN datasets also groups them, creating a CKAN group is
 * Go to http://thedatahub.org/group
 * Click [Create Group](http://thedatahub.org/group/new)
 
+Note that when you create a CKAN group, you must go into the administration settings to permit others to modify it. Groups are not "public edit" by default like dataset listings are.
+
 ### Characteristics of datasets on CKAN
 
 * Metadata
