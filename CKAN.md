@@ -59,6 +59,15 @@ When providing a *Link to URL*, the following metadata is requested:
 
 The same metadata is requested when submitting a *Link to API*; though, most fields do not suit.
 
+### Group your CKAN dataset?
+
+If you have a handful of similar datasets, it is a good idea to create a "CKAN group" for them. For example, the [lodcloud]() CKAN group contains all datasets worth of being in the LOD Diagram.
+
+Although "tagging" some CKAN datasets also groups them, creating a CKAN group is a little heavier weight. Each group gets its own page that lists its members.
+
+* Go to http://thedatahub.org/group
+* Click [Create Group](http://thedatahub.org/group/new)
+
 ### Characteristics of datasets on CKAN
 
 * Metadata
