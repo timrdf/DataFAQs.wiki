@@ -129,6 +129,8 @@ Traceback (most recent call last):
 ImportError: No module named franz.openrdf.model.value
 ```
 
+* http://packages.python.org/SuRF/plugins/allegro_franz.html
+* http://packages.python.org/SuRF/install.html#installing-surf-plugins
 * http://www.franz.com/agraph/support/
 * http://www.deri.ie/about/team/member/cosmin_basca/ -> http://www.ifi.uzh.ch/ddis/people/basca.html
 
