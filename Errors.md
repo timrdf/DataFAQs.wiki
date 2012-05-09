@@ -110,6 +110,28 @@ From http://packages.python.org/SuRF/install.html#installing-surf-plugins:
 easy_install -U surf.allegro_franz
 ```
 
+### AllegroGraph's API is not installed
+
+```
+Traceback (most recent call last):
+  File "surf-ag.rpy", line 9, in <module>
+    repository = 'datafaqs')
+  File "/Library/Python/2.7/site-packages/SuRF-1.1.4_r352-py2.7.egg/surf/store.py", line 72, in __init__
+    load_plugins()
+  File "/Library/Python/2.7/site-packages/SuRF-1.1.4_r352-py2.7.egg/surf/plugin/manager.py", line 72, in load_plugins
+    __init_plugins(__readers__, __ENTRYPOINT_READER__)
+  File "/Library/Python/2.7/site-packages/SuRF-1.1.4_r352-py2.7.egg/surf/plugin/manager.py", line 60, in __init_plugins
+    plugin_class = entrypoint.load()
+  File "/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/pkg_resources.py", line 1954, in load
+    entry = __import__(self.module_name, globals(),globals(), ['__name__'])
+  File "/Library/Python/2.7/site-packages/surf.allegro_franz-0.2.2_r348-py2.7.egg/allegro_franz/reader.py", line 39, in <module>
+  File "/Library/Python/2.7/site-packages/surf.allegro_franz-0.2.2_r348-py2.7.egg/allegro_franz/util.py", line 38, in <module>
+ImportError: No module named franz.openrdf.model.value
+```
+
+* http://www.franz.com/agraph/support/
+* http://www.deri.ie/about/team/member/cosmin_basca/ -> http://www.ifi.uzh.ch/ddis/people/basca.html
+
 
 
 ### SADI is not installed
