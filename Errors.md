@@ -134,7 +134,9 @@ ImportError: No module named franz.openrdf.model.value
 * http://www.franz.com/agraph/support/
 * http://www.deri.ie/about/team/member/cosmin_basca/ -> http://www.ifi.uzh.ch/ddis/people/basca.html
 
+http://www.franz.com/downloads/clp/ag_survey
 
+agraph-4.6-client-python.tar.gz -> agraph-4.6-client-python/ (and move to /Library/Python/2.7/site-packages/)
 
 ### SADI is not installed
 
