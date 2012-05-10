@@ -96,6 +96,13 @@ http://packages.python.org/SuRF/install.html
 
 ### SuRF's allegro_franz is not installed
 
+Since allegrograph is so hard to install, and partial installs break any python invocations, 
+
+```
+rm -rf /Library/Python/2.7/site-packages/surf.allegro_franz-0.2.2_r348-py2.7.egg /Library/Python/2.7/site-packages/franz
+```
+
+
 ```
   File "surf-ag.rpy", line 9, in <module>
     repository = 'datafaqs')
