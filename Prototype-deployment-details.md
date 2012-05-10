@@ -78,10 +78,16 @@ Create an epoch (see [[FAqT Brick]]):
 * `ln -s /opt/DataFAQs/doc/examples/default/faqt-brick/epoch.ttl`
 * `/opt/DataFAQs/bin/df-epoch.sh`
 
+(If you hit: "/opt/DataFAQs/bin/df-load-triple-store.sh: line 97: /var/log/datafaqs//df-load-triple-store.sh/log.txt: Permission denied", sudo mkdir -p  /var/log/datafaqs//df-load-triple-store.sh)
+
 Link the [[FAqT Brick]] to the web:
 
 * `sudo ln -s /srv/DataFAQs/default/faqt-brick /var/www/datafaqs/dump`
 * Browse around http://sparql.tw.rpi.edu/datafaqs/dump/__PIVOT_epoch
+
+If you want to start fresh and rerun an epoch:
+
+* rm -rf __PIVOT_epoch/<today's date>; df-purge-orphaned-epochs.sh -w
 
 If tdb didn't load during epoch creation, load the triple store:
 
