@@ -161,6 +161,9 @@ Traceback (most recent call last):
 ImportError: No module named cjson
 ```
 
+* http://www.franz.com/agraph/support/documentation/current/server-installation.html#header3-111
+
+`sudo apt-get install python-cjson python-pycurl`
 
 ### SADI is not installed
 
