@@ -139,7 +139,7 @@ ImportError: No module named franz.openrdf.model.value
     * uncompress agraph-fse-3.3-macosx86-64.64.tar.gz
     * sudo mv agraph-fse-3.3/python/franz /Library/Python/2.7/site-packages/
 
-### cjson not installed 
+### cjson not installed  (AG dependency)
 
 ```
 Traceback (most recent call last):
@@ -163,7 +163,12 @@ ImportError: No module named cjson
 
 * http://www.franz.com/agraph/support/documentation/current/server-installation.html#header3-111
 
-`sudo apt-get install python-cjson python-pycurl`
+`sudo apt-get install python-cjson python-pycurl` (did not work)
+
+### pycurl is not installed (AG dependency)
+
+* http://www.franz.com/agraph/support/documentation/v3/server-installation.html#python
+* http://pycurl.sourceforge.net/ -> http://pycurl.sourceforge.net/download/pycurl-7.19.0.tar.gz
 
 ### SADI is not installed
 
