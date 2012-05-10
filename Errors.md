@@ -162,8 +162,7 @@ ImportError: No module named cjson
 ```
 
 * http://www.franz.com/agraph/support/documentation/current/server-installation.html#header3-111
-
-`sudo apt-get install python-cjson python-pycurl` (did not work)
+* cd agraph-4.6-client-python/src2; export PYTHONPATH=`pwd`
 
 ### pycurl is not installed (AG dependency)
 
