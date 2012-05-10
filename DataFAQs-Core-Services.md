@@ -88,9 +88,9 @@ where {
 ...
 ```
 
-## select-datasets (4)
+## select-datasets (5)
 
-### select-datasets/identity (1/4)
+### select-datasets/identity (1/5)
 
 [services/sadi/core/select-datasets/identity](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity.rpy) is deployed at http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets/identity and returns the list of datasets that it is given. The example below receives the datasets and returns the same instances.
 
@@ -112,9 +112,9 @@ TODO
 The void:Datasets to evaluate are provided by a *select-datasets* service.
 
 
-### select-datasets/via-sparql-query (2/4)
+### select-datasets/via-sparql-query (2/5)
 
-### select-datasets/by-ckan-group (3/4)
+### select-datasets/by-ckan-group (3/5)
 
 Sample input 1 ([thedatahub-datafaqs.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group-materials/sample-inputs/thedatahub-datafaqs.ttl)):
 
@@ -172,7 +172,7 @@ Sample output 2:
 ```
 
 
-### select-datasets/by-ckan-tag (4/4)
+### select-datasets/by-ckan-tag (4/5)
 
 Sample input 1 ([ckan-lod.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-tag-materials/sample-inputs/ckan-lod.ttl)):
 
@@ -227,6 +227,10 @@ curl
   -H "Content-type: text/turtle" 
   -d ' @prefix moat: <http://moat-project.org/ns#> . <http://ckan.net/tag/lifesciences> moat:name "lifesciences" ; a moat:Tag .' http://sparql.tw.rpi.edu/services/datafaqs/core/select-datasets
 ```
+
+### select-faqts/towards/by-ckan-tag (5/5)
+
+TODO
 
 ## augment-datasets (1)
 
