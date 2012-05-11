@@ -5,6 +5,7 @@ Registered on pypi at http://pypi.python.org/pypi/faqt (used `python setup.py re
 ### Installing faqt.python
 
 ```
-sudo easy_install https://github.com/timrdf/DataFAQs/raw/98db26eb69c5cd2770b082cd580b1c0c72e5c082/packages/faqt.python/dist/faqt-0.0.1-py2.7.egg```
+sudo easy_install https://github.com/timrdf/DataFAQs/raw/98db26eb69c5cd2770b082cd580b1c0c72e5c082/packages/faqt.python/dist/faqt-0.0.1-py2.7.egg
+```
 
 Will install at `/Library/Python/2.7/site-packages/faqt-0.0.1-py2.7.egg`
