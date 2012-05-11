@@ -53,6 +53,7 @@ https://github.com/cygri/make-void died in 2010; it is limited to files that fit
 [RDFStats](http://dl.acm.org/citation.cfm?id=1674635.1674691) http://rdfstats.sourceforge.net/ died in 2012
 
 
+http://cs.univie.ac.at/research/research-groups/multimedia-information-systems/publikation/infpub/2910/
 
 ### Conferences and Workshops 
 
