@@ -81,9 +81,9 @@ curl -H "Content-Type: text/turtle" -d @myPa.ttl http://sparql.tw.rpi.edu/servic
 **Step 5:** Restart twisted
 
 ```
-$ sudo kill -9 `cat /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/twistd.pid`
+$ sudo kill -9 `sudo cat /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/twistd.pid`
 $ cd /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/
-$ twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
+$ sudo twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
 ```
 
 ### Deployed services
