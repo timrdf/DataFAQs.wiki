@@ -82,6 +82,7 @@ Take this route:
 * [[Installing DataFAQs]]
 * [[DATAFAQS environment variables]]
 * [[Prototype deployment details]]
+* [[Python notes]]
 
 ### I want some background
 
