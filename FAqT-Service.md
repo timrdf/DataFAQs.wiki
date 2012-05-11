@@ -262,6 +262,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9120 faqt/provenance/named-graph-derivation.rpy
 * 9121 core/select-faqts/towards/ckan-tag.rpy
 * 9122 references-instance-hub.rpy
+* 9223 datascape/size.rpy
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
