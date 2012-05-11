@@ -83,6 +83,7 @@ curl -H "Content-Type: text/turtle" -d @myPa.ttl http://sparql.tw.rpi.edu/servic
 ```
 sudo kill -9 `sudo cat /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/twistd.pid`
 cd /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/
+export X_CKAN_API_Key=
 sudo twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
 ```
 
