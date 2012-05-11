@@ -28,7 +28,7 @@ The following technologies are stacked together to create your sadi.py service:
 The following command will add Jim McCusker's sadi.py into your Python installation (but make sure you reference the latest egg, listed [here](http://code.google.com/p/sadi/downloads/list)):
 
 ```
-sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.4-py2.6.egg
+sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.5-py2.6.egg
 ```
 
 If you want to build sadi.py yourself, use:
