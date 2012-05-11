@@ -7,6 +7,8 @@
 
 This page organizes nuggets of Python practical details, to help this "java/matlab/xslt/bash"er.
 
+We want to offer an `easy_install` option for anybody that wants to implement a [[FAqT Service]]. This will center around a `faqt.py` that imports sadi and provide some default behavior (i.e., provides PROV descriptions of its service description).
+
 ### Let's get to it
 
 #### Inheritance
