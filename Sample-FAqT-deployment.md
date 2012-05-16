@@ -15,6 +15,8 @@ When [developing an example](SADI Semantic Web Services framework) [[FAqT Servic
 
 As an example, we'll show how we deployed [services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy) on one of [TWC](http://tw.rpi.edu/)'s machines, http://sparql.tw.rpi.edu.
 
+(note, `mod_python` is now the preferred way to deploy FAqT Services; see the section below)
+
 **Step 1**: First, we'll get DataFAQs' source code, putting it in `/opt`:
 
 ```
