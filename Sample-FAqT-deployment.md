@@ -99,6 +99,21 @@ python --version
 sudo easy_install sadi-0.1.5-py2.7.egg
 ```
 
+**Step 2**: Install mod_python:
+
+```
+sudo apt-get install libapache2-mod-python
+sudo a2enmod python
+```
+
+Add: `/opt/DataFAQs/services/sadi/.htaccess` to include:
+
+```
+SetHandler mod_python
+PythonHandler sadi
+SetEnv X_CKAN_API_Key 9a....
+```
+Your X_CKAN_API_Key comes from your user home page, e.g. http://thedatahub.org/user/timrdf
 
 ### Deployed services
 
