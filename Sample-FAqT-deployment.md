@@ -123,6 +123,23 @@ sudo cd /var/www/services
 sudo ln -s /opt/DataFAQs/services/sadi .
 ```
 
+**Step 4**: Make sure /var/www has FollowSymLinks and AllowOverride All
+
+```
+sudo vi /etc/apache2/sites-enabled/000-default
+```
+
+```
+   <Directory /var/www/>
+      Options Indexes FollowSymLinks MultiViews
+      AllowOverride All
+```
+
+**Step 5**: Restart apache:
+
+```
+sudo service apache2 restart
+```
 
 
 ### Deployed services
