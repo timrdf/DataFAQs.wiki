@@ -113,7 +113,7 @@ SetHandler mod_python
 PythonHandler sadi
 SetEnv X_CKAN_API_Key 9a....
 ```
-Your X_CKAN_API_Key comes from your user home page, e.g. http://thedatahub.org/user/timrdf
+Your `X_CKAN_API_Key` comes from your user home page, e.g. http://thedatahub.org/user/timrdf
 
 ### Deployed services
 
