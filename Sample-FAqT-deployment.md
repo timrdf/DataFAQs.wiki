@@ -15,7 +15,7 @@ When [developing an example](SADI Semantic Web Services framework) [[FAqT Servic
 
 As an example, we'll show how we deployed [services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy) on one of [TWC](http://tw.rpi.edu/)'s machines, http://sparql.tw.rpi.edu.
 
-(note, `mod_python` is now the preferred way to deploy FAqT Services; see the section below)
+(note, `mod_python` is now the preferred way to deploy FAqT Services instead of twistd; see the section below)
 
 **Step 1**: First, we'll get DataFAQs' source code, putting it in `/opt`:
 
@@ -88,6 +88,17 @@ sudo kill -9 `sudo cat /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/twist
 cd /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/
 sudo twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
 ```
+
+### Deploying FAqT services with mod_python and sadi.py
+
+**Step 1**: Install sadi.py
+
+```
+cd /opt/DataFAQs/lib/sadi.python
+python --version
+sudo easy_install sadi-0.1.5-py2.7.egg
+```
+
 
 ### Deployed services
 
