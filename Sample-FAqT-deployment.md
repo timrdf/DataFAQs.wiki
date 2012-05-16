@@ -153,6 +153,8 @@ sudo service apache2 restart
 
 `DATAFAQS_BASE_URI``/services/sadi/faqt/sparql-service-description/named-graphs`
 
+such as
+
 http://aquarius.tw.rpi.edu/projects/semtech2012/services/sadi/faqt/sparql-service-description/named-graphs
 
 or
