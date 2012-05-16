@@ -45,7 +45,7 @@ This is needed when creating a slice of the [[FAqT Brick]].
 
 For example:
 
-When the DataFAQs node will be at <http://aquarius.tw.rpi.edu/projects/datafaqs/>:
+When the DataFAQs node will be at <http://aquarius.tw.rpi.edu/projects/datafaqs/>, use:
 
 ```
 export DATAFAQS_BASE_URI=http://aquarius.tw.rpi.edu/projects
