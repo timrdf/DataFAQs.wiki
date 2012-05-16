@@ -4,6 +4,8 @@
 
 ### What we'll cover
 
+We'll discuss each shell environment variable, how it is used, and how it should be set to affect changes in how DataFAQs is deployed or behaves.
+
 ### Let's get to it
 
 The `df-` scripts used to manage the [[FAqT Brick]] are guided by shell environment variables. This page lists the variables that can influence `df-` scripts. [df-vars.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-vars.sh) will show you all variables that can affect the operations, along with their current values and their defaults if not set.
