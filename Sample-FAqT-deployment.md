@@ -115,6 +115,16 @@ SetEnv X_CKAN_API_Key 9a....
 ```
 Your `X_CKAN_API_Key` comes from your user home page, e.g. http://thedatahub.org/user/timrdf
 
+**Step 3**: Tie FAqT Service implementations into /var/www
+
+```
+sudo mkdir /var/www/services
+sudo cd /var/www/services
+sudo ln -s /opt/DataFAQs/services/sadi .
+```
+
+
+
 ### Deployed services
 
 * http://sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples
