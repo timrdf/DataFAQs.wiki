@@ -98,3 +98,4 @@ This is not implemented.
 
 * [[Installing DataFAQs]]
 * [[Prototype deployment details]]
+* [[Sample FAqT deployment]]
