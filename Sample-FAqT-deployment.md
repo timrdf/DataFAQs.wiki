@@ -149,7 +149,13 @@ sudo vi /etc/apache2/sites-enabled/000-default
 ```
 sudo service apache2 restart
 ```
+**Step 7**: Try it out!
 
+http://aquarius.tw.rpi.edu/projects/semtech2012/services/sadi/faqt/sparql-service-description/named-graphs
+
+or
+
+http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/sparql-service-description/named-graphs
 
 ### Deployed services
 
