@@ -91,7 +91,7 @@ sudo twistd -y /twc-lobd/twc-lobd-read-only/twc-lobd/services/conf/lobd.tac
 
 ### Deploying FAqT services with mod_python and sadi.py
 
-**Step 1**: Install sadi.py (DataFAQs keeps a compiled-from-source of sadi.py that might be ahead of their releases)
+**Step 1**: Install sadi.py (DataFAQs keeps a [compiled-from-source](SADI Semantic Web Services framework) of [sadi.py](http://code.google.com/p/sadi/source/browse/trunk/python/sadi.python/?r=1792#sadi.python) that might be ahead of their releases)
 
 ```
 cd /opt/DataFAQs/lib/sadi.python
