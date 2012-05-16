@@ -99,7 +99,13 @@ python --version
 sudo easy_install sadi-0.1.5-py2.7.egg
 ```
 
-**Step 2**: Install mod_python:
+**Step 2**: Install CKAN's api client
+
+```
+sudo easy_install http://pypi.python.org/packages/source/c/ckanclient/ckanclient-0.9.tar.gz#md5=cb6d09eb2e60a01bce60c82c6c3a0c85
+```
+
+**Step 3**: Install mod_python:
 
 ```
 sudo apt-get install libapache2-mod-python
@@ -115,7 +121,7 @@ SetEnv X_CKAN_API_Key 9a....
 ```
 Your `X_CKAN_API_Key` comes from your user home page, e.g. http://thedatahub.org/user/timrdf
 
-**Step 3**: Tie FAqT Service implementations into /var/www
+**Step 4**: Tie FAqT Service implementations into /var/www
 
 ```
 sudo mkdir /var/www/services
@@ -123,7 +129,7 @@ sudo cd /var/www/services
 sudo ln -s /opt/DataFAQs/services/sadi .
 ```
 
-**Step 4**: Make sure /var/www has FollowSymLinks and AllowOverride All
+**Step 5**: Make sure /var/www has FollowSymLinks and AllowOverride All
 
 ```
 sudo vi /etc/apache2/sites-enabled/000-default
@@ -135,7 +141,7 @@ sudo vi /etc/apache2/sites-enabled/000-default
       AllowOverride All
 ```
 
-**Step 5**: Restart apache:
+**Step 6**: Restart apache:
 
 ```
 sudo service apache2 restart
