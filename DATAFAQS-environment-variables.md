@@ -96,6 +96,10 @@ This is not implemented.
 
 ### TDBROOT
 
+### X_CKAN_API_Key
+
+http://pypi.python.org/pypi/ckanclient requires an API key. The FAqT Services access the key from this environment variable.
+
 ### What's next
 
 * [[Installing DataFAQs]]
