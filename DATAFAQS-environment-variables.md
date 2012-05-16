@@ -45,10 +45,11 @@ This is needed when creating a slice of the [[FAqT Brick]].
 
 For example:
 
+When the DataFAQs node will be at <http://aquarius.tw.rpi.edu/projects/datafaqs/>:
+
 ```
 export DATAFAQS_BASE_URI=http://aquarius.tw.rpi.edu/projects
 ```
-when the site is: <http://aquarius.tw.rpi.edu/projects/datafaqs/>
 
 ### DATAFAQS_PUBLISH_THROUGHOUT_EPOCH
 
