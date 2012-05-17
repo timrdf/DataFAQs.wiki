@@ -78,6 +78,9 @@ you might get the error:
 
 To resolve it, run `sudo easy_install -U surf.sparql_protocol` (according to their [docs](http://packages.python.org/SuRF/install.html#installing-surf-plugins)):
 
+Cosmin May 2012: You can submit all your questions to the SuRF mailing list: https://groups.google.com/group/surfrdf
+Less severe issues are likely to be solved fairly quickly. 
+
 ### rdflib
 
 sadi.py and SURF build on top of rdflib, an RDF api for python. See
