@@ -55,6 +55,8 @@ https://github.com/cygri/make-void died in 2010; it is limited to files that fit
 
 http://cs.univie.ac.at/research/research-groups/multimedia-information-systems/publikation/infpub/2910/
 
+http://www.cs.ox.ac.uk/isg/tools/LogMap/ matches two given ontologies.
+
 ### Conferences and Workshops 
 
 18th International Conference on Knowledge Engineering and Knowledge Management (EKAW 2012) National University of Ireland Galway Quadrangle October 8-12, 2012. http://ekaw2012.ekaw.org
