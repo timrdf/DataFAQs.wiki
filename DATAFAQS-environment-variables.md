@@ -50,7 +50,7 @@ void:dataDumps of the RDF graphs collected by DataFAQS will be placed under `$DA
 For another example, when the DataFAQs node will be at <http://aquarius.tw.rpi.edu/projects/datafaqs/>, use:
 
 ```
-export DATAFAQS_BASE_URI=http://aquarius.tw.rpi.edu/projects
+export DATAFAQS_BASE_URI='http://aquarius.tw.rpi.edu/projects'
 ```
 
 Places in the implementation that use `DATAFAQS_BASE_URI`:
