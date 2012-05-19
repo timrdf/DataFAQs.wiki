@@ -4,15 +4,20 @@ Registered on pypi at http://pypi.python.org/pypi/faqt (by running `python setup
 
 ### Installing faqt.python
 
-Described in [faqt.python/readme.md](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/readme.md)
-
+To install the latest package:
 ```
 sudo easy_install https://github.com/timrdf/DataFAQs/raw/master/packages/faqt.python/dist/faqt-0.0.1-py2.7.egg
 ```
-or (from [faqt.python](https://github.com/timrdf/DataFAQs/tree/master/packages/faqt.python))
+
+To install the latest package from source, cd to [faqt.python](https://github.com/timrdf/DataFAQs/tree/master/packages/faqt.python) and run:
 
 ```
+python setup.py bdist_egg
 sudo easy_install dist/faqt-0.0.1-py2.7.egg
 ```
 
-will install at `/Library/Python/2.7/site-packages/faqt-0.0.1-py2.7.egg`
+This will install at `/Library/Python/2.7/site-packages/faqt-0.0.1-py2.7.egg` (on the Mac)
+
+### What is next
+
+* Described in [faqt.python/readme.md](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/readme.md)
