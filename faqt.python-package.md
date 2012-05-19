@@ -1,7 +1,7 @@
 ### What is first?
 
 * [[Getting started]]
-* [[FAqT Service]] to see how to implement one.
+* faqt.python can be used to implement a [[FAqT Service]].
 * [[Python notes]] for those less familiar with python (myself included).
 
 ### What we'll cover
