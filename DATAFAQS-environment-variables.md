@@ -36,27 +36,27 @@ see documentation for variables in: https://github.com/timrdf/DataFAQs/wiki/DATA
 
 ### DATAFAQS_BASE_URI
 
-This is the namespace within which published results will be available. For example `http://sparql.tw.rpi.edu` is the namespace of
-`http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/faqt/1`.
+Any URI that DataFAQs creates will be situated within `DATAFAQS_BASE_URI`, rooted under `$DATAFAQS_BASE_URI/datafaqs/`.
+
+For example if `DATAFAQS_BASE_URI` is at the machine level `http://sparql.tw.rpi.edu`, URIs like `http://sparql.tw.rpi.edu/datafaqs/epoch/2012-01-19/faqt/1` will be created.
 
 ```
 export DATAFAQS_BASE_URI='http://sparql.tw.rpi.edu'
 ```
 
-This is needed when creating a slice of the [[FAqT Brick]].
 
-For example:
+void:dataDumps of the RDF graphs collected by DataFAQS will be placed under `$DATAFAQS_BASE_URI/datafaqs/dumps/`.
 
-When the DataFAQs node will be at <http://aquarius.tw.rpi.edu/projects/datafaqs/>, use:
+For another example, when the DataFAQs node will be at <http://aquarius.tw.rpi.edu/projects/datafaqs/>, use:
 
 ```
 export DATAFAQS_BASE_URI=http://aquarius.tw.rpi.edu/projects
 ```
 
+Places in the implementation that use `DATAFAQS_BASE_URI`:
+
 * Used by [bin/df-epoch.sh](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch.sh) to name some graphs, named graphs (e.g. `<$DATAFAQS_BASE_URI/datafaqs/epoch/$epoch/config/faqt-services>` and `void:dataDump <{{DATAFAQS_BASE_URI}}/datafaqs/dump/{{DUMP}}>`)
 * Used by [bin/df-epoch-metadata.py](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch-metadata.py) to determine URIs of graphs, named graphs, epochs, faqt services, datasets, etc. (e.g. `<{{DATAFAQS_BASE_URI}}/datafaqs/epoch/{{EPOCH}}>`)
-
-
 
 ### DATAFAQS_PUBLISH_THROUGHOUT_EPOCH
 
