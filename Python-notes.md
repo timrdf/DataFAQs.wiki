@@ -11,6 +11,11 @@ We want to offer an `easy_install` option for anybody that wants to implement a 
 
 ### Let's get to it
 
+### General
+
+* http://diveintopython.org/
+* http://en.wikipedia.org/wiki/RDFLib
+
 #### Inheritance
 
 http://parand.com/say/index.php/2009/04/20/python-simple-inheritance-example/
