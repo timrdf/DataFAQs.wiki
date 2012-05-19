@@ -183,3 +183,4 @@ WHERE {
 ### What's next
 
 * [[Prototype deployment details]] to set up a [[FAqT Brick]] and [[FAqT Brick Explorer]]
+* [[DataFAQs environment variables]] for some deployment configurations
