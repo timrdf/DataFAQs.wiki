@@ -4,8 +4,9 @@ Registered on pypi at http://pypi.python.org/pypi/faqt (by running `python setup
 
 ### What is first?
 
-* [[FAqT Service]]
-* [[Python notes]]
+* [[Getting started]]
+* [[FAqT Service]] to see how to implement one.
+* [[Python notes]] for those less familiar with python (myself included).
 
 ### What we'll cover
 
