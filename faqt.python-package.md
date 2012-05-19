@@ -1,7 +1,3 @@
-[[Python notes]]
-
-Registered on pypi at http://pypi.python.org/pypi/faqt (by running `python setup.py register` from [faqt.python](https://github.com/timrdf/DataFAQs/tree/master/packages/faqt.python))
-
 ### What is first?
 
 * [[Getting started]]
@@ -27,6 +23,10 @@ sudo easy_install dist/faqt-0.0.1-py2.7.egg
 ```
 
 This will install at `/Library/Python/2.7/site-packages/faqt-0.0.1-py2.7.egg` (on the Mac)
+
+### We registered faqt.python at pypi
+
+Registered on pypi at http://pypi.python.org/pypi/faqt (by running `python setup.py register` from [faqt.python](https://github.com/timrdf/DataFAQs/tree/master/packages/faqt.python))
 
 ### What is next
 
