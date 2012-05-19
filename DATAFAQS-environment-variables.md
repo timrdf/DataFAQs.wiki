@@ -57,6 +57,7 @@ Places in the implementation that use `DATAFAQS_BASE_URI`:
 
 * Used by [bin/df-epoch.sh](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch.sh) to name some graphs, named graphs (e.g. `<$DATAFAQS_BASE_URI/datafaqs/epoch/$epoch/config/faqt-services>` and `void:dataDump <{{DATAFAQS_BASE_URI}}/datafaqs/dump/{{DUMP}}>`)
 * Used by [bin/df-epoch-metadata.py](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch-metadata.py) to determine URIs of graphs, named graphs, epochs, faqt services, datasets, etc. (e.g. `<{{DATAFAQS_BASE_URI}}/datafaqs/epoch/{{EPOCH}}>`)
+* Used by [packages/faqt.python/faqt/faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py) to self-report some provenance of any [[FAqT Service]].
 
 ### DATAFAQS_PUBLISH_THROUGHOUT_EPOCH
 
