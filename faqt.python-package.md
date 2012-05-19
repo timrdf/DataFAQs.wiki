@@ -6,7 +6,7 @@
 
 ### What we'll cover
 
-To help make [[FAqT Service]], we made a python package that contains a class that you can extend. Using this class will give you some nice provenance "for free".
+To help others make [[FAqT Service]]s, we made a python package that contains a class that you can extend. Using this class will give you some nice provenance "for free".
 
 ### Installing faqt.python
 
