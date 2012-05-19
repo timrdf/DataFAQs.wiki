@@ -53,6 +53,11 @@ When the DataFAQs node will be at <http://aquarius.tw.rpi.edu/projects/datafaqs/
 export DATAFAQS_BASE_URI=http://aquarius.tw.rpi.edu/projects
 ```
 
+* Used by [bin/df-epoch.sh](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch.sh) to name some graphs, named graphs (e.g. `<$DATAFAQS_BASE_URI/datafaqs/epoch/$epoch/config/faqt-services>` and `void:dataDump <{{DATAFAQS_BASE_URI}}/datafaqs/dump/{{DUMP}}>`)
+* Used by [bin/df-epoch-metadata.py](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch-metadata.py) to determine URIs of graphs, named graphs, epochs, faqt services, datasets, etc. (e.g. `<{{DATAFAQS_BASE_URI}}/datafaqs/epoch/{{EPOCH}}>`)
+
+
+
 ### DATAFAQS_PUBLISH_THROUGHOUT_EPOCH
 
 When creating a new epoch with `$DATAFAQS_HOME`[/bin/df-epoch](https://github.com/timrdf/DataFAQs/blob/master/bin/df-epoch.sh), if `DATAFAQS_PUBLISH_THROUGHOUT_EPOCH` is set to `true`, then it the RDF produced will be loaded **as it is produced**. Loading at each step in the epoch allows clients to monitor the development of an epoch from the web.
