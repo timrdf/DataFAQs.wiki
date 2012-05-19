@@ -90,9 +90,7 @@ sadi.py and SURF build on top of rdflib, an RDF api for python. See
 
 ### Python
 
-* [[Python notes]]
-* http://diveintopython.org/
-* http://en.wikipedia.org/wiki/RDFLib
+See [[Python notes]]
 
 ### Example SADI Service: Identified Resource -> SameAs Resource 
 
