@@ -19,3 +19,6 @@ http://parand.com/say/index.php/2009/04/20/python-simple-inheritance-example/
 
 http://packages.python.org/an_example_pypi_project/setuptools.html
 
+### What is next?
+
+* [[faqt.python package]]
