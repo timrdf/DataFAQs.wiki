@@ -2,6 +2,15 @@
 
 Registered on pypi at http://pypi.python.org/pypi/faqt (by running `python setup.py register` from [faqt.python](https://github.com/timrdf/DataFAQs/tree/master/packages/faqt.python))
 
+### What is first?
+
+* [[FAqT Service]]
+* [[Python notes]]
+
+### What we'll cover
+
+To help make [[FAqT Service]], we made a python package that contains a class that you can extend. Using this class will give you some nice provenance "for free".
+
 ### Installing faqt.python
 
 To install the latest package:
