@@ -4,6 +4,8 @@ Registered on pypi at http://pypi.python.org/pypi/faqt (by running `python setup
 
 ### Installing faqt.python
 
+Described in [faqt.python/readme.md](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/readme.md)
+
 ```
 sudo easy_install https://github.com/timrdf/DataFAQs/raw/98db26eb69c5cd2770b082cd580b1c0c72e5c082/packages/faqt.python/dist/faqt-0.0.1-py2.7.egg
 ```
