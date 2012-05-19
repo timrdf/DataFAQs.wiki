@@ -92,6 +92,15 @@ This is not implemented.
 
 ### DATAFAQS_LOG_DIR
 
+### DATAFAQS_PROVENANCE_CODE_RAW_BASE
+
+The base URI for the version-controlled source code of the FAqT Services.
+Used in [[faqt.python package]] to provide PROV-O assertions about the services.
+
+### DATAFAQS_PROVENANCE_CODE_PAGE_BASE
+
+see DATAFAQS_PROVENANCE_CODE_RAW_BASE. The base URI for the page (not the source code).
+
 ### CSV2RDF4LOD_HOME
 
 ### TDBROOT
