@@ -171,6 +171,10 @@ ImportError: No module named cjson
 * http://www.franz.com/agraph/support/documentation/current/server-installation.html#header3-111
 * cd agraph-4.6-client-python/src2; export PYTHONPATH=`pwd`
 
+
+Need gcc development packages to address LLVM error (but just give up on AG all together...)
+
+
 ### pycurl is not installed (AG dependency)
 
 * http://www.franz.com/agraph/support/documentation/v3/server-installation.html#python
