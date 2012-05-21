@@ -57,6 +57,8 @@ http://cs.univie.ac.at/research/research-groups/multimedia-information-systems/p
 
 http://www.cs.ox.ac.uk/isg/tools/LogMap/ matches two given ontologies.
 
+* http://code.google.com/p/py-triple-simple/ by Janos Hajagos [slides](http://dl.dropbox.com/u/21690634/Quantifying%20RDF%20data%20sets.pdf) cites [Joslyn BTC 2010](http://challenge.semanticweb.org/submissions/swc2010_submission_15.pdf)
+
 ### Conferences and Workshops 
 
 18th International Conference on Knowledge Engineering and Knowledge Management (EKAW 2012) National University of Ireland Galway Quadrangle October 8-12, 2012. http://ekaw2012.ekaw.org
