@@ -57,7 +57,7 @@ http://cs.univie.ac.at/research/research-groups/multimedia-information-systems/p
 
 http://www.cs.ox.ac.uk/isg/tools/LogMap/ matches two given ontologies.
 
-http://code.google.com/p/py-triple-simple/ by Janos Hajagos [slides](http://dl.dropbox.com/u/21690634/Quantifying%20RDF%20data%20sets.pdf) cites [Joslyn BTC 2010](http://challenge.semanticweb.org/submissions/swc2010_submission_15.pdf), which does "predicate bigrams".
+http://code.google.com/p/py-triple-simple/ by Janos Hajagos [paper](dx.doi.org/10.1186/1758-2946-3-19), [slides](http://dl.dropbox.com/u/21690634/Quantifying%20RDF%20data%20sets.pdf) cites [Joslyn BTC 2010](http://challenge.semanticweb.org/submissions/swc2010_submission_15.pdf), which does "predicate bigrams".
 
 ### Conferences and Workshops 
 
