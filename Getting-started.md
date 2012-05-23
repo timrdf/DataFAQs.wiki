@@ -1,4 +1,4 @@
-See my [latest talk](frbr:twed2012) on DataFAQs!
+See my [latest talk](https://github.com/timrdf/DataFAQs/wiki/frbr:twed2012) on DataFAQs!
 
 What do you want to do?
 
