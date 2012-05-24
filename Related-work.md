@@ -63,6 +63,7 @@ http://code.google.com/p/py-triple-simple/ by Janos Hajagos [paper](dx.doi.org/1
 
 https://github.com/kwijibo/void-import-to-thedatahub at http://keithalexander.co.uk/void-import-to-thedatahub/ imports void into ckan.
 
+http://www.w3.org/2009/sparql/sdvalidator and http://validator.linkeddata.org/vapour give EARL with conneg.
 
 ### Conferences and Workshops 
 
