@@ -61,6 +61,9 @@ http://www.cs.ox.ac.uk/isg/tools/LogMap/ matches two given ontologies.
 
 http://code.google.com/p/py-triple-simple/ by Janos Hajagos [paper](dx.doi.org/10.1186/1758-2946-3-19), [slides](http://dl.dropbox.com/u/21690634/Quantifying%20RDF%20data%20sets.pdf) cites [Joslyn BTC 2010](http://challenge.semanticweb.org/submissions/swc2010_submission_15.pdf), which does "predicate bigrams".
 
+https://github.com/kwijibo/void-import-to-thedatahub at http://keithalexander.co.uk/void-import-to-thedatahub/ imports void into ckan.
+
+
 ### Conferences and Workshops 
 
 18th International Conference on Knowledge Engineering and Knowledge Management (EKAW 2012) National University of Ireland Galway Quadrangle October 8-12, 2012. http://ekaw2012.ekaw.org
