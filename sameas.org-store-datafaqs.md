@@ -4,6 +4,8 @@
 
 ### What we will cover?
 
+This page discusses how DataFAQs can use sameas.org.
+
 ### Let's get to it!
 
 Thanks to Hugh Glaser and Ian Millard for my little corner of sameas.org, http://sameas.org/store/datafaqs/
