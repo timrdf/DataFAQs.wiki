@@ -266,6 +266,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9223 datascape/size.rpy
 * 9224 connected/void-linkset.py
 * 9225 core/augment-dataset/lift-ckan.py
+* 9226 core/augment-dataset/sameas-org.py
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
