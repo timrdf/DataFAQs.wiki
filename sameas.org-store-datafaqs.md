@@ -4,7 +4,7 @@
 
 ### What we will cover?
 
-This page discusses how DataFAQs can use sameas.org.
+This page discusses how DataFAQs can use sameas.org. It also has some notes on how sameas.org works and how to use it.
 
 ### Let's get to it!
 
