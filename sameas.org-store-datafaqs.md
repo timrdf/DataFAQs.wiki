@@ -1,11 +1,11 @@
-## What is first?
+### What is first?
 
 * [[DataFAQs Core Services]] includes referencers, which can wrap sameas.org
 
-## What we will cover?
+### What we will cover?
 
-## Let's get to it!
+### Let's get to it!
 
 Thanks to Hugh Glaser and Ian Millard for my little corner of sameas.org, http://sameas.org/store/datafaqs/
 
-## What is next?
+### What is next?
