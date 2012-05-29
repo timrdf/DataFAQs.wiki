@@ -80,4 +80,38 @@ rapper -qg -o turtle http://sameas.org/?uri=http://dbpedia.org/resource/Edinburg
     foaf:primaryTopic <http://dbpedialite.org/things/9602#id> .
 ```
 
+We can get json, too:
+
+```
+curl -L -H "Accept: application/json." http://sameas.org/?uri=http://dbpedia.org/resource/Edinburgh
+
+[
+  {
+    "uri": "http://dbpedialite.org/things/9602#id",
+    "numDuplicates": "20",
+    "duplicates": [
+      "http://dbpedia.org/resource/Edinburgh",
+      "http://data.nytimes.com/N45752581330994625741",
+      "http://data.nytimes.com/edinburgh_scotland_geo",
+      "http://dbpedialite.org/things/9602#id",
+      "http://linkedgeodata.org/triplify/node17898859",
+      "http://linkedgeodata.org/triplify/node/17898859#id",
+      "http://mpii.de/yago/resource/Edinburgh",
+      "http://ookaboo.com/o/pictures/topic/103961/Edinburgh",
+      "http://openlylocal.com/id/councils/264",
+      "http://rdf.freebase.com/ns/m.02m77",
+      "http://rdf.freebase.com/ns/en.edinburgh",
+      "http://rdf.freebase.com/ns/guid.9202a8c04000641f8000000000014ce7",
+      "http://statistics.data.gov.uk/id/local-authority/00QP",
+      "http://statistics.data.gov.uk/id/local-authority?name=Edinburgh%20City%20Council",
+      "http://sw.opencyc.org/concept/Mx4rvViI3ZwpEbGdrcN5Y29ycA",
+      "http://sw.opencyc.org/2008/06/10/concept/Mx4rvViI3ZwpEbGdrcN5Y29ycA",
+      "http://sw.opencyc.org/2008/06/10/concept/en/CityOfEdinburghScotland",
+      "http://sws.geonames.org/2650225/",
+      "http://transport.data.gov.uk/id/local-authority/9230",
+      "http://umbel.org/umbel/ne/wikipedia/Edinburgh"
+    ]
+  }
+]
+```
 ### What is next?
