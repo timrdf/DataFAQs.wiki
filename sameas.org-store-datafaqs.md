@@ -39,4 +39,43 @@ HTTP/1.1 200 OK
 Content-Type: application/rdf+xml
 ```
 
+Requesting text/turtle gives 303 to HTML, but we can use rapper:
+
+```
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+<http://dbpedialite.org/things/9602#id>
+    owl:sameAs <http://data.nytimes.com/N45752581330994625741>, 
+               <http://data.nytimes.com/edinburgh_scotland_geo>, 
+               <http://dbpedia.org/resource/Edinburgh>, 
+               <http://dbpedialite.org/things/9602#id>, 
+               <http://linkedgeodata.org/triplify/node/17898859#id>, 
+               <http://linkedgeodata.org/triplify/node17898859>, 
+               <http://mpii.de/yago/resource/Edinburgh>, 
+               <http://ookaboo.com/o/pictures/topic/103961/Edinburgh>, 
+               <http://openlylocal.com/id/councils/264>, 
+               <http://rdf.freebase.com/ns/en.edinburgh>, 
+               <http://rdf.freebase.com/ns/guid.9202a8c04000641f8000000000014ce7>, 
+               <http://rdf.freebase.com/ns/m.02m77>, 
+               <http://statistics.data.gov.uk/id/local-authority/00QP>, 
+               <http://statistics.data.gov.uk/id/local-authority?name=Edinburgh%20City%20Council>, 
+               <http://sw.opencyc.org/2008/06/10/concept/Mx4rvViI3ZwpEbGdrcN5Y29ycA>, 
+               <http://sw.opencyc.org/2008/06/10/concept/en/CityOfEdinburghScotland>, 
+               <http://sw.opencyc.org/concept/Mx4rvViI3ZwpEbGdrcN5Y29ycA>, 
+               <http://sws.geonames.org/2650225/>, 
+               <http://transport.data.gov.uk/id/local-authority/9230>, 
+               <http://umbel.org/umbel/ne/wikipedia/Edinburgh> .
+
+<http://sameas.org/rdf?uri=http%3A%2F%2Fdbpedialite.org%2Fthings%2F9602%23id>
+    dc:creator "sameAs.org" ;
+    dc:title "Co-references from sameAs.org for <http://dbpedialite.org/things/9602#id>" ;
+    dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+    foaf:primaryTopic <http://dbpedialite.org/things/9602#id> .
+```
+
 ### What is next?
