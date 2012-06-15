@@ -311,9 +311,9 @@ predicate_counter = 0
 
 ```
 
-### Twistd not installed
+### Twisted not installed
 
-Twistd is already installed on Macs. But if trying to run a stand-alone SADI service on something like Ubuntu, you will get the following error if twistd is not installed:
+Twisted is already installed on Macs. But if trying to run a stand-alone SADI service on something like Ubuntu, you will get the following error if twistd is not installed:
 
 ```
 root@datafaqs:/opt/DataFAQs/services/sadi/faqt/access# python void-datadump.py 
