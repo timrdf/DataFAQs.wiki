@@ -311,6 +311,22 @@ predicate_counter = 0
 
 ```
 
+### Twistd not installed
+
+Comes built in on Mac.
+
+```
+root@datafaqs:/opt/DataFAQs/services/sadi/faqt/access# python void-datadump.py 
+void-datadump running on port 9227. Invoke it with:
+curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9227/void-datadump
+Traceback (most recent call last):
+  File "void-datadump.py", line 116, in <module>
+    sadi.publishTwistedService(resource, port=resource.dev_port)
+  File "/usr/local/lib/python2.6/dist-packages/sadi-0.1.5-py2.6.egg/sadi/sadi.py", line 498, in publishTwistedService
+    raise Exception("Twisted isn't installed in this Python environment, and is needed to run a SADI service through twisted.")
+Exception: Twisted isn't installed in this Python environment, and is needed to run a SADI service through twisted.
+```
+
 ### What's next
 
 * [[Prototype deployment details]] walks through how to install DataFAQs.
