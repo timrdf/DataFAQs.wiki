@@ -100,12 +100,6 @@ where {
 Sample input 1 ([drug-molecules.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity-materials/sample-inputs/drug-molecules.ttl)):
 
 ```
-<http://ckTDOOtafaqs> a <http://purl.orTODO
-```
-
-Sample output:
-
-```
 ...
 <http://atlas.bio2rdf.org/sparql>
     void:sparqlEndpoint <http://atlas.bio2rdf.org/sparql> ;
@@ -114,6 +108,20 @@ Sample output:
 <http://bind.bio2rdf.org/sparql>
     void:sparqlEndpoint <http://bind.bio2rdf.org/sparql> ;
     a void:Dataset, dcat:Dataset .
+...
+```
+
+Sample output:
+
+```
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<http://atlas.bio2rdf.org/sparql> a void:Dataset,
+        dcat:Dataset .
+
+<http://bind.bio2rdf.org/sparql> a void:Dataset,
+        dcat:Dataset .
 ...
 ```
 
