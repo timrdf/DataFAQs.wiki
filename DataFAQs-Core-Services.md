@@ -114,6 +114,23 @@ The void:Datasets to evaluate are provided by a *select-datasets* service.
 
 ### select-datasets/via-sparql-query (2/5)
 
+[services/sadi/core/select-datasets/via-sparql-query.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/via-sparql-query.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/via-sparql-query and does TODO.
+
+* **input class**: datafaqs:QueryToApply
+* **output class**: datafaqs:DatasetCollection
+
+Sample input 1 ([logd-converted-datasets-with-samples.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/via-sparql-query-materials/sample-inputs/logd-converted-datasets-with-samples.ttl)):
+
+```
+todo
+```
+
+Sample output 1:
+
+```
+todo
+```
+
 ### select-datasets/by-ckan-group (3/5)
 
 Sample input 1 ([thedatahub-datafaqs.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group-materials/sample-inputs/thedatahub-datafaqs.ttl)):
