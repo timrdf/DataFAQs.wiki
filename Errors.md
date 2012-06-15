@@ -313,7 +313,7 @@ predicate_counter = 0
 
 ### Twistd not installed
 
-Comes built in on Mac.
+Twistd is already installed on Macs. But if trying to run a stand-alone SADI service on something like Ubuntu, you will get the following error if twistd is not installed:
 
 ```
 root@datafaqs:/opt/DataFAQs/services/sadi/faqt/access# python void-datadump.py 
@@ -325,6 +325,12 @@ Traceback (most recent call last):
   File "/usr/local/lib/python2.6/dist-packages/sadi-0.1.5-py2.6.egg/sadi/sadi.py", line 498, in publishTwistedService
     raise Exception("Twisted isn't installed in this Python environment, and is needed to run a SADI service through twisted.")
 Exception: Twisted isn't installed in this Python environment, and is needed to run a SADI service through twisted.
+```
+
+http://twistedmatrix.com/trac/wiki/Downloads
+
+```
+sudo apt-get install python-twisted
 ```
 
 ### What's next
