@@ -97,7 +97,7 @@ where {
 * **input class**: dcat:Dataset
 * **output class**: dcat:Dataset
 
-Sample input 1 ([thedTODOqs.ttl](https://githubTODOub-datafaqs.ttl)):
+Sample input 1 ([drug-molecules.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity-materials/sample-inputs/drug-molecules.ttl)):
 
 ```
 <http://ckTDOOtafaqs> a <http://purl.orTODO
@@ -106,7 +106,15 @@ Sample input 1 ([thedTODOqs.ttl](https://githubTODOub-datafaqs.ttl)):
 Sample output:
 
 ```
-TODO
+...
+<http://atlas.bio2rdf.org/sparql>
+    void:sparqlEndpoint <http://atlas.bio2rdf.org/sparql> ;
+    a void:Dataset, dcat:Dataset .
+
+<http://bind.bio2rdf.org/sparql>
+    void:sparqlEndpoint <http://bind.bio2rdf.org/sparql> ;
+    a void:Dataset, dcat:Dataset .
+...
 ```
 
 The void:Datasets to evaluate are provided by a *select-datasets* service.
