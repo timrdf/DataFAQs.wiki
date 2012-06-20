@@ -1,5 +1,7 @@
 This page provides supplemental material for our [IPAW 2012](http://ipaw2012.bren.ucsb.edu/index.php/Call_for_Participation) paper, "Towards Unified Provenance Granularities". If you'd like to know something that isn't here, feel free to contact [Tim Lebo](http://tw.rpi.edu/instances/TimLebo).
 
+* [slides](https://github.com/timrdf/DataFAQs/blob/master/doc/presentations/2012.06.20_lebo-ipaw.ppt.pdf)
+
 ### Tools mentioned in Section 3
 
 Most of the links on this page refer to materials in https://github.com/timrdf/csv2rdf4lod-automation
