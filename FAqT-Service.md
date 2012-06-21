@@ -228,7 +228,7 @@ If you want to run an evaluation epoch with just the `in-sparql-endpoint` evalua
 
 ### Test ports
 
-This section is used to reserve ports for each FAqT evaluation service, so we can test many at the same time without having collisions.
+This section is used to reserve ports for each FAqT evaluation service, so we can test many at the same time without having collisions. The services listed are available in the [repository](https://github.com/timrdf/DataFAQs/tree/master/services/sadi).
 
 * 9090 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
 * 9091 https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/void-triples.rpy
