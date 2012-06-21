@@ -2,6 +2,7 @@
 
 * [[Getting started]]
 * The page at csv2rdf4lod gives a [walk-through introduction](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework) to an existing SADI service -- from the client's perspective.
+* [[FAqT Service]]s are built using SADI.
 
 ### What we'll cover
 
