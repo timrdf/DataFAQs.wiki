@@ -122,3 +122,5 @@ referring to Timber's 5-star scheme came up in Edinburg last May.
 
 We stubbed in something
 <http://logd.tw.rpi.edu/lab/project/logd_internaltional_ogd_catalog/metadata_design>
+
+http://eprints.soton.ac.uk/340068/
