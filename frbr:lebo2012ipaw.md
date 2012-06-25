@@ -1,6 +1,7 @@
 This page provides supplemental material for our IPAW 2012 paper, "Towards Unified Provenance Granularities". If you'd like to know something that isn't here, feel free to contact [Tim Lebo](http://tw.rpi.edu/instances/TimLebo).
 
 * [IPAW 2012 program](http://ipaw2012.bren.ucsb.edu/index.php/Program#10:45.E2.80.9312:00_-_Session_2:_Web)
+* [paper](https://github.com/timrdf/DataFAQs/blob/master/doc/papers/lebo2012ipaw.pdf)
 * [slides](https://github.com/timrdf/DataFAQs/blob/master/doc/presentations/2012.06.20_lebo-ipaw.ppt.pdf)
 
 ### Tools mentioned in Section 3
