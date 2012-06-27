@@ -18,7 +18,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * e.g. https://github.com/timrdf/DataFAQs/blob/master/ ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy)) and
     *      http://sparql.tw.rpi.edu/services/datafaqs/ ([deployed](http://sparql.tw.rpi.edu/services/datafaqs/))
 * 2) copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.py) and fill it in
-    * provide `servicePath = 'services/sadi'`
+    * provide `servicePath = 'services/sadi'` (use `pwd | sed 's/^.*services/services/'`)
     * s/TEMPLATE-CLASS-NAME/ with a name for the python class
     * s/TEMPLATE-NAME/ with a name for the service (will become part of its external URI)
     * provide a description in the attribute `serviceDescriptionText`
@@ -268,6 +268,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9225 core/augment-dataset/lift-ckan.py
 * 9226 core/augment-dataset/sameas-org.py
 * 9227 access/void-datadump.py
+* 9228 visko-planner.py
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
