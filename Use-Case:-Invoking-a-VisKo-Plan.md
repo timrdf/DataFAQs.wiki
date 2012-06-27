@@ -21,6 +21,29 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 * The [input to the planner](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner-materials/sample-inputs/manylines.ttl), asking for a postscript file to be viewed in Firefox.
 * Planner is invoked with `curl -H "Content-Type: text/turtle" -d @manylines.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/visko-planner`
 
+TODO: We want it to return something like:
+
+```
+<service-invocation-2>   # Do this one second.
+  a prov:Activity;
+  prov:wasAttributedTo <https://raw.github.com/nicholasdelrio/visko/master/rdf/ps2pdf.owl#ps2pdfService-as-sadi>;
+  prov:wasInformedBy <service-invocation-1>;
+.
+
+<service-invocation-1>   # Do this one first
+   a prov:Activity;
+     prov:wasAttributedTo <https://raw.github.com/nicholasdelrio/visko/master/rdf/pdf-to-png.owl#pdf-to-png-as-sadi>; 
+     prov:used <http://www.adobetutorialz.com/content_images/AdobeTechnologies/PostScript/manylines.ps>;
+.
+
+<https://raw.github.com/nicholasdelrio/visko/master/rdf/pdf-to-png.owl#pdf-to-png-as-sadi>        
+  a datafaqs:SADIService, OWLS:Service, prov:Agent;
+  .
+<https://raw.github.com/nicholasdelrio/visko/master/rdf/ps2pdf.owl#ps2pdfService-as-sadi>
+  a datafaqs:SADIService, OWLS:Service, prov:Agent;
+.
+```
+
 ### What is next
 
 * [[Service Composition with DataFAQs]] - the generic functionality that this use case employes.
