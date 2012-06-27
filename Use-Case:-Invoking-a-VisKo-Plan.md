@@ -15,7 +15,7 @@ How to use DataFAQs to implement the VisKo query submission and invocation. This
 
 Notes at http://titanpad.com/ZeiMd7cOHj
 
-The [visko-planner.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner.py) as a FAqT Selector Service.
+[visko-planner.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner.py) is a FAqT Selector Service that accepts "VisKo queries" and returns a service composition plan to achieve the requested visualization.
 
 * Deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/visko-planner
 * The [input to the planner](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner-materials/sample-inputs/manylines.ttl), asking for a postscript file to be viewed in Firefox.
