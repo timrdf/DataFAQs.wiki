@@ -17,7 +17,7 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 
 The [visko-planner](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner.py) as a FAqT Selector Service.
 
-The [input to the planner](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner-materials/sample-inputs/manylines.ttl), asking for a postscript file to be viewed in Firefox.
+* The [input to the planner](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner-materials/sample-inputs/manylines.ttl), asking for a postscript file to be viewed in Firefox.
 
 ### What is next
 
