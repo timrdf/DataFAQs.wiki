@@ -42,6 +42,8 @@ TODO: We want it to return something like:
 <https://raw.github.com/nicholasdelrio/visko/master/rdf/ps2pdf.owl#ps2pdfService-as-sadi>
   a datafaqs:SADIService, OWLS:Service, prov:Agent;
 .
+
+# TODO: plus anything that DataFAQs core needs!
 ```
 
 ### What is next
