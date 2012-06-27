@@ -23,7 +23,7 @@ The following URLs were abbreviated for space considerations:
 
 ### Tools and Service mentioned in Section 5
 
-* [named-graph-derivation.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/provenance/named-graph-derivation.rpy) implements the SADI service that provides the PROV-O abstraction of the granular PML captured by csv2rdf4lod.
+* [named-graph-derivation.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/provenance/named-graph-derivation.py) implements the SADI service that provides the PROV-O abstraction of the granular PML captured by csv2rdf4lod.
 * [lodspeakr](https://github.com/alangrafu/lodspeakr/wiki) was used to create [views](http://aquarius.tw.rpi.edu/prov-wg-dev/provenance/http/logd.tw.rpi.edu/source/lebot/dataset/golfers/version/2012-Mar-17) of the main provenance for each stage of conversion.
 * A [SADI hello world](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework) as a client
 * [Making a SADI service](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework)
