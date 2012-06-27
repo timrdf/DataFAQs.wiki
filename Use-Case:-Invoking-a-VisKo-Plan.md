@@ -19,7 +19,7 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 
 * Deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/visko-planner
 * The [input to the planner](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner-materials/sample-inputs/manylines.ttl), asking for a postscript file to be viewed in Firefox.
-
+* Planner is invoked with `curl -H "Content-Type: text/turtle" -d @manylines.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/visko-planner`
 
 ### What is next
 
