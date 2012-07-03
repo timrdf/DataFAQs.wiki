@@ -46,7 +46,7 @@ TODO: We want it to return something like:
 # TODO: plus anything that DataFAQs core needs!
 ```
 
-Endpoint: http://iw.cs.utep.edu/visko-web/ViskoServletManager?requestType=query-triple-store&query=
+http://iw.cs.utep.edu/visko-web/ViskoServletManager?requestType=query-triple-store&query= sits behind http://iw.cs.utep.edu/visko-web/sparql-query.html
 
 ### What is next
 
