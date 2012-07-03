@@ -48,6 +48,10 @@ TODO: We want it to return something like:
 
 http://iw.cs.utep.edu/visko-web/ViskoServletManager?requestType=query-triple-store&query= sits behind http://iw.cs.utep.edu/visko-web/sparql-query.html
 
+
+Nick has the ps2pdf and pdf2png services hosted here: http://iw.cs.utep.edu:8080/sadi-services/
+
+
 ### What is next
 
 * [[Service Composition with DataFAQs]] - the generic functionality that this use case employes.
