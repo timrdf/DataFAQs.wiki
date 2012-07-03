@@ -65,6 +65,8 @@ https://github.com/kwijibo/void-import-to-thedatahub at http://keithalexander.co
 
 http://www.w3.org/2009/sparql/sdvalidator and http://validator.linkeddata.org/vapour give EARL with conneg.
 
+http://hcls.sindicetech.com/explore/
+
 ### Conferences and Workshops 
 
 18th International Conference on Knowledge Engineering and Knowledge Management (EKAW 2012) National University of Ireland Galway Quadrangle October 8-12, 2012. http://ekaw2012.ekaw.org
