@@ -67,6 +67,8 @@ http://www.w3.org/2009/sparql/sdvalidator and http://validator.linkeddata.org/va
 
 http://hcls.sindicetech.com/explore/
 
+http://linkeddata.informatik.hu-berlin.de/uridbg/
+
 ### Conferences and Workshops 
 
 18th International Conference on Knowledge Engineering and Knowledge Management (EKAW 2012) National University of Ireland Galway Quadrangle October 8-12, 2012. http://ekaw2012.ekaw.org
