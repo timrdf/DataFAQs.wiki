@@ -22,6 +22,7 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 * Here is an RDF/XML version of the above planner input [manylinesQueryPlanRequest.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest)
 * The class definition for a [QueryPlanRequest](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ontology/visko-query.owl#QueryPlanRequest)
 * Planner is invoked with `curl -H "Content-Type: text/turtle" -d @manylines.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/visko-planner`
+* Nick's planner is located [here](http://iw.cs.utep.edu/visko-sadi/planner), and takes [manylinesQueryPlanRequest.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest) as input. (Returns 0 pipelines because TDB KB is outdated. I'll fix this very soon)
 
 TODO: We want it to return something like:
 
