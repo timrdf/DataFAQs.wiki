@@ -20,6 +20,8 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 * The input to the planner [manylinesQueryPlanRequest.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest) asks for a postscript file to be viewed in Firefox.
 * The class definition for a [QueryPlanRequest](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ontology/visko-query.owl#QueryPlanRequest)
 * Planner is invoked with `curl -d @manylinesQueryPlanRequest.owl http://iw.cs.utep.edu/visko-sadi/planner`
+* Limitations: output points to OWL-S service URIs for the range of the "wasAttributedBy" predicate. I have the SADI impls, but my knowledge base is devoid of this info..for the time being :)
+* Limitations: where would service parameters go?  This case (ps2pdf, pdf2png) requires no parameters, but we have many other services that require them.
 * Input:
 ```
 <rdf:RDF xmlns="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#"
