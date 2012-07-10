@@ -20,7 +20,7 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 * The input to the planner [manylinesQueryPlanRequest.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest) asks for a postscript file to be viewed in Firefox.
 * The class definition for a [QueryPlanRequest](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ontology/visko-query.owl#QueryPlanRequest)
 * Planner is invoked with `curl -d @manylinesQueryPlanRequest.owl http://iw.cs.utep.edu/visko-sadi/planner`
-* Input
+* Input:
 ```
 <rdf:RDF xmlns="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#"
      xml:base="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl"
@@ -43,7 +43,7 @@ Notes at http://titanpad.com/ZeiMd7cOHj
     </visko-query:QueryPlanRequest>
 </rdf:RDF>
 ```
-* Output
+* Output:
 ```
 <rdf:RDF
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
