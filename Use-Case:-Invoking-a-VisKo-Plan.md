@@ -49,22 +49,22 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 ```
 <rdf:RDF
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-    xmlns:j.0="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ontology/visko-query.owl#"
-    xmlns:j.1="http://www.w3c.org/ns/prov/"
-    xmlns:j.2="http://www.w3.org/ns/prov/">
-  <j.0:QueryPlan rdf:about="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest">
-    <j.2:hadActivity>
-      <j.1:Activity rdf:about="http://trust.utep.edu/visko/service-invocation1">
-        <j.2:wasInformedBy>
-          <j.1:Activity rdf:about="http://trust.utep.edu/visko/service-invocation0">
-            <j.2:used>http://www.adobetutorialz.com/content_images/AdobeTechnologies/PostScript/manylines.ps</j.2:used>
-            <j.2:wasAttributedTo>https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ps2pdf.owl#ps2pdfService</j.2:wasAttributedTo>
-          </j.1:Activity>
-        </j.2:wasInformedBy>
-        <j.2:wasAttributedTo>https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/pdf2png.owl#pdf2pngService</j.2:wasAttributedTo>
-      </j.1:Activity>
-    </j.2:hadActivity>
-  </j.0:QueryPlan>
+    xmlns:visko-query="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ontology/visko-query.owl#"
+    xmlns:pml-provenance="http://inference-web.org/2.0/pml-provenance.owl#"
+    xmlns:prov="http://www.w3.org/ns/prov/">
+  <visko-query:QueryPlan rdf:about="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest">
+    <prov:hadActivity>
+      <prov:Activity rdf:about="http://trust.utep.edu/visko/service-invocation1">
+        <prov:wasInformedBy>
+          <prov:Activity rdf:about="http://trust.utep.edu/visko/service-invocation0">
+            <prov:used>http://www.adobetutorialz.com/content_images/AdobeTechnologies/PostScript/manylines.ps</prov:used>
+            <prov:wasAttributedTo>https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ps2pdf.owl#ps2pdfService</prov:wasAttributedTo>
+          </prov:Activity>
+        </prov:wasInformedBy>
+        <prov:wasAttributedTo>https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/pdf2png.owl#pdf2pngService</prov:wasAttributedTo>
+      </prov:Activity>
+    </prov:hadActivity>
+  </visko-query:QueryPlan>
 </rdf:RDF>
 ```
 
