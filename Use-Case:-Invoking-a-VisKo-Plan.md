@@ -24,7 +24,8 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 * Limitations: where would service parameters go?  This case (ps2pdf, pdf2png) requires no parameters, but we have many other services that require them.
 * Input:
 ```
-<rdf:RDF xmlns="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#"
+<rdf:RDF 
+     xmlns="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#"
      xml:base="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:visko-query="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ontology/visko-query.owl#"
