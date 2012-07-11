@@ -16,7 +16,7 @@ How to use DataFAQs to implement the VisKo query submission and invocation. This
 Notes at http://titanpad.com/ZeiMd7cOHj
 
 [Nick's planner](http://iw.cs.utep.edu/visko-sadi/planner) accepts "visko-query:QueryPlanRequest" and returns a "visko-query:QueryPlan" containing a service composition chain to achieve the requested visualization.
-* Source Code [ExecutionEngine.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/execution/sadi/QueryEngine.java)
+* Source Code: [QueryEngine.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/execution/sadi/QueryEngine.java)
 * Managed at [http://iw.cs.utep.edu/visko-sadi](http://iw.cs.utep.edu/visko-sadi)
 * The input to the planner [manylinesQueryPlanRequest.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest) asks for a postscript file to be viewed in Firefox.
 * The class definition for a [QueryPlanRequest](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ontology/visko-query.owl#QueryPlanRequest)
