@@ -117,7 +117,9 @@ other services that require them.
   </visko-query:QueryPlan>
 </rdf:RDF>
 ```
+
 ### Discussion Points on Nick's Planners
+
 * Limitations: where would service parameters go?  This case (ps2pdf, pdf2png) requires no parameters, but we have many 
 * The main difference between between the RDF that services consume/generate is that the first service relies heavily on Prov-O languages constructs to describe the pipelines, where as the second service uses a custom language i.e., visko-query.
 * How are the SADI services associated with the abstract visko-operator:Operators? Right now I didn't want to change how the visko pipeline generator constructs pipelines, so it still returns pipelines associated with OWLS-Services. However, my SADI services (that wrap this functionality) do a bit of post processing on the pipelines and identifies a SADI service that is associated with an OWLS-Service, via the RDF:
