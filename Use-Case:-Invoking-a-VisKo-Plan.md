@@ -136,7 +136,7 @@ other services that require them.
 ```
 With this bit of RDF, I can return query plans of SADI services, rather than OWLS.
 
-### Tim's Services
+### Tim's Query Planner Skeleton
 [visko-planner.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner.py) is a FAqT Selector Service that accepts "VisKo queries" and returns a service composition plan to achieve the requested visualization.
 
 * Deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/visko-planner
