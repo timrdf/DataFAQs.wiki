@@ -16,12 +16,11 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 ### Nick's Query Planners
 Nick has two sadi services that generate query plans, the first service described below consumes and generates RDF (based heavily on Prov-O) that Tim initially proposed in the initial discussion <http://titanpad.com/ZeiMd7cOHj>. The second service consumes and generates RDF based heavily on the new visko-query vocabulary.
 
-<http://iw.cs.utep.edu/visko-sadi/planner> accepts "visko-query:QueryPlanRequest" and returns a "visko-query:QueryPlan" containing a service composition chain to achieve the requested visualization.
+First Service: <http://iw.cs.utep.edu/visko-sadi/planner> accepts "visko-query:QueryPlanRequest" and returns a "visko-query:QueryPlan" containing a service composition chain to achieve the requested visualization.
 * Source Code: [QueryEngine.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/execution/sadi/QueryEngine.java)
 * Managed at [http://iw.cs.utep.edu/visko-sadi](http://iw.cs.utep.edu/visko-sadi)
 * The input to the planner [manylinesQueryPlanRequest.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest) asks for a postscript file to be viewed in Firefox
 * Planner is invoked with `curl -d @manylinesQueryPlanRequest.owl http://iw.cs.utep.edu/visko-sadi/planner`
-other services that require them.
 * Input:
 ```
 <rdf:RDF xmlns="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#"
@@ -69,7 +68,7 @@ other services that require them.
 </rdf:RDF>
 ```
 
-<http://iw.cs.utep.edu/visko-sadi/query-planner> accepts "visko-query:QueryPlanRequest" and returns a "visko-query:QueryPlan" containing a service composition chain to achieve the requested visualization.
+Second Service: <http://iw.cs.utep.edu/visko-sadi/query-planner> accepts "visko-query:QueryPlanRequest" and returns a "visko-query:QueryPlan" containing a service composition chain to achieve the requested visualization.
 * Source Code: [QueryPlanner.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/execution/sadi/QueryPlanner.java)
 * Managed at [http://iw.cs.utep.edu/visko-sadi](http://iw.cs.utep.edu/visko-sadi)
 * The input to the planner [manylinesQueryPlanRequest-1.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest-1) asks for a postscript file to be viewed in Firefox
@@ -118,9 +117,24 @@ other services that require them.
 ```
 ### Discussion Points on Nick's Planners
 * Limitations: where would service parameters go?  This case (ps2pdf, pdf2png) requires no parameters, but we have many 
-* How are the SADI services associated with the abstract visko-operator:Operators?
-* They are implementations of the visko-operator:Operator <https://raw.github.com/nicholasdelrio/visko/master/rdf/pdf-to-png.owl#pdf-to-png>  and <https://raw.github.com/nicholasdelrio/visko/master/rdf/ps2pdf.owl#ps2pdfService> respectively.
+* The main difference between between the RDF that services consume/generate is that the first service relies heavily on Prov-O languages constructs to describe the pipelines, where as the second service uses a custom language i.e., visko-query.
+* How are the SADI services associated with the abstract visko-operator:Operators? Right now I didn't want to change how the visko pipeline generator constructs pipelines, so it still returns pipelines associated with OWLS-Services. However, my SADI services (that wrap this functionality) do a bit of post processing on the pipelines and identifies a SADI service that is associated with an OWLS-Service, via the RDF:
+```
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xmlns:viskoS="https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/ontology/visko-service.owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
 
+	<rdf:Description rdf:about="https://raw.github.com/nicholasdelrio/visko/master/rdf/ps2pdf.owl#ps2pdfService">
+		<viskoS:hasEquivalentSADI rdf:resource="http://iw.cs.utep.edu:8080/toolkits-sadi/ps2pdf"/>
+	</rdf:Description>
+</rdf:RDF>
+```
+With this bit of RDF, I can return query plans of SADI services, rather than OWLS.
+
+### Tim's Services
 [visko-planner.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/visko-planner.py) is a FAqT Selector Service that accepts "VisKo queries" and returns a service composition plan to achieve the requested visualization.
 
 * Deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/visko-planner
@@ -152,11 +166,9 @@ TODO: We want it to return something like:
 # TODO: plus anything that DataFAQs core needs!
 ```
 
-http://iw.cs.utep.edu/visko-web/ViskoServletManager?requestType=query-triple-store&query= sits behind http://iw.cs.utep.edu/visko-web/sparql-query.html
-
-
-Nick has the ps2pdf and pdf2png services hosted here: http://iw.cs.utep.edu:8080/toolkits-sadi/
-
+### Resources
+* http://iw.cs.utep.edu/visko-web/ViskoServletManager?requestType=query-triple-store&query= sits behind http://iw.cs.utep.edu/visko-web/sparql-query.html
+* Nick has the ps2pdf and pdf2png services hosted here: http://iw.cs.utep.edu:8080/toolkits-sadi/
 
 ### What is next
 
