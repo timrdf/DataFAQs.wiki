@@ -1,6 +1,6 @@
 ### What is first
 
-* [[Service Composition with DataFAQs]] - the generic functionality that this use case employes.
+* [[Service Composition with DataFAQs]] - the generic functionality that this use case employs.
 
 VisKo accepts queries, creates a visualization plan, and invokes it by composing web services.
 
