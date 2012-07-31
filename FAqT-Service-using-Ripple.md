@@ -28,3 +28,4 @@ and https://github.com/joshsh/ripple/wiki
 ### What's next
 
 * Configure a [[FAqT Brick]] to invoke your new Ripple FAqT Service.
+* A different way to implement a FAqT Service: [Beautiful Soup](FAqT Service using Beautiful Soup)
