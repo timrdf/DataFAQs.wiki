@@ -162,3 +162,4 @@ which tells us that prefix.cc doesn't have namespaces defined for four prefixed 
 ### What is next
 
 * Other ways to implement a [[FAqT Service]]
+* A different way to implement a FAqT Service: [Ripple](FAqT Service using Ripple)
