@@ -272,6 +272,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9228 visko-planner.py
 * 9229 w3c-mail-archives.py
 * 9230 w3c-mail-archives-per-month.py
+* 9231 w3c-mail-archives-message.py
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
