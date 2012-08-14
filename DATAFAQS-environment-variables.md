@@ -98,6 +98,12 @@ This is not implemented.
 
 ### DATAFAQS_LOG_DIR
 
+* [df-epoch.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-epoch.sh)
+* [df-load-triple-store.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-load-triple-store.sh)
+* [df-clear-triple-store.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-clear-triple-store.sh)
+
+If you don't care, set it with `/dev/null`; if you want to poke around, use `export DATAFAQS_LOG_DIR=`pwd``
+
 ### DATAFAQS_PROVENANCE_CODE_RAW_BASE
 
 The base URI for the version-controlled source code of the FAqT Services.
