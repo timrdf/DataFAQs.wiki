@@ -73,7 +73,7 @@ Nick has two sadi services that generate query plans, the first service describe
 **Second Service:** <http://iw.cs.utep.edu/visko-sadi/query-planner> accepts "visko-query:QueryPlanRequest" and returns a "visko-query:QueryPlan" containing a service composition chain to achieve the requested visualization.
 * Source Code: [QueryPlanner.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/planning/sadi/QueryPlanner.java)
 * Managed at [http://iw.cs.utep.edu/visko-sadi](http://iw.cs.utep.edu/visko-sadi)
-* The input to the planner [manylinesQueryPlanRequest-1.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest-1) asks for a postscript file to be viewed in Firefox
+* The input to the planner [manylinesQueryPlanRequest-1.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest-1.owl#manylinesQueryPlanRequest-1) asks for a postscript file to be viewed in Firefox
 * Planner is invoked with `curl -d @manylinesQueryPlanRequest-1.owl http://iw.cs.utep.edu/visko-sadi/query-planner`
 other services that require them.
 * Input:
