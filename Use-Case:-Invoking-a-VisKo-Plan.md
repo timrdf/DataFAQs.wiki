@@ -17,7 +17,7 @@ Notes at http://titanpad.com/ZeiMd7cOHj
 Nick has two sadi services that generate query plans, the first service described below consumes and generates RDF (based heavily on Prov-O) that Tim initially proposed in the initial discussion <http://titanpad.com/ZeiMd7cOHj>. The second service consumes and generates RDF based heavily on the new visko-query vocabulary.
 
 **First Service:** <http://iw.cs.utep.edu/visko-sadi/planner> accepts "visko-query:QueryPlanRequest" and returns a "visko-query:QueryPlan" containing a service composition chain to achieve the requested visualization.
-* Source Code: [QueryEngine.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/execution/sadi/QueryEngine.java)
+* Source Code: [QueryEngine.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/planning/sadi/QueryEngine.java)
 * Managed at [http://iw.cs.utep.edu/visko-sadi](http://iw.cs.utep.edu/visko-sadi)
 * The input to the planner [manylinesQueryPlanRequest.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest) asks for a postscript file to be viewed in Firefox
 * Planner is invoked with `curl -d @manylinesQueryPlanRequest.owl http://iw.cs.utep.edu/visko-sadi/planner`
@@ -71,7 +71,7 @@ Nick has two sadi services that generate query plans, the first service describe
 ***
 
 **Second Service:** <http://iw.cs.utep.edu/visko-sadi/query-planner> accepts "visko-query:QueryPlanRequest" and returns a "visko-query:QueryPlan" containing a service composition chain to achieve the requested visualization.
-* Source Code: [QueryPlanner.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/execution/sadi/QueryPlanner.java)
+* Source Code: [QueryPlanner.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/planning/sadi/QueryPlanner.java)
 * Managed at [http://iw.cs.utep.edu/visko-sadi](http://iw.cs.utep.edu/visko-sadi)
 * The input to the planner [manylinesQueryPlanRequest-1.owl](https://raw.github.com/nicholasdelrio/visko-rdf/master/rdf/queries/manylinesQueryPlanRequest.owl#manylinesQueryPlanRequest-1) asks for a postscript file to be viewed in Firefox
 * Planner is invoked with `curl -d @manylinesQueryPlanRequest-1.owl http://iw.cs.utep.edu/visko-sadi/query-planner`
