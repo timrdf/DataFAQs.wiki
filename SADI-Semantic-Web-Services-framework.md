@@ -82,6 +82,8 @@ To resolve it, run `sudo easy_install -U surf.sparql_protocol` (according to the
 Cosmin May 2012: You can submit all your questions to the SuRF mailing list: https://groups.google.com/group/surfrdf
 Less severe issues are likely to be solved fairly quickly. 
 
+Access rdflib's graph from a SuRF store with `store.reader.graph`
+
 ### rdflib
 
 sadi.py and SURF build on top of rdflib, an RDF api for python. See
