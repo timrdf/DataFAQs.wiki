@@ -14,7 +14,7 @@ How to use DataFAQs to implement the VisKo query submission and invocation. This
 Notes at http://titanpad.com/ZeiMd7cOHj
 
 ### Nick's Query Planners
-Nick has two sadi services that generate query plans, the first service described below consumes and generates RDF (based heavily on Prov-O) that Tim initially proposed in the initial discussion <http://titanpad.com/ZeiMd7cOHj>. The second service consumes and generates RDF based heavily on the new visko-query vocabulary.
+[Nick](http://trust.utep.edu/members/nick/) has two sadi services that generate query plans, the first service described below consumes and generates RDF (based heavily on Prov-O) that Tim initially proposed in the initial discussion <http://titanpad.com/ZeiMd7cOHj>. The second service consumes and generates RDF based heavily on the new visko-query vocabulary.
 
 **First Service:** <http://iw.cs.utep.edu/visko-sadi/planner> accepts "visko-query:QueryPlanRequest" and returns a "visko-query:QueryPlan" containing a service composition chain to achieve the requested visualization.
 * Source Code: [QueryEngine.java](https://github.com/nicholasdelrio/visko/blob/master/visko-sadi/src/main/java/edu/utep/trustlab/visko/planning/sadi/QueryEngine.java)
