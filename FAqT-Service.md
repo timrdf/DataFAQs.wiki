@@ -274,6 +274,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9230 w3c-mail-archives-per-month.py
 * 9231 w3c-mail-archives-message.py
 * 9232 via-hypermail/groups.py
+* 9233 by-ckan-installation.py
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
