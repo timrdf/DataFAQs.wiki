@@ -470,3 +470,4 @@ Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and
 * Some [[DataFAQs Core Services]] use the CKAN API or the semantic.ckan form to get dataset listings and descriptions.
 * [[FAqT Service]] if you're ready to write an evaluation service.
 * [[SADI Semantic Web Services framework]]
+* https://github.com/jimmccusker/twc-healthdata/wiki/Accessing-CKAN-listings discusses getting dataset listings from CKAN using semantic web principles (or lack thereof)
