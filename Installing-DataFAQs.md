@@ -21,4 +21,4 @@ requires rapper, csv2rdf4lod-automation, will likely require tdb
 
 * [[DATAFAQS environment variables]]
 * [[Prototype deployment details]]
-
+* [[Errors]] lists the ways to fix errors caused by missing dependencies.
