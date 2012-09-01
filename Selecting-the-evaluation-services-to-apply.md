@@ -13,7 +13,7 @@ The evaluation services to apply are selected using the following Core Services.
 
 ### What we will cover
 
-This page describes how to write an epoch configuration, which specifies evaluation services to apply and [datasets to analyze](Selecting the datasets to analyze). Here, we focus on selecting the evaluation services.
+This page describes how to write an epoch configuration, which specifies evaluation services to apply and [datasets to analyze](Selecting the datasets to analyze) during an evaluation epoch. Here, we focus on selecting the evaluation services.
 
 ### Let's get to it!
 
