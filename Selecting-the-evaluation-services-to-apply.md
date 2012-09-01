@@ -12,5 +12,5 @@ Configuring an evaluation involves [[Selecting the datasets to analyze]] and sel
 
 ### What is next
 
-* [[Selecting the datasets to analyze]]
+* [[Selecting the datasets to analyze]], the other half of configuring an evaluation epoch.
 * [[DataFAQs Core Services]] provides details for each core services' implementation.
