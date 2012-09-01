@@ -92,7 +92,7 @@ where {
 
 ### select-faqts/towards/ckan-group (3/4)
 
-Inspired by the datahub's [lod group](http://thedatahub.org/group/lodcloud) that contains datasets that intend to become part of the [lodcloud group](http://thedatahub.org/group/lodcloud) after official approval. Selecting datasets that intend to be part of a target group can be analyzed with evaluation services that reflect the requirements to be part of the group. Failing those evaluations gives a list of concrete problems to resolve.
+Inspired by the datahub's [lod group](http://thedatahub.org/group/lodcloud) that contains datasets that intend to become part of the [lodcloud group](http://thedatahub.org/group/lodcloud) after official approval. Selecting datasets that intend to be part of a target group can be analyzed with evaluation services that reflect the requirements to be part of the group. Failing those evaluations gives a list of concrete problems to resolve. DataFAQs can be very beneficial here, since the requirements to become part of a curated group are often poorly documented and not mechanically checked and monitored.
 
 ### select-faqts/visko-planner (4/4)
 
