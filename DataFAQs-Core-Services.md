@@ -100,7 +100,7 @@ Inspired by Nick Del Rio's visualization planner, which returns a plan of servic
 
 ## select-datasets (5)
 
-A _select-datasets_ service returns dcat:Datasets that will be evaluated by [[FAqT Service]] during a given evaluation epoch.
+A _select-datasets_ service returns dcat:Datasets that will be evaluated by [[FAqT Service]]s during a given evaluation epoch.
 
 ### select-datasets/identity (1/5)
 
