@@ -32,7 +32,7 @@ This is the simplest route, since you don't have to worry about publishing data 
 
 Take this route:
 
-* [Install DataFAQs](Installing DataFAQs) on your local machine or server
+* [Install DataFAQs](Installing DataFAQs) on your local machine or server.
     * [[Prototype deployment details]] walks through the steps we took to set everything up.
     * A list of [[Errors]] and their fixes might get you along a little faster.
 * Set up the [[DATAFAQS environment variables]] to specify some directory locations and processing options.
