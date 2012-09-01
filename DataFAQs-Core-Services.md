@@ -4,6 +4,8 @@
 * DataFAQs Core Services are SADI services, based on the [[SADI Semantic Web Services framework]].
 * DataFAQs Core Services are used to determine the [[FAqT Service]]s to apply during an evaluation.
 * DataFAQs Core Services are used to create [[FAqT Brick]]s.
+* [[Selecting the evaluation services to apply]] focuses on how to use DataFAQs Core Services.
+* [[Selecting the datasets to analyze]] focuses on how to use DataFAQs Core Services.
 
 ### What we will cover
 
@@ -328,5 +330,7 @@ Sample output 1:
 
 ### What's next
 
+* [[Selecting the evaluation services to apply]] focuses on how to use DataFAQs Core Services.
+* [[Selecting the datasets to analyze]] focuses on how to use DataFAQs Core Services.
 * [[FAqT Brick]], the accumulation of evaluations that is configured by invoking DataFAQs Core Services.
 * DataFAQs Core Services are invoked to determine which components should be included in the **dataset** and **faqt** dimensions of a [[FAqT Brick]]'s epoch slice.
