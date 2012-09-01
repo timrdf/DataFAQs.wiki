@@ -139,7 +139,7 @@ Sample output ([drug-molecules.ttl.out](https://github.com/timrdf/DataFAQs/blob/
 
 ### select-datasets/via-sparql-query (2/5)
 
-[services/sadi/core/select-datasets/via-sparql-query.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/via-sparql-query.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/via-sparql-query and does TODO.
+[services/sadi/core/select-datasets/via-sparql-query.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/via-sparql-query.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/via-sparql-query and does TODO. The example below SHOWs.
 
 * **input class**: datafaqs:QueryToApply
 * **output class**: datafaqs:DatasetCollection
