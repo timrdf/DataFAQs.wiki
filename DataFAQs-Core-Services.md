@@ -41,7 +41,7 @@ A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the dcat:D
 
 ### select-faqts/identity (1/4)
 
-[services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/datafaqs/core/select-faqts/identity and allows you to list the FAqT services directly.
+[services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/identity and allows you to list the FAqT services directly.
 
 * **input class**: datafaqs:FAqTService
 * **output class**: datafaqs:FAqTServiceCollection
