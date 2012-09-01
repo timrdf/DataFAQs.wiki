@@ -8,7 +8,7 @@ The following Core Services can be used to select the evaluation services to app
 * select-datasets/by-ckan-group
 * select-datasets/by-ckan-installation
 * select-datasets/by-ckan-tag
-* select-datasets/identity.
+* select-datasets/identity
 * select-datasets/via-sparql-query
 
 ### What we will cover
