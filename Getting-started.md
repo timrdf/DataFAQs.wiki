@@ -35,10 +35,9 @@ Take this route:
 * DataFAQs runs server side, so you'll have to [install it](Installing DataFAQs).
 * [[Prototype deployment details]] walks through the steps we took to set everything up.
 * [[DATAFAQS environment variables]] are used to specify some directory locations and processing options.
-* Once installed, you can create a [[FAqT Brick]] to run an analysis with a default configuration.
-    * Write an epoch configuration composed of [[DataFAQs Core Services]] to select the evaluation services and the datasets to analyze.
-    * Run an epoch
-    * Look at the results
+* Write an epoch configuration composed of [[DataFAQs Core Services]] to select the evaluation services and the datasets to analyze.
+* Run an epoch to start your analyses, stored in a [[FAqT Brick]].
+* Look at the results.
 * A list of [[Errors]] and fixes might get you along a little faster.
 
 ### I want to evaluate my own datasets with others' existing services
