@@ -17,7 +17,7 @@ This page describes how to write an epoch configuration, which specifies evaluat
 
 ### Let's get to it!
 
-The process to select evaluation services and datasets is encoded in an **epoch configuration**, which is an RDF description that uses the [PROV-O](http://www.w3.org/TR/prov-o/) vocabulary, among others. All 
+The process used to select evaluation services and datasets is prescribed in an **epoch configuration**, which is an RDF description that uses the [PROV-O](http://www.w3.org/TR/prov-o/) vocabulary, among others. All **FAqT Service Selectors** follow the same simple pattern. First, they accept an RDF graph via HTTP post. Next, they return an RDF description of the [[FAqT Service]]s to use in the evaluation epoch. The structure of the RDF that goes to each FAqT Service Selector can vary depending on what it does, but all of their output is structured in the exact same way.
 
 
 ### What is next
