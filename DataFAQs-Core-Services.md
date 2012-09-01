@@ -158,6 +158,8 @@ Sample output 1:
 todo
 ```
 
+Note: make sure that the SD modeling conforms to the [example approved by Greg](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/provenance/named-graph-derivation-materials/sample-inputs/golfers.ttl).
+
 ### select-datasets/by-ckan-group (3/5)
 
 * **input class**: datafaqs:CKANGroup
