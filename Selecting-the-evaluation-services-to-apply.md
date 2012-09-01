@@ -3,7 +3,7 @@
 * [[Getting started]] lets you find the right series of documentation pages based on what you're looking to get out of DataFAQs.
 * [[Selecting the datasets to analyze]], the other half of configuring an evaluation epoch.
 
-The following Core Services can be used to select the evaluation services that will be applied during an evaluation epoch. Details on each are provided at [[DataFAQs Core Services]].
+The following Core Services can be used to select the evaluation services to apply during an evaluation epoch. Details on each are provided at [[DataFAQs Core Services]].
 
 * select-datasets/by-ckan-group
 * select-datasets/by-ckan-installation
