@@ -53,7 +53,7 @@ Sample input 1 ([max-1-topic-tag.ttl](https://github.com/timrdf/DataFAQs/blob/ma
 <http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/lodcloud/max-1-topic-tag> a datafaqs:FAqTService . 
 ```
 
-Sample output 1:
+Sample output 1 ([max-1-topic-tag.ttl.out](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity-materials/sample-inputs/max-1-topic-tag.ttl.out):
 
 ```
 <http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/lodcloud/max-1-topic-tag> 
