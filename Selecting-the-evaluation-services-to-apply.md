@@ -41,6 +41,6 @@ To illustrate the common output, we'll show two configurations that use two diff
 
 ### What is next
 
-* There are at least a dozen real examples of epoch configurations at [doc/examples/*/*/epoch.ttl](https://github.com/timrdf/DataFAQs/tree/master/doc/examples).
+* There are at least a dozen real examples of epoch configurations at [doc/examples/\*/\*/epoch.ttl](https://github.com/timrdf/DataFAQs/tree/master/doc/examples).
 * [[Selecting the datasets to analyze]], the other half of configuring an evaluation epoch.
 * [[DataFAQs Core Services]] provides details for each core services' implementation.
