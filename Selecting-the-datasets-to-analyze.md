@@ -1,5 +1,7 @@
 ### What is first
 
+* [[Selecting the datasets to analyze]], the other half of configuring an evaluation epoch.
+
 ### What we'll cover
 
 ### Let's get to it!
