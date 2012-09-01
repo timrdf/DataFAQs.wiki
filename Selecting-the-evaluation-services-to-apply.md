@@ -17,7 +17,7 @@ This page describes how to write an epoch configuration, which specifies evaluat
 
 ### Let's get to it!
 
-The process to select evaluation services and datasets is encoded in an **epoch configuration**, which is an RDF description that uses the [PROV-O](http://www.w3.org/TR/prov-o/) vocabulary, among others.
+The process to select evaluation services and datasets is encoded in an **epoch configuration**, which is an RDF description that uses the [PROV-O](http://www.w3.org/TR/prov-o/) vocabulary, among others. All 
 
 
 ### What is next
