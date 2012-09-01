@@ -5,11 +5,11 @@
 
 The following Core Services can be used to select the evaluation services to apply during an evaluation epoch. Details on each are provided at [[DataFAQs Core Services]].
 
+* select-datasets/identity
+* select-datasets/via-sparql-query
 * select-datasets/by-ckan-group
 * select-datasets/by-ckan-installation
 * select-datasets/by-ckan-tag
-* select-datasets/identity
-* select-datasets/via-sparql-query
 
 ### What we will cover
 
