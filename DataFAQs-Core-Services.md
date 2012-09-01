@@ -35,11 +35,11 @@ The following namespaces are used throughout this page:
 @prefix rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 ```
 
-## select-faqts (2)
+## select-faqts (4)
 
 A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the dcat:Datasets during this epoch slice.
 
-### select-faqts/identity (1/2)
+### select-faqts/identity (1/4)
 
 [services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/datafaqs/core/select-faqts/identity and allows you to list the FAqT services directly.
 
@@ -61,7 +61,7 @@ Sample output 1:
    dcterms:hasPart <http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/lodcloud/max-1-topic-tag> .
 ```
 
-### select-faqts/via-sparql-query (2/2)
+### select-faqts/via-sparql-query (2/4)
 
 [services/sadi/core/select-faqts/via-sparql-query](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/via-sparql-query.rpy) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/via-sparql-query and accepts an RDF description of a SPARQL query to apply, and where to apply it.
 
@@ -89,6 +89,14 @@ where {
                moby:objectType datafaqs:EvaluatedDataset;
 ...
 ```
+
+### select-faqts/towards/ckan-group (3/4)
+
+Inspired by the datahub's 'lod' group that intends to become the 'lodcloud' group after official approval.
+
+### select-faqts/visko-planner (4/4)
+
+Inspired by Nick Del Rio's visualization planner, which returns a plan of services that can be composed to obtain a visualization suiting the requested characteristics. This will lead to DataFAQs composing services instead of performing the evaluations in parallel.
 
 ## select-datasets (5)
 
