@@ -39,6 +39,7 @@ Take this route:
 * Write an epoch configuration to [select the evaluation services to inspect](Selecting the evaluation services to apply) and the [datasets to analyze](Selecting the datasets to analyze).
 * Run an epoch to start your analyses, storing the results in a [[FAqT Brick]].
 * Look at the results (by SPARQL-querying the FAqT Brick or using the [default views](FAqT Brick Explorer)).
+* **Repeat** the analysis every day, and watch the quality of your data grow!
 
 
 ### I want to evaluate my own datasets with others' existing services
