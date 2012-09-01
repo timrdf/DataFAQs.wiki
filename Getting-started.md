@@ -36,7 +36,7 @@ Take this route:
     * [[Prototype deployment details]] walks through the steps we took to set everything up.
     * A list of [[Errors]] and their fixes might get you along a little faster.
 * Set up the [[DATAFAQS environment variables]] to specify some directory locations and processing options.
-* Write an epoch configuration to compose [[DataFAQs Core Services]], which [select the evaluation services to inspect](Selecting the evaluation services to apply) and the [datasets to analyze](Selecting the datasets to analyze).
+* Write an epoch configuration to [select the evaluation services to inspect](Selecting the evaluation services to apply) and the [datasets to analyze](Selecting the datasets to analyze).
 * Run an epoch to start your analyses, storing the results in a [[FAqT Brick]].
 * Look at the results (by SPARQL-querying the FAqT Brick or using the default views).
 
