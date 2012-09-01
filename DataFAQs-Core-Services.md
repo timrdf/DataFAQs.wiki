@@ -123,7 +123,7 @@ Sample input 1 ([drug-molecules.ttl](https://github.com/timrdf/DataFAQs/blob/mas
 ...
 ```
 
-Sample output:
+Sample output ([drug-molecules.ttl.out](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity-materials/sample-inputs/drug-molecules.ttl.out)):
 
 ```
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
