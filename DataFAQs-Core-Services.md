@@ -7,7 +7,7 @@
 
 ### What we'll cover
 
-This page provides details for each of the DataFAQs Core Services, which are used to determine [which evaluation services to apply](Selecting the evaluation services to apply) and [which datasets to analyze](Selecting the datasets to analyze) during a given evaluation epoch. Five different **Dataset Selectors** can provide "lists" of datasets that should be evaluated during a given epoch, four **FAqT Service Selectors** can provide "lists" of evaluation services that can be applied to a dataset during a given epoch, and X **Dataset Referencers** can provide pointers to other URLs that describe the dataset, and Y **Dataset Augmenters** provide supplemental dataset descriptions that can be used during evaluation.
+This page provides details for each of the DataFAQs Core Services, which are used to determine [which evaluation services to apply](Selecting the evaluation services to apply) and [which datasets to analyze](Selecting the datasets to analyze) during a given evaluation epoch. Five different **Dataset Selectors** can provide "lists" of datasets that should be evaluated during a given epoch, four **FAqT Service Selectors** can provide "lists" of evaluation services that can be applied to a dataset during a given epoch, X **Dataset Referencers** can provide pointers to other URLs that describe the dataset, and Y **Dataset Augmenters** provide supplemental dataset descriptions that can be used during evaluation.
 
 For each of the Core Services (FAqT Service Selectors, Dataset Selectors, Dataset Referencer, an Dataset Augmenters) we'll show each of the showing:
 
