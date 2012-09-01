@@ -2,7 +2,7 @@
 
 * [[Getting started]]
 * [[DataFAQs Core Services]] are used to select the evaluation services that will be applied.
-* [[Selecting the datasets to analyze]]
+* [[Selecting the datasets to analyze]], the other half of configuring an evaluation epoch.
 
 ### What we'll cover
 
