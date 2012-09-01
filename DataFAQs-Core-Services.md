@@ -37,7 +37,7 @@ The following namespaces are used throughout this page:
 
 ## select-faqts (4)
 
-A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the dcat:Datasets during this epoch slice.
+A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the dcat:Datasets during the given evaluation epoch.
 
 ### select-faqts/identity (1/4)
 
