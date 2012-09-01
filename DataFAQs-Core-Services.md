@@ -137,9 +137,6 @@ Sample output ([drug-molecules.ttl.out](https://github.com/timrdf/DataFAQs/blob/
 ...
 ```
 
-The void:Datasets to evaluate are provided by a *select-datasets* service.
-
-
 ### select-datasets/via-sparql-query (2/5)
 
 [services/sadi/core/select-datasets/via-sparql-query.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/via-sparql-query.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/via-sparql-query and does TODO.
