@@ -28,7 +28,7 @@ Do you want to get your feet wet?
 
 We hope you do!
 
-This is the simplest route, since you don't have to worry about publishing data or writing an evaluation service. After you finish this, hopefully you'll want to move on to analyze your own datasets or [write an evaluation service](FAqT Service) to reflect an quality characteristic that you think is important for others to know and use against their datasets.
+This is the simplest route, since you don't have to worry about publishing data or writing an evaluation service. After you finish this, hopefully you'll want to move on to analyze your own datasets or [write an evaluation service](FAqT Service) to reflect a quality characteristic that you think is important for others to know and use against their datasets.
 
 Take this route:
 
