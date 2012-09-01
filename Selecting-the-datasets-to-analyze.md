@@ -7,6 +7,8 @@
 
 ### Let's get to it!
 
+The discussion here will mirror [[Selecting the evaluation services to apply]]
+
 ### What is next
 
 * [[Selecting the evaluation services to apply]], the other half of configuring an evaluation epoch.
