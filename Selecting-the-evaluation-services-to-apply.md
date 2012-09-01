@@ -35,7 +35,7 @@ graph comes out
 
 The structure of the RDF that goes to each FAqT Service Selector can vary depending on what the selector service does, but all of the services' output is structured in the exact same way. For example, the RDF POSTed to *select-datasets/identity* requires descriptions of the [[FAqT Service]] to select, while the RDF POSTed to *select-datasets/via-sparql-query* requires a description of a SPARQL query to execute and the endpoint to query. Meanwhile, both services return the same RDF structure (using the [dcterms](http://prefix.cc/dcterms):[hasPart](http://dublincore.org/documents/dcmi-terms/#terms-hasPart) property to list the FAqT services). 
 
-Using this simple pattern allows the core DataFAQs engine to generically perform the evaluation epoch. Anyone can implement new FAqT Service Selectors and they can be used without changing the core engine -- simply mention it in the epoch configuration and it will be used!
+Using this simple pattern allows the core DataFAQs engine to generically perform the evaluation epoch. Any newly implemented FAqT Service Selector that follows this pattern can be used without changing the core engine -- simply mention it in the epoch configuration and it will be used!
 
 To illustrate the common output, we'll show two configurations that use two different FAqT Service Selectors to obtain a list of [[FAqT Service]]s. After determining the evaluation services, the datasets to analyze will also be determined, but that is described [elsewhere](Selecting the datasets to analyze).
 
