@@ -6,4 +6,5 @@
 
 ### What is next
 
-* [[Selecting the evaluation services to apply]]
+* [[Selecting the evaluation services to apply]], the other half of configuring an evaluation epoch.
+* [[DataFAQs Core Services]] provides details for each core services' implementation.
