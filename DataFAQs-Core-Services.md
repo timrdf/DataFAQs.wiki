@@ -20,11 +20,9 @@ So,
 
 ### Let's get to it!
 
-[services/sadi/core](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/core) holds the implementations for the DataFAQs Core Services.
-
 DataFAQs Core Services are [SADI](SADI Semantic Web Services framework) services, so to understand what they do we need to understand the RDF instance data that they accept and return. This page outlines each DataFAQs Core Service, links to any deployed instances of the service, cites the input and output classes, and provides sample input and output instance data. 
 
-All six DataFAQs Core Services described on this page are listed in the [SADI registry](http://sadiframework.org/registry/services/) and available for SPARQL query from <http://biordf.net/sparql>'s named graph `http://sadiframework.org/registry/`. http://aquarius.tw.rpi.edu/projects/datafaqs/configure-epoch is an initial interface to configure an epoch slice by selecting services to list FAqT evaluation services and datasets to evaluate.
+All twelve DataFAQs Core Services described on this page are listed in the [SADI registry](http://sadiframework.org/registry/services/) and available for SPARQL query from <http://biordf.net/sparql>'s named graph `http://sadiframework.org/registry/`. [services/sadi/core](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/core) holds the implementations for the DataFAQs Core Services. http://aquarius.tw.rpi.edu/projects/datafaqs/configure-epoch is an initial interface to configure an epoch slice by selecting services to list FAqT evaluation services and datasets to evaluate.
 
 The following namespaces are used throughout this page:
 
