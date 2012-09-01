@@ -1,9 +1,9 @@
 ### What is first
 
 * [[Getting started]] lets you find the right series of documentation pages based on what you're looking to get out of DataFAQs.
-* DataFAQs Core Services are used to create [[FAqT Brick]]s.
 * DataFAQs Core Services are SADI services, based on the [[SADI Semantic Web Services framework]].
 * DataFAQs Core Services are used to determine the [[FAqT Service]]s to apply during an evaluation.
+* DataFAQs Core Services are used to create [[FAqT Brick]]s.
 
 ### What we'll cover
 
