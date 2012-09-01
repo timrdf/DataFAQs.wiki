@@ -1,6 +1,6 @@
 ### What is first
 
-* [[Getting started]]
+* [[Getting started]] lets you find the right series of documentation pages based on what you're looking to get out of DataFAQs.
 * [[DataFAQs Core Services]] are used to select the evaluation services that will be applied.
 * [[Selecting the datasets to analyze]], the other half of configuring an evaluation epoch.
 
