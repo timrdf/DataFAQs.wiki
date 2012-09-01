@@ -7,14 +7,18 @@
 
 ### What we'll cover
 
-We cover the core services that are used to compose a list of datasets to evaluate and a list of evaluation services to perform the evaluations. There are two FAqT Service Selectors, four Dataset Selectors, and one Dataset Referencer, and we'll cover each by showing:
+This page provides details for each of the DataFAQs Core Services, which are used to determine [which evaluation services to apply](Selecting the evaluation services to apply) and [which datasets to analyze](Selecting the datasets to analyze). Five different **Dataset Selectors** can provide "lists" of datasets that should be evaluated during a given epoch, four **FAqT Service Selectors** can provide "lists" of evaluation services that can be applied to a dataset during a given epoch, and X **Dataset Referencers** can provide pointers to other URLs that describe the dataset, and Y **Dataset Augmenters** provide supplemental dataset descriptions that can be used during evaluation.
 
-* their source code, 
-* what they do, 
-* where they are deployed and can be invoked, and 
-* an example use 
+For each of the Core Services (FAqT Service Selectors, Dataset Selectors, Dataset Referencer, an Dataset Augmenters) we'll show each of the showing:
 
-### Let's get to it
+* what it does, 
+* how to use it (with an example), 
+* where its source code lives, 
+* where it is deployed (so you can call it right now, if you like)
+
+So, 
+
+### Let's get to it!
 
 [services/sadi/core](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/core) contains the DataFAQs Core Services. DataFAQs Core Services are invoked to determine which components should be included in the **dataset** and **faqt** dimensions of a [[FAqT Brick]]'s epoch slice.
 
