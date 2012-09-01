@@ -100,6 +100,8 @@ Inspired by Nick Del Rio's visualization planner, which returns a plan of servic
 
 ## select-datasets (5)
 
+A _select-datasets_ service returns dcat:Datasets that will be evaluated by [[FAqT Service]] during a given evaluation epoch.
+
 ### select-datasets/identity (1/5)
 
 [services/sadi/core/select-datasets/identity](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/identity.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/identity and returns the list of datasets that it is given. The example below receives the datasets and returns the same instances.
