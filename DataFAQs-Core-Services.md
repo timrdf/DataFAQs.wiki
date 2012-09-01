@@ -41,7 +41,7 @@ A _select-faqts_ service returns [[FAqT Service]]s that will evaluate the dcat:D
 
 ### select-faqts/identity (1/4)
 
-[services/sadi/core/select-faqts/identity.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.rpy) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/identity and allows you to list the FAqT services directly. Although this is the most straightforward way to list the evaluation services that should be used, it can become cumbersome to explicitly maintain a large and dynamic list. Subsequent FAqT Service Selectors can be used to list according to queries.
+[services/sadi/core/select-faqts/identity.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/identity.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/identity and allows you to list the FAqT services directly. Although this is the most straightforward way to list the evaluation services that should be used, it can become cumbersome to explicitly maintain a large and dynamic list. Subsequent FAqT Service Selectors can be used to list according to queries.
 
 * **input class**: datafaqs:FAqTService
 * **output class**: datafaqs:FAqTServiceCollection
@@ -63,7 +63,7 @@ Sample output 1 ([max-1-topic-tag.ttl.out](https://github.com/timrdf/DataFAQs/bl
 
 ### select-faqts/via-sparql-query (2/4)
 
-[services/sadi/core/select-faqts/via-sparql-query](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/via-sparql-query.rpy) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/via-sparql-query and accepts an RDF description of a SPARQL query to apply, and where to apply it.
+[services/sadi/core/select-faqts/via-sparql-query](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-faqts/via-sparql-query.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-faqts/via-sparql-query and accepts an RDF description of a SPARQL query to apply, and where to apply it.
 
 * **input class**: datafaqs:QueryToApply
 * **output class**: datafaqs:FAqTServiceCollection
@@ -170,7 +170,7 @@ Sample input 1 ([thedatahub-datafaqs.ttl](https://github.com/timrdf/DataFAQs/blo
 
 
 
-[services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.rpy) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/by-ckan-group and returns the list of datasets that are in a CKAN group at thedatahub.org. The first example below receives the datasets in the "datafaqs" group on ckan.org, while the second receives the datasets in the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)).
+[services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/by-ckan-group and returns the list of datasets that are in a CKAN group at thedatahub.org. The first example below receives the datasets in the "datafaqs" group on ckan.org, while the second receives the datasets in the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)).
 
 `curl -H "Content-type: text/turtle" -d ' <http://ckan.net/group/datafaqs> a <http://purl.org/twc/vocab/datafaqs#CKANGroup> .'  http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/by-ckan-group` gives:
 
@@ -232,7 +232,7 @@ Sample input 1 ([ckan-lod.ttl](https://github.com/timrdf/DataFAQs/blob/master/se
 * **input class**: moat:Tag
 * **output class**: moat:Tag
 
-[services/sadi/core/select-datasets/by-ckan-tag](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-tag.rpy) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/by-ckan-tag and returns the list of datasets in thedatahub.org that are tagged with the given moat:Tag. The first example below receives the datasets with the "lod" tag on ckan.org, this tag is used for datasets that are on their way to being the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)) after they meet certain criteria.
+[services/sadi/core/select-datasets/by-ckan-tag](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-tag.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/by-ckan-tag and returns the list of datasets in thedatahub.org that are tagged with the given moat:Tag. The first example below receives the datasets with the "lod" tag on ckan.org, this tag is used for datasets that are on their way to being the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)) after they meet certain criteria.
 
 `curl -H "Content-type: text/turtle" @ckan-lod.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/by-ckan-tag`
 
@@ -283,7 +283,7 @@ _augment-datasets_ accept void:Datasets and return references to other locations
 
 ### augment-datasets/with-preferred-uri-and-ckan-meta-void (1/1)
 
-[services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void.rpy) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void and includes two references if available. The first is the con:preferredURI of the dataset and the second is the VoID file. Both of these are drawn from the original CKAN description.
+[services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void and includes two references if available. The first is the con:preferredURI of the dataset and the second is the VoID file. Both of these are drawn from the original CKAN description.
 
 * **input class**: dcat:Dataset
 * **output class**: datafaqs:WithReferences
