@@ -19,6 +19,8 @@ requires rapper, csv2rdf4lod-automation, will likely require tdb
 
 #### Installing faqt.py
 
+faqt.py extends sadi.py to provide additional service metadata and provenance. You need to install it if you are developing or deploying a [[FAqT Service]].
+
 ```
 bash-3.2$ easy_install https://github.com/timrdf/DataFAQs/raw/master/packages/faqt.python/dist/faqt-0.0.1-py2.7.egg
 
