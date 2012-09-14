@@ -55,6 +55,21 @@ Installed /usr/lib/python2.7.2/site-packages/isodate-0.4.8-py2.7.egg
 Finished processing dependencies for faqt==0.0.1
 ```
 
+DataFAQs maintains a [copy](https://github.com/timrdf/DataFAQs/raw/master/lib/sadi.python/sadi-0.1.5-py2.7.egg) of sadi.py that may be ahead of the [release on google code](http://code.google.com/p/sadi/downloads/list).
+
+```
+bash-3.2$ easy_install https://github.com/timrdf/DataFAQs/raw/master/lib/sadi.python/sadi-0.1.5-py2.7.egg
+Downloading https://github.com/timrdf/DataFAQs/raw/master/lib/sadi.python/sadi-0.1.5-py2.7.egg
+Processing sadi-0.1.5-py2.7.egg
+creating /usr/lib/python2.7.2/site-packages/sadi-0.1.5-py2.7.egg
+Extracting sadi-0.1.5-py2.7.egg to /usr/lib/python2.7.2/site-packages
+Adding sadi 0.1.5 to easy-install.pth file
+
+Installed /usr/lib/python2.7.2/site-packages/sadi-0.1.5-py2.7.egg
+Processing dependencies for sadi==0.1.5
+Finished processing dependencies for sadi==0.1.5
+```
+
 
 ### What's next
 
