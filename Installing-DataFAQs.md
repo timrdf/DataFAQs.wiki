@@ -19,7 +19,7 @@ requires rapper, csv2rdf4lod-automation, will likely require tdb
 
 #### Installing faqt.py
 
-faqt.py extends sadi.py to provide additional service metadata and provenance. You need to install it if you are developing or deploying a [[FAqT Service]]. If you need to avoid installing it as root, check out this [blog](http://www.astropython.org/tutorial/2010/1/User-rootsudo-free-installation-of-Python-modules) to see what to put into `~/.pydistutils.cfg` and how to add to your `PYTHONPATH` shell variable.
+faqt.py extends sadi.py to provide additional service metadata and provenance. You need to install it if you are developing or deploying a [[FAqT Service]]. If you need to avoid installing python libraries as root, check out this [blog](http://www.astropython.org/tutorial/2010/1/User-rootsudo-free-installation-of-Python-modules) to see what to put into `~/.pydistutils.cfg` and how to add to your `PYTHONPATH` shell variable.
 
 ```
 bash-3.2$ easy_install https://github.com/timrdf/DataFAQs/raw/master/packages/faqt.python/dist/faqt-0.0.1-py2.7.egg
