@@ -72,6 +72,21 @@ Processing dependencies for sadi==0.1.5
 Finished processing dependencies for sadi==0.1.5
 ```
 
+#### Installing ckanclient.py
+
+Find the latest tarball from [python.org](http://pypi.python.org/pypi/ckanclient), and easy_install it:
+
+```
+easy_install http://pypi.python.org/packages/source/c/ckanclient/ckanclient-0.10.tar.gz#md5=3056f44374d369887d87882c879a1a86
+
+Processing ckanclient-0.10.tar.gz
+...
+
+Installed /usr/lib/python2.7.2/site-packages/ckanclient-0.10-py2.7.egg
+Processing dependencies for ckanclient==0.10
+Finished processing dependencies for ckanclient==0.10
+```
+
 
 ### What's next
 
