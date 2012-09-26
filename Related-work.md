@@ -69,6 +69,12 @@ http://hcls.sindicetech.com/explore/
 
 http://linkeddata.informatik.hu-berlin.de/uridbg/
 
+LOV:
+
+* http://lov.okfn.org/dataset/lov/details/vocabulary_foaf.html
+* http://lov.okfn.org/dataset/lov/stats/
+
+State of LOD: http://www4.wiwiss.fu-berlin.de/lodcloud/state/#terms links into ckan.
 
 #### Webtest
 
