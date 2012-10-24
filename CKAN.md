@@ -465,6 +465,11 @@ from ckan-sadi import *
 
 Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and extend that class as you show below, then have your classes extend that one.
 
+
+### Misc CKAN bits
+
+https://github.com/okfn/ckan/blob/master/ckan/lib/accept.py handles conneg to CKAN URIs.
+
 ### What's next
 
 * Some [[DataFAQs Core Services]] use the CKAN API or the semantic.ckan form to get dataset listings and descriptions.
