@@ -80,6 +80,8 @@ http://ckan.org/2011/07/05/google-refine-extension-for-ckan/
 
 * http://code.google.com/p/logmap-matcher/
 
+CKAN already supports describing datasets in RDFa by using some commonly used vocabularies (e.g. DCat [1]). See an example by taking the URL of any dataset in CKAN and pasting it into the RDFa Distiller [2]. Given that the European Comission ADMS Working Group has recently published the related Reposiotry, Asset, Distribution (RADion) vocabulary [3][4], I wonder if CKAN should support this vocabulary in RDFa as well. What do you think about RADion? Were any of you involved in its development? [1] http://www.w3.org/TR/vocab-dcat/ [2] http://www.w3.org/2007/08/pyRdfa/ [3] https://joinup.ec.europa.eu/asset/radion/home [4] http://www.w3.org/ns/radion Augusto Herrmann Open Data Team - dados.gov.br
+
 #### Webtest
 
 There are quite a few testing frameworks available but I think only two major once make sense for ckan. The first is Twill and the second is WebTest.
