@@ -78,6 +78,8 @@ State of LOD: http://www4.wiwiss.fu-berlin.de/lodcloud/state/#terms links into c
 
 http://ckan.org/2011/07/05/google-refine-extension-for-ckan/
 
+* http://code.google.com/p/logmap-matcher/
+
 #### Webtest
 
 There are quite a few testing frameworks available but I think only two major once make sense for ckan. The first is Twill and the second is WebTest.
