@@ -84,6 +84,14 @@ CKAN already supports describing datasets in RDFa by using some commonly used vo
 
 http://oeg-lia3.dia.fi.upm.es/oops/index-content.jsp
 
+
+query by temporal factors later, for example: 1) how the graph changed between 20th October 2012 to 30th October
+2012. I want to see all updates. 2) Snapshot of a particular node on 20th July 2012, 25th July 2012, etc.:
+
+* http://mementoweb.org
+* http://arxiv.org/abs/1003.3661
+* https://datatracker.ietf.org/doc/draft-vandesompel-memento/ (There is a DBpedia archive accessible via the Memento protocol: http://mementoweb.org/depot/native/dbpedia/ )
+
 #### Webtest
 
 There are quite a few testing frameworks available but I think only two major once make sense for ckan. The first is Twill and the second is WebTest.
