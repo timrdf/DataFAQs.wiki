@@ -22,6 +22,8 @@ Aidan Hogan, Jürgen Umbrich, Andreas Harth, Richard Cyganiak, Axel Polleres, St
 
 http://en.wikipedia.org/wiki/OntoClean
 
+[http://www.w3.org/mid/20121110174140.Horde.9G1LZT3WcOlQnnW0Ji6neCA@webmail.ics.forth.gr LDBC project]
+
 ### Tools
 
 
