@@ -171,6 +171,9 @@ thorough detail.
 
 ### Conferences and Workshops 
 
+ISWC 2012:
+* http://iswc2012.semanticweb.org/sites/default/files/76490417.pdf
+
 http://www.iaria.org/conferences2013/CfPWEB13.html
 
 18th International Conference on Knowledge Engineering and Knowledge Management (EKAW 2012) National University of Ireland Galway Quadrangle October 8-12, 2012. http://ekaw2012.ekaw.org
