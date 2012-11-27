@@ -99,6 +99,8 @@ query by temporal factors later, for example: 1) how the graph changed between 2
 * http://arxiv.org/abs/1003.3661
 * https://datatracker.ietf.org/doc/draft-vandesompel-memento/ (There is a DBpedia archive accessible via the Memento protocol: http://mementoweb.org/depot/native/dbpedia/ )
 
+[EARL [2] ReSpec HTML+RDFa rollup reports](http://www.w3.org/mid/E417CE81-9552-421F-816B-EEA87FA23B36@greggkellogg.net)
+
 #### Webtest
 
 There are quite a few testing frameworks available but I think only two major once make sense for ckan. The first is Twill and the second is WebTest.
