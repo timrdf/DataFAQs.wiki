@@ -240,3 +240,12 @@ We stubbed in something
 <http://logd.tw.rpi.edu/lab/project/logd_internaltional_ogd_catalog/metadata_design>
 
 http://eprints.soton.ac.uk/340068/
+
+Ontology Support for Influenza Research and Surveillance, Joanne Luciano, PhD, Lynette Hirschman, PhD, Marc Colosimo, PhD. Approved for Public Release; Distribution Unlimited. 28 April 2008 Case Number 08-0738
+http://www.ebi.ac.uk/industry/Documents/workshop-materials/DiseaseOntologiesAndInformation190608/The%20Influenza%20Infectious%20Disease%20Ontology%20(I-IDO)%20-%20Joanne%20Luciano.pdf
+
+THE EVALUATION OF ONTOLOGIES: Toward Improved Semantic Interoperability
+Leo Obrst, Werner Ceusters, Inderjeet Mani, Steve Ray, Barry Smith in C. Baker and K.-H. Cheung, ed., Semantic Web: Revolutionizing Knowledge Discovery in the Life Sciences, New York: Springer Verlag, 2006, 139-158.
+Chapter 6  http://ontology.buffalo.edu/smith/articles/EvaluationOfOntologies.pdf
+
+A SURVEY OF ONTOLOGY EVALUATION TECHNIQUES Janez Brank, Marko Grobelnik, Dunja Mladenić, http://eprints.pascal-network.org/archive/00001198/01/BrankEvaluationSiKDD2005.pdf
