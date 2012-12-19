@@ -468,7 +468,8 @@ Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and
 
 ### Misc CKAN bits
 
-https://github.com/okfn/ckan/blob/master/ckan/lib/accept.py handles conneg to CKAN URIs.
+* https://github.com/okfn/ckan/blob/master/ckan/lib/accept.py handles conneg to CKAN URIs.
+* http://docs.ckan.org/en/latest/linked-data-and-rdf.html
 
 ### What's next
 
