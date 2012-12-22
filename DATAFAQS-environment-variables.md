@@ -120,7 +120,7 @@ Done once within console.sh:
 Please specify values for the following variables:
 Repository ID [native]:          spo-balance    
 Repository title [Native store]: spo-balance
-Triple indexes [spoc,posc]:      spoc,posc
+Triple indexes [spoc,posc]:      spoc,posc,cspo,cpos,cops,cosp,opsc,ospc
 Repository created
 ```
 
