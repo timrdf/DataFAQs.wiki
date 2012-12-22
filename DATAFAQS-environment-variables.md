@@ -94,7 +94,26 @@ This reuses the [settings from csv2rdf4lod-automation](https://github.com/timrdf
 
 ### DATAFAQS_PUBLISH_ALLEGROGRAPH
 
-This is not implemented.
+This is not implemented. TLDR.
+
+### DATAFAQS_PUBLISH_SESAME
+
+* `DATAFAQS_PUBLISH_SESAME_HOME='~/utilities/sesame/openrdf-sesame-2.6.10/'`
+* `DATAFAQS_PUBLISH_SESAME_SERVER='http://localhost:8080/openrdf-sesame'`
+* `DATAFAQS_PUBLISH_SESAME_REPOSITORY_ID='spo-balance'`
+
+load input_112b6d7443852b15aa3153fa41d7ebf3.rdf into http://xmlns.com/foaf/0.1 .
+
+clear http://xmlns.com/foaf/0.1 .
+
+```
+> create native.
+Please specify values for the following variables:
+Repository ID [native]:          spo-balance    
+Repository title [Native store]: spo-balance
+Triple indexes [spoc,posc]:      spoc,posc
+Repository created
+```
 
 ### DATAFAQS_LOG_DIR
 
