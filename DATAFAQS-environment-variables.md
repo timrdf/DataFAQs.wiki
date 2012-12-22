@@ -106,7 +106,8 @@ This is not implemented. TLDR.
 Done once within console.sh:
 
 ```
-> create native.
+> connect http://localhost:8080/openrdf-sesame .
+> create native .
 Please specify values for the following variables:
 Repository ID [native]:          spo-balance    
 Repository title [Native store]: spo-balance
