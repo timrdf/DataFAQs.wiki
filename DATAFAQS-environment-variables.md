@@ -102,7 +102,7 @@ This is not implemented. TLDR.
 * `DATAFAQS_PUBLISH_SESAME_SERVER='http://localhost:8080/openrdf-sesame'`
 * `DATAFAQS_PUBLISH_SESAME_REPOSITORY_ID='spo-balance'`
 
-``
+```
 cat load.sc clear.sc 
 connect http://localhost:8080/openrdf-sesame.
 open spo-balance.
