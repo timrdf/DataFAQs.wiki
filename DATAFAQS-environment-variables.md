@@ -98,6 +98,13 @@ This is not implemented. TLDR.
 
 ### DATAFAQS_PUBLISH_SESAME
 
+Useful bits for installing Sesame Server in Tomcat:
+
+* http://www.openrdf.org/doc/sesame2/users/ch06.html - install
+* http://tomcat.apache.org/download-70.cgi - download
+* http://tomcat.apache.org/tomcat-7.0-doc/introduction.html - intro
+* http://www.openrdf.org/doc/sesame2/users/ch07.html - use console, create repository
+
 * `DATAFAQS_PUBLISH_SESAME='true'`
 * `DATAFAQS_PUBLISH_SESAME_HOME='~/utilities/sesame/openrdf-sesame-2.6.10/'` - The base directory for `bin/console.sh`
 * `DATAFAQS_PUBLISH_SESAME_SERVER='http://localhost:8080/openrdf-sesame'` - The sesame server hosting one or more repositories.
