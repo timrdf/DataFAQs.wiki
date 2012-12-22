@@ -105,6 +105,7 @@ Useful bits for installing Sesame Server in Tomcat:
 * http://tomcat.apache.org/tomcat-7.0-doc/introduction.html - intro
     * edit `conf/tomcat-users.xml` and run `bin/startup.sh`, `bin/shutdown.sh`
 * http://www.openrdf.org/doc/sesame2/users/ch07.html - use console, create repository
+* http://localhost:8080/openrdf-workbench/repositories
 
 * `DATAFAQS_PUBLISH_SESAME='true'`
 * `DATAFAQS_PUBLISH_SESAME_HOME='~/utilities/sesame/openrdf-sesame-2.6.10/'` - The base directory for `bin/console.sh`
