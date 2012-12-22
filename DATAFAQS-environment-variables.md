@@ -98,9 +98,10 @@ This is not implemented. TLDR.
 
 ### DATAFAQS_PUBLISH_SESAME
 
-* `DATAFAQS_PUBLISH_SESAME_HOME='~/utilities/sesame/openrdf-sesame-2.6.10/'`
-* `DATAFAQS_PUBLISH_SESAME_SERVER='http://localhost:8080/openrdf-sesame'`
-* `DATAFAQS_PUBLISH_SESAME_REPOSITORY_ID='spo-balance'`
+* `DATAFAQS_PUBLISH_SESAME='true'`
+* `DATAFAQS_PUBLISH_SESAME_HOME='~/utilities/sesame/openrdf-sesame-2.6.10/'` - The base directory for `bin/console.sh`
+* `DATAFAQS_PUBLISH_SESAME_SERVER='http://localhost:8080/openrdf-sesame'` - The sesame server hosting one or more repositories.
+* `DATAFAQS_PUBLISH_SESAME_REPOSITORY_ID='spo-balance'` - The repository identifier. Many contexts are permitted within a single Sesame Repository.
 
 ```
 cat load.sc clear.sc 
