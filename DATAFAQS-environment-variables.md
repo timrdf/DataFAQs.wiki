@@ -103,6 +103,19 @@ This is not implemented. TLDR.
 * `DATAFAQS_PUBLISH_SESAME_SERVER='http://localhost:8080/openrdf-sesame'` - The sesame server hosting one or more repositories.
 * `DATAFAQS_PUBLISH_SESAME_REPOSITORY_ID='spo-balance'` - The repository identifier. Many contexts are permitted within a single Sesame Repository.
 
+Done once within console.sh:
+
+```
+> create native.
+Please specify values for the following variables:
+Repository ID [native]:          spo-balance    
+Repository title [Native store]: spo-balance
+Triple indexes [spoc,posc]:      spoc,posc
+Repository created
+```
+
+Done for each file/graph to load:
+
 ```
 cat load.sc clear.sc 
 connect http://localhost:8080/openrdf-sesame.
@@ -114,16 +127,6 @@ connect http://localhost:8080/openrdf-sesame.
 open spo-balance.
 clear http://xmlns.com/foaf/0.1 .
 exit .
-```
-
-
-```
-> create native.
-Please specify values for the following variables:
-Repository ID [native]:          spo-balance    
-Repository title [Native store]: spo-balance
-Triple indexes [spoc,posc]:      spoc,posc
-Repository created
 ```
 
 ### DATAFAQS_LOG_DIR
