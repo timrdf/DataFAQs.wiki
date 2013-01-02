@@ -1,5 +1,6 @@
 ### What is first
 
+* [[Getting Started]]
 * [[CKAN]] - an introduction to using CKAN.
 * [[FAqT Service]] - how to create one.
 
