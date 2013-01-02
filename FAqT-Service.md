@@ -14,9 +14,9 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 ### How to create a FAqT service
 
-* 1) choose the name and path of the service, e.g. [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy).rpy
+* 1) choose the name and path of the service, e.g. [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py).py
     * This path will be relative to the source code root AND the deployment URI.
-    * e.g. https://github.com/timrdf/DataFAQs/blob/master/ ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.rpy)) and
+    * e.g. https://github.com/timrdf/DataFAQs/blob/master/ ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py)) and
     *      http://sparql.tw.rpi.edu/services/datafaqs/ ([deployed](http://sparql.tw.rpi.edu/services/datafaqs/))
 * 2) copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.py) and fill it in
     * provide `servicePath = 'services/sadi'` (use `pwd | sed 's/^.*services/services/'`)
@@ -33,7 +33,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * use [Beautiful Soup](FAqT Service using Beautiful Soup) or [Ripple](FAqT Service using Ripple)
 * 4)  test it
     * create sample inputs in `<TEMPLATE-NAME>-materials/sample-inputs/` (e.g. [mondeca.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs-materials/sample-inputs/mondeca.ttl))
-    * temporarily deploy the service on localhost (e.g. `python named-graphs.rpy`)
+    * temporarily deploy the service on localhost (e.g. `python named-graphs.py`)
     * invoke the service
         * modify the example call that the service offers: `curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9106/named-graphs`
 
@@ -70,12 +70,12 @@ ui
 /opt/DataFAQs$ cd services/sadi/faqt/access/
 ```
 
-Then, we'll copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) and change the names and development port:
+Then, we'll copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.py) and change the names and development port:
 
 ```
-/opt/DataFAQs/services/sadi/faqt/access/$ cp ../../faqt-template.rpy in-sparql-endpoint.rpy
+/opt/DataFAQs/services/sadi/faqt/access/$ cp ../../faqt-template.py in-sparql-endpoint.py
 
-/opt/DataFAQs/services/sadi/faqt/access/$ vi in-sparql-endpoint.rpy
+/opt/DataFAQs/services/sadi/faqt/access/$ vi in-sparql-endpoint.py
  :% s/TEMPLATE-NAME/in-sparql-endpoint/gc
  :% s/TEMPLATE-CLASS-NAME/InSPARQLEndpoint/gc
  :% s/9090/9109/gc
@@ -87,7 +87,7 @@ In a second terminal, we can temporarily deploy the service on localhost (ignore
 
 ```
 $ cd /opt/DataFAQs/github/DataFAQs/services/sadi/faqt/access
-$ python in-sparql-endpoint.rpy 
+$ python in-sparql-endpoint.py 
 ...
 in-sparql-endpoint running on port 9109. Invoke it with:
 curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9109/in-sparql-endpoint
@@ -205,7 +205,7 @@ Seeing the input that we'll be processing, we can implement the function:
       output.save()
 ```
 
-Redeploy the service (`python in-sparql-endpoint.rpy`) and call it for each dataset to see that we can reproduce the results that LODStat reports (fu-berlin-stitch good, 2000-us-census-rdf bad):
+Redeploy the service (`python in-sparql-endpoint.py`) and call it for each dataset to see that we can reproduce the results that LODStat reports (fu-berlin-stitch good, 2000-us-census-rdf bad):
 
 ```
 $ curl -sH "Content-Type: application/rdf+xml" -d @fu-berlin-stitch.rdf http://localhost:9109/in-sparql-endpoint
