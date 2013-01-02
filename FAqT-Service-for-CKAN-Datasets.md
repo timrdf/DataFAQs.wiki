@@ -47,6 +47,6 @@ For example, the following input will lead the FAqT Service to call `http://hub.
 .
 ```
 
-* TODO [faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py) encapsulates both of these in getCKANAPI.
+* TODO [faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py#L173) encapsulates both of these in the method `getCKANAPI`.
 
 ### What is next
