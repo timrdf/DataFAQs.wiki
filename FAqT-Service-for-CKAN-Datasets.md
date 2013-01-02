@@ -47,6 +47,13 @@ For example, the following input will lead the FAqT Service to call `http://hub.
 .
 ```
 
-* [faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py#L173) encapsulates both of these in the method `getCKANAPI`.
+* [faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py#L173) encapsulates both of these in the method `getCKANAPI`; it's used like:
+
+```
+   def process(self, input, output):
+      print 'processing ' + input.subject
+      ckan    = self.getCKANAPI(input)        # returns a ckanclient.CkanClient
+      ckan_id = self.getCKANIdentiifer(input) # returns the dataset identifier within CKAN's URI for the dataset.
+```
 
 ### What is next
