@@ -54,6 +54,9 @@ For example, the following input will lead the FAqT Service to call `http://hub.
       print 'processing ' + input.subject
       ckan    = self.getCKANAPI(input)        # returns a ckanclient.CkanClient
       ckan_id = self.getCKANIdentiifer(input) # returns the dataset identifier within CKAN's URI for the dataset.
+      try:
+         ckan.package_entity_get(ckan_id)
+   ...
 ```
 
 ### What is next
