@@ -1,11 +1,11 @@
-### What's first
+### What is first
 
 * [[Getting started]]
 * [[Installing DataFAQs]] will avoid many of the errors listed on this page.
 * If you don't have the appropriate dependencies, you'll get a lot of errors. Use [bin/install-datafaqs-dependencies.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/install-datafaqs-dependencies.sh) to install many of the dependencies. The script can be run from anywhere.
 * [[Prototype deployment details]] gives additional detail about how to install dependencies manually.
 
-### What we'll cover
+### What we will cover
 
 We'll show typical error messages that we've seen and tell you how to remedy them.
 
