@@ -154,7 +154,7 @@ Used in [[faqt.python package]] to provide PROV-O assertions about the services.
 
 ### DATAFAQS_PROVENANCE_CODE_PAGE_BASE
 
-see DATAFAQS_PROVENANCE_CODE_RAW_BASE. The base URI for the page (not the source code).
+see DATAFAQS_PROVENANCE_CODE_RAW_BASE. The base URI for the page (not the source code). Used in [[faqt.python package]] to provide PROV-O assertions about the services.
 
 ### CSV2RDF4LOD_HOME
 
