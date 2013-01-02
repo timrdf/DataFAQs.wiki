@@ -2,6 +2,7 @@
 
 * [[Getting Started]]
 * [[CKAN]] - an introduction to using CKAN.
+* [ckanclient](http://pypi.python.org/pypi/ckanclient) - the python API we use to talk to CKAN instances.
 * [[FAqT Service]] - how to create one.
 
 ### What we will cover
