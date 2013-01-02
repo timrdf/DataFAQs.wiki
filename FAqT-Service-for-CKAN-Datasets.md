@@ -33,4 +33,18 @@ The following services implement how to communicate to a CKAN instance for every
             ckan = ckanclient.CkanClient(input.prov_wasAttributedTo.first.subject+'/api') 
 ```
 
+For example, the following input will lead the FAqT Service to call `http://hub.healthdata.gov/api` (the `/api` is appended to the URI of the CKAN):
+
+```
+<http://hub.healthdata.gov/dataset/hospital-compare>
+   a datafaqs:CKANDataset;
+   rdfs:comment "Omitting datafaqs:ckan_identifier will fall back to parsing the URI.";
+   prov:wasAttributedTo <http://hub.healthdata.gov>;
+.
+<http://hub.healthdata.gov>
+   a datafaqs:CKAN;
+   rdfs:comment "If the CKANDataset was attributed to a CKAN, ask that CKAN about it.";
+.
+```
+
 ### What is next
