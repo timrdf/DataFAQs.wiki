@@ -93,3 +93,4 @@ Finished processing dependencies for ckanclient==0.10
 * [[DATAFAQS environment variables]]
 * [[Prototype deployment details]]
 * [[Errors]] lists the ways to fix errors caused by missing dependencies.
+* __developers only__ [[faqt.python package]] describes how to build a python egg for the `faqt` package.
