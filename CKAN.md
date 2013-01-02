@@ -393,11 +393,11 @@ sudo easy_install http://pypi.python.org/packages/source/c/ckanclient/ckanclient
 
 ### A SADI service to submit to CKAN
 
-A SADI service to accept RDF-encoded tags and VoID, and submits it to CKAN: https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.rpy
+A SADI service to accept RDF-encoded tags and VoID, and submits it to CKAN: https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py
 
 ```
 export X-CKAN-API-Key="YOUR API KEY"
-python add-metadata.rpy
+python add-metadata.py
 ```
 
 ```
