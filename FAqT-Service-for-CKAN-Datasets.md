@@ -14,5 +14,15 @@ The following services implement how to communicate to a CKAN instance for every
 
 * [by-ckan-installation.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-installation.py)
 
-### What is next
+* [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) uses the default ckanclient, but will change it if the dataset is attributed to a CKAN instance:
 
+```
+      ckan = self.ckan
+      if len(input.prov_wasAttributedTo) > 0:
+         agent = input.prov_wasAttributedTo.first
+         print 'CKAN: ' + agent.subject
+         if ns.DATAFAQS['CKAN'] in agent.rdf_type:
+            ckan = ckanclient.CkanClient(input.prov_wasAttributedTo.first.subject+'/api') 
+```
+
+### What is next
