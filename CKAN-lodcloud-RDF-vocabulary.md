@@ -1,6 +1,6 @@
 ### What's first
 
-* [[Getting started]]
+* [[Getting started]] - the starting point for DataFAQs.
 * [[CKAN]] - walks through how to create and update dataset listings (manually and automatically).
 
 ### What we'll cover
