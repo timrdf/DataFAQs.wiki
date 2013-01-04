@@ -1,13 +1,13 @@
 ### What's first
 
 * [[Getting started]]
+* [[CKAN]] - walks through how to create and update dataset listings (manually and automatically).
 
 ### What we'll cover
 
+This page outlines the metadata that the [lodcloud group](http://datahub.io/group/lodcloud) uses to describe each bubble of the [LOD Cloud diagram](http://richard.cyganiak.de/2007/10/lod/). Although this kind of metadata would be natural to describe using RDF natively, the they use CKAN to maintain the descriptions. This forces us to contort the descriptions into the attributes that CKAN uses in their dataset descriptions.
 
 ### Let's get to it
-
-[[CKAN]]
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/vocab/ckan-lodcloud-rdf-vocabulary.png" alt="using and RDF vocabulary to describe ckan lodcloud dataset listings and using SADI services to produce and consume them to list on ckan using the ckan api"/>
 
