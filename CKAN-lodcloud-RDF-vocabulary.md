@@ -42,7 +42,7 @@ Since there isn't an authoritative RDFization, we created our own. Hopefully, al
     * e.g. __POSTing__ [twc-healthdata.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan-materials/sample-inputs/twc-healthdata.ttl) __to__ [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) __returns__ [twc-healthdata.ttl.out](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan-materials/sample-inputs/twc-healthdata.ttl.out).
 
 
-### Level 2 (minimal) Missing example URI
+#### How to handle: Level 2 (minimal) Missing example URI
 
 To find an interesting example resource:
 
