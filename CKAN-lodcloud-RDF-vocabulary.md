@@ -44,9 +44,7 @@ Since there isn't an authoritative RDFization, we created our own. Hopefully, al
 
 #### How to handle: Level 2 (minimal) Missing example URI
 
-When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports:
-
-_TODO_
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _TODO_
 
 Find an interesting example resource:
 
