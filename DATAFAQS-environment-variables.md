@@ -4,7 +4,7 @@
 
 ### What we'll cover
 
-We'll discuss each shell environment variable, how it is used, and how it should be set to affect changes in how DataFAQs is deployed or behaves.
+This page describes each shell environment variable, how it is used, and how it should be set to affect changes in how DataFAQs is deployed or behaves.
 
 ### Let's get to it
 
