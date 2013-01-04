@@ -8,6 +8,7 @@ On this page, we describe how [CKAN](http://ckan.org) is used to catalog the dat
 
 * [Generic, Manual CKAN](#ckan)
 * [LOD Cloud specific metadata](#lodcloud)
+* [Reading from CKAN with curl](#ckan-read)
 
 ### Let's get to it
 
@@ -106,7 +107,7 @@ The following figure illustrates the major resources that can be used to figure 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/lodcloud-hypermap.png" alt="hypermap showing the web sites that support the lodcloud datahub group"/>
 </a>
 
-### Getting back what you put in
+### <a id="ckan-read"></a> Getting back what you put in
 
 Going through the effort to list a dataset in CKAN has several advantages.
 
