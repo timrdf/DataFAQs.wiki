@@ -57,9 +57,9 @@ where {
 limit 1
 ```
 
-* http://datahub.io/dataset/twc-healthdata -> [Resources (edit)](http://datahub.io/dataset/editresources/twc-healthdata)
-* [New resource...](http://datahub.io/dataset/editresources/twc-healthdata#) in lower left.
-* [Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)
+* http://datahub.io/dataset/twc-healthdata -> "[Resources (edit)](http://datahub.io/dataset/editresources/twc-healthdata)"
+* "[New resource...](http://datahub.io/dataset/editresources/twc-healthdata#)" in lower left.
+* "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
 * Paste in the `File URL` (e.g. http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17/provider/010054) and click `Add`.
     * Name: Example URI (RDF/XML)
     * Description: An example URI in this dataset.
