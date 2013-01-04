@@ -44,6 +44,10 @@ Since there isn't an authoritative RDFization, we created our own. Hopefully, al
 
 #### How to handle: Level 2 (minimal) Missing example URI
 
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports:
+
+_TODO_
+
 To find an interesting example resource:
 
 ```
@@ -69,6 +73,8 @@ limit 1
     * Mimetype (inner): application/rdf+xml
 
 #### How to handle: Level 2 (minimal) Missing download(s)
+
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports:
 
 _Missing download(s). Please provide a link to the download file(s) if available in the Downloads & Resources section, using one of the following formats: application/rdf+xml, text/turtle, application/x-ntriples, application/x-nquads, application/x-trig, text/n3._
 
