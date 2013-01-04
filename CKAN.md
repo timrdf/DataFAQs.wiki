@@ -7,6 +7,7 @@
 On this page, we describe how [CKAN](http://ckan.org) is used to catalog the datasets in the [[LOD Cloud]]. We start by showing how to list a dataset manually, then describe how some automation can assist the process. Next, we highlight some characteristics that CKAN collects using a manual process, to see if we can implement some [FAqT Services](FAqT Service) to help out.
 
 * [Generic, Manual CKAN](#ckan)
+* [LOD Cloud specific metadata](#lodcloud)
 
 ### Let's get to it
 
@@ -82,7 +83,7 @@ Author, contact Info, description of the content of the data provide data consum
 
 Number of links to the open dataset, ontology give the data consumer a basic confidence in using the data. 
 
-### Beyond data hub - and on to LOD
+### <a id="ckan"></a> Beyond data hub - and on to LOD
 
 The Data Hub can be used for any kind of dataset, and the [LOD Cloud](http://thedatahub.org/group/lodcloud) is just one group that focuses on the LOD cloud. So, there are additional hurdles that a Linked Data publisher must jump through in addition to listing it on Data Hub.
 
