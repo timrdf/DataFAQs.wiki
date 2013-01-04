@@ -101,6 +101,8 @@ After you validate to level three, cygri or Anja need to add it to the lodcloud 
 * If you write an email to me or Anja, then we add it as soon as we get around to it.
 * If you don't write an email, then it will be added whenever we do the next update of the diagram.
 
+For details about what metadata they require and how it's encoded as both CKAN attributes and proper RDF vocabularies, see [[CKAN lodcloud RDF vocabulary]].
+
 ### An overview hypermap
 
 The following figure illustrates the major resources that can be used to figure out how to publish a Linked Data set to the lodcloud group. Clicking on the image will lead to a higher resolution PDF version with links.
@@ -482,6 +484,7 @@ Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and
 
 ### What's next
 
+* [[CKAN lodcloud RDF vocabulary]] for more discussion about the metadata that the lodcloud group requires and how it's encoded both as CKAN attributes and proper RDF vocabularies.
 * Some [[DataFAQs Core Services]] use the CKAN API or the semantic.ckan form to get dataset listings and descriptions.
 * [[FAqT Service]] if you're ready to write an evaluation service.
 * [[SADI Semantic Web Services framework]]
