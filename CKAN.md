@@ -9,6 +9,8 @@ On this page, we describe how [CKAN](http://ckan.org) is used to catalog the dat
 * [Generic, Manual CKAN](#ckan)
 * [LOD Cloud specific metadata](#lodcloud)
 * [Reading from CKAN with curl](#ckan-read)
+* [Submitting a dataset with ckanclient](#ckanclient)
+* [Submitting a dataset with RDF and SADI](#sadi)
 
 ### Let's get to it
 
@@ -383,7 +385,7 @@ curl http://thedatahub.org/api/rest/package/white-house-visitor-access-records -
 
 http://test.ckan.net/dataset/9f825e18-0e0c-40f6-8895-b5392c1ac18a
 
-### Automatically publish dataset on CKAN
+### <a id="ckanclient"></a> Automatically publish dataset on CKAN
 
 Now that we've covered how to use the core CKAN REST API to access and modify the metadata that we added manually, we can see how the [python API](http://pypi.python.org/pypi/ckanclient) can be used to perform the same operations. Although there are [CKAN APIs](http://wiki.ckan.org/API) for PHP, [Javascript](http://wiki.ckan.org/Using_the_API_with_Javascript), Python, Perl and command-line, we focus here on Python because we are headed to making SADI services in Python. Each language-specific API provides a wrapper to the foundational REST API calls.
 
@@ -397,7 +399,7 @@ sudo easy_install http://pypi.python.org/packages/source/c/ckanclient/ckanclient
 
 We submitted https://github.com/okfn/ckanclient/issues/15 regarding ~/.ckanclientrc not providing the api-key.
 
-### A SADI service to submit to CKAN
+### <a id="sadi"></a> A SADI service to submit to CKAN
 
 A SADI service to accept RDF-encoded tags and VoID, and submits it to CKAN: [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py). `X_CKAN_API_Key` is described at [[DATAFAQS environment variables]].
 
