@@ -171,7 +171,7 @@ key = os.environ['X_CKAN_API_Key']
 if len(key) <= 1:
    print 'ERROR: https://github.com/timrdf/DataFAQs/wiki/Missing-CKAN-API-Key'
    sys.exit(1)
-ckan = ckanclient.CkanClient(api_key=key)
+ckan = ckanclient.CkanClient(base_location='http://datahub.io'+'/api', api_key=key)
 ```
 
 Developer notes:
