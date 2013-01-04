@@ -11,11 +11,12 @@ The [[CKAN]] infrastructure and it's flagship instance http://datahub.io can be 
 * Must cite (or be cited) 50 or more URIs in other datasets ([Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
 * Describe your dataset according to [Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
 * Tag newly added data sets with **lod** ([lodcloud group](http://thedatahub.org/group/lodcloud), [Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
+* [Validate](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) to level three.
 
 After you validate to level three, cygri or Anja need to add it to the lodcloud group, which is done by [public-lod email](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html): 
 
-* If you write an email to me or Anja, then we add it as soon as we get around to it.
-* If you don't write an email, then it will be added whenever we do the next update of the diagram.
+* "If you write an email to me or Anja, then we add it as soon as we get around to it."
+* "If you don't write an email, then it will be added whenever we do the next update of the diagram."
 
 This page outlines the metadata that the [lodcloud group](http://datahub.io/group/lodcloud) uses to describe each bubble of the LOD Cloud diagram, and describes some services that can help you along in the process.
 
