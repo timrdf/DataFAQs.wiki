@@ -9,7 +9,7 @@ The [[CKAN]] infrastructure and it's flagship instance http://datahub.io can be 
 
 * URIs must dereference ([Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
 * Must cite (or be cited) 50 or more URIs in other datasets ([Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
-* Describe your dataset according to [Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)  (we'll expand on this in this page).
+* Describe your dataset according to [Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)  (we'll expand on this in this page, since it is less than straightforward).
 * Tag newly added data sets with **lod** ([lodcloud group](http://thedatahub.org/group/lodcloud), [Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
 * [Validate](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) to level three.
 
