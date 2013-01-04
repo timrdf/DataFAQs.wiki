@@ -11,7 +11,7 @@ This page has the following sections:
 * [LOD Cloud specific metadata](#lodcloud) - understanding what extra metadata the lodcloud group requires (and, how to encode it in CKAN terminology).
 * [Reading from CKAN with curl](#ckan-read) - using HTTP to programmatically get the descriptions that you put in manually.
 * [Submitting a dataset with ckanclient](#ckanclient) - using a python client instead of curl directly.
-* [Submitting a dataset with RDF and SADI](#sadi) - wrapping the python client so that we can use RDF and avoid the CKAN-specific descriptions.
+* [Submitting a dataset with RDF and SADI](#sadi) - wrapping the python client so that we can use RDF and avoid the CKAN-hack descriptions that lodcloud needs.
 
 ### Let's get to it
 
