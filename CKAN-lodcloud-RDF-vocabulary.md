@@ -5,7 +5,7 @@
 
 ### What we'll cover
 
-This page outlines the metadata that the [lodcloud group](http://datahub.io/group/lodcloud) uses to describe each bubble of the [LOD Cloud diagram](http://richard.cyganiak.de/2007/10/lod/). Although this kind of metadata would be natural to describe using RDF natively, the they use CKAN to maintain the descriptions. This forces us to contort the descriptions into the attributes that CKAN uses in their dataset descriptions.
+This page outlines the metadata that the [lodcloud group](http://datahub.io/group/lodcloud) uses to describe each bubble of the [LOD Cloud diagram](http://richard.cyganiak.de/2007/10/lod/). Although this kind of metadata would be natural to describe using RDF natively, they use CKAN to maintain the descriptions. This forces us to contort the descriptions into the attributes that CKAN uses in their dataset descriptions.
 
 ### Let's get to it
 
