@@ -164,9 +164,19 @@ see DATAFAQS_PROVENANCE_CODE_RAW_BASE. The base URI for the page (not the source
 
 CKAN requires an API key to POST changes, and so the [python ckanclient](http://pypi.python.org/pypi/ckanclient) follows suit. The [[FAqT Service]]s access the key from the environment variable `X_CKAN_API_Key`, so that the key is not hard-coded into the service implementations.
 
-The `X_CKAN_API_Key` is a fallback solution, the recommended HTTP-based authentication did not work on the CKAN side.
+The python services access the environment variable using code similar to:
 
-An unexplored alternative to an environment variable: http://docs.python.org/library/configparser.html
+```
+key = os.environ['X_CKAN_API_Key']
+if len(key) <= 1:
+   print 'ERROR: https://github.com/timrdf/DataFAQs/wiki/Missing-CKAN-API-Key'
+   sys.exit(1)
+ckan = ckanclient.CkanClient(api_key=key)
+```
+
+Developer notes:
+* The `X_CKAN_API_Key` is a fallback solution, the recommended HTTP-based authentication did not work on the CKAN side.
+* An unexplored alternative to an environment variable: http://docs.python.org/library/configparser.html
 
 ### What's next
 
