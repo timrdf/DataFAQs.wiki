@@ -17,7 +17,7 @@ After you validate to level three, cygri or Anja need to add it to the lodcloud 
 * If you write an email to me or Anja, then we add it as soon as we get around to it.
 * If you don't write an email, then it will be added whenever we do the next update of the diagram.
 
-This page outlines the metadata that the [lodcloud group](http://datahub.io/group/lodcloud) uses to describe each bubble of the . Although this kind of metadata would be natural to describe using RDF natively, they use CKAN to maintain the descriptions. This forces us to contort the descriptions into the attributes that CKAN uses in their dataset descriptions.
+This page outlines the metadata that the [lodcloud group](http://datahub.io/group/lodcloud) uses to describe each bubble of the LOD Cloud diagram, and describes some services that can help you along in the process.
 
 ### Let's get to it
 
@@ -28,6 +28,10 @@ http://dsi.lod-cloud.net/ shows query of RDF describing lodcloud [[email to publ
 There's an RDFization that takes most of [2](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation) into account at http://semantic.ckan.net/ [[cygri email](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html)].
 
 https://bitbucket.org/ww/ckanrdf/overview
+
+### Describing Linked Data using Linked Data
+
+Although this LOD Cloud metadata would be naturally described in RDF, using CKAN to list the bubbles requires that we contort the descriptions into the schema that CKAN uses to describe their datasets.
 
 ### Adding all descriptions to ArrayExpress experiment E-AFMX-1 "from scratch"
 
