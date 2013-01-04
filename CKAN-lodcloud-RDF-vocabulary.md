@@ -63,12 +63,12 @@ limit 1
 * "[New resource...](http://datahub.io/dataset/editresources/twc-healthdata#)" in lower left.
 * "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
 * Paste in the `File URL` (e.g. http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17/provider/010054) and click `Add`.
-    * Name: Example URI (RDF/XML)
-    * Description: An example URI in this dataset.
-    * Resource type: Data file.
-    * Size (bytes): (enter value from: `curl > b; du -sh b`)
-    * Mimetype: application/rdf+xml
-    * Mimetype (inner): application/rdf+xml
+    * __Name__: Example URI
+    * __Description__: An example URI in this dataset.
+    * __Resource type__: Data file.
+    * __Size (bytes)__: (enter value from: `curl > b; du -sh b`)
+    * __Mimetype__: application/rdf+xml
+    * __Mimetype (inner)__: application/rdf+xml
 
 #### How to handle: Level 2 (minimal) Missing download(s)
 
