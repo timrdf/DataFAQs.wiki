@@ -36,9 +36,9 @@ Although "[Most of it can be expressed in VoID](http://lists.w3.org/Archives/Pub
 
 Since there isn't an authoritative RDFization, we created our own. Hopefully, all of these will converge at some point.
 
-* [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) is a SADI service that accepts (via POST) a "proper" RDF description of a LOD Cloud bubble and updates the corresponding CKAN entry.
+* [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) is a SADI service that accepts a "proper" RDF description of a LOD Cloud bubble and updates the corresponding CKAN entry.
     * e.g., POSTing [twc-healthdata.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata-materials/sample-inputs/twc-healthdata.ttl) to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) modifies http://datahub.io/dataset/twc-healthdata.
-* [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) is a SADI service that accepts (via POST) an instance of [datafaqs](http://prefix.cc/datafaqs):CKANDataset and returns a "proper" RDF description as a LOD Cloud bubble.
+* [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) is a SADI service that accepts an instance of [datafaqs](http://prefix.cc/datafaqs):CKANDataset and returns a "proper" RDF description as a LOD Cloud bubble.
     * e.g. POSTing [twc-healthdata.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan-materials/sample-inputs/twc-healthdata.ttl) to [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py)  returns [twc-healthdata.ttl.out](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan-materials/sample-inputs/twc-healthdata.ttl.out).
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/vocab/ckan-lodcloud-rdf-vocabulary.png" alt="using and RDF vocabulary to describe ckan lodcloud dataset listings and using SADI services to produce and consume them to list on ckan using the ckan api"/>
