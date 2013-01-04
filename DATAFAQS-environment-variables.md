@@ -176,7 +176,7 @@ ckan = ckanclient.CkanClient(base_location='http://datahub.io'+'/api', api_key=k
 ```
 
 Developer notes:
-* The `X_CKAN_API_Key` is a fallback solution, the recommended HTTP-based authentication did not work on the CKAN side.
+* Using the `X_CKAN_API_Key` shell environment variable is a fallback solution; the original recommended HTTP-based authentication (with a request header) did not work on the CKAN side. They recommended using `X_CKAN_API_Key`.
 * An unexplored alternative to an environment variable: http://docs.python.org/library/configparser.html
 
 ### What's next
