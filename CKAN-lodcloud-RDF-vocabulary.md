@@ -30,3 +30,5 @@ d
 ```
 
 ### What's next
+
+* [Listing twc healthdata as a LOD Cloud Bubble](https://github.com/jimmccusker/twc-healthdata/wiki/Listing-twc-healthdata-as-a-LOD-Cloud-Bubble) describes how healthdata.tw.rpi.edu uses this technique.
