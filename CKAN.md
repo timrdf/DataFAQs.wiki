@@ -6,6 +6,7 @@
 
 On this page, we describe how [CKAN](http://ckan.org) is used to catalog the datasets in the [[LOD Cloud]]. We start by showing how to list a dataset manually, then describe how some automation can assist the process. Next, we highlight some characteristics that CKAN collects using a manual process, to see if we can implement some [FAqT Services](FAqT Service) to help out.
 
+This page has the following sections:
 * [Generic, Manual CKAN](#ckan)
 * [LOD Cloud specific metadata](#lodcloud)
 * [Reading from CKAN with curl](#ckan-read)
