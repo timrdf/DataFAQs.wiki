@@ -89,18 +89,6 @@ Number of links to the open dataset, ontology give the data consumer a basic con
 
 ### <a id="lodcloud"></a> Beyond data hub - and on to LOD
 
-The Data Hub can be used for any kind of dataset, and the [LOD Cloud](http://thedatahub.org/group/lodcloud) is just one group that focuses on the LOD cloud. So, there are additional hurdles that a Linked Data publisher must jump through in addition to listing it on Data Hub.
-
-* URIs must dereference ([Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation))
-* Must cite (or be cited) 50 or more URIs in other datasets ([Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
-* Describe your dataset according to [Guidelines for Collecting Metadata on Linked Datasets in CKAN](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
-* Tag newly added data sets with **lod** ([lodcloud group](http://thedatahub.org/group/lodcloud), [Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
-
-After you validate to level three, cygri or Anja need to add it to the lodcloud group, which is done by [public-lod email](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html): 
-
-* If you write an email to me or Anja, then we add it as soon as we get around to it.
-* If you don't write an email, then it will be added whenever we do the next update of the diagram.
-
 For details about what metadata they require and how it's encoded as both CKAN attributes and proper RDF vocabularies, see [[CKAN lodcloud RDF vocabulary]].
 
 ### An overview hypermap
