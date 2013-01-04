@@ -34,9 +34,9 @@ Although "[Most of it can be expressed in VoID](http://lists.w3.org/Archives/Pub
 * https://bitbucket.org/ww/ckanrdf/overview produces RDF from a CKAN entry, but it doesn't account for the lodcloud conventions established in [CKANmetainformation](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
 * Will Waites has done quite a bit of [really nice work](https://bitbucket.org/okfn/gockan), which he describes [here](http://river.styx.org/ww/2011/04/semantic-ckan-revisited).
 
-Since there isn't an authoritative RDFization, we needed to start our own.
+Since there isn't an authoritative RDFization, we needed to create our own. Hopefully, all of these will converge at some point.
 
-* [](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) is a SADI service that accepts a "proper" RDF description of LOD Cloud bubble (e.g. ) and updates the corresponding CKAN entry (e.g. http://datahub.io/dataset/twc-healthdata).
+* [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) is a SADI service that accepts a "proper" RDF description of LOD Cloud bubble (e.g. ) and updates the corresponding CKAN entry (e.g. http://datahub.io/dataset/twc-healthdata).
 * [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) is a SADI service that accepts a datafaqs:CKANDataset and returns a property RDF description as a LOD Cloud bubble.
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/vocab/ckan-lodcloud-rdf-vocabulary.png" alt="using and RDF vocabulary to describe ckan lodcloud dataset listings and using SADI services to produce and consume them to list on ckan using the ckan api"/>
