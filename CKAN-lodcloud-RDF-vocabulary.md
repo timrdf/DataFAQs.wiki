@@ -41,6 +41,23 @@ Since there isn't an authoritative RDFization, we created our own. Hopefully, al
 * [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) is a SADI service that accepts an instance of [datafaqs](http://prefix.cc/datafaqs):CKANDataset and returns a "proper" RDF description as a LOD Cloud bubble.
     * e.g. __POSTing__ [twc-healthdata.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan-materials/sample-inputs/twc-healthdata.ttl) __to__ [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) __returns__ [twc-healthdata.ttl.out](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan-materials/sample-inputs/twc-healthdata.ttl.out).
 
+
+### Level 2 (minimal) Missing example URI
+
+To find an interesting example resource:
+
+```
+prefix void: <http://rdfs.org/ns/void#> 
+
+select distinct ?dataset ?eg 
+where {
+  ?dataset void:exampleResource ?eg
+  filter(!regex(str(?eg),'thing'))
+}
+limit 1
+```
+
+
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/vocab/ckan-lodcloud-rdf-vocabulary.png" alt="using and RDF vocabulary to describe ckan lodcloud dataset listings and using SADI services to produce and consume them to list on ckan using the ckan api"/>
 
 
