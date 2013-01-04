@@ -55,7 +55,7 @@ Installed /usr/lib/python2.7.2/site-packages/isodate-0.4.8-py2.7.egg
 Finished processing dependencies for faqt==0.0.1
 ```
 
-(Developers can see [[faqt.python package]] for how the package is created.)
+(Developers can see [[faqt.python package]] for how the egg is created.)
 
 #### Installing sadi.py 
 
