@@ -164,6 +164,10 @@ see DATAFAQS_PROVENANCE_CODE_RAW_BASE. The base URI for the page (not the source
 
 CKAN requires an API key to POST changes, and so the [python ckanclient](http://pypi.python.org/pypi/ckanclient) follows suit. The [[FAqT Service]]s access the key from the environment variable `X_CKAN_API_Key`, so that the key is not hard-coded into the service implementations.
 
+The `X_CKAN_API_Key` is a fallback solution, the recommended HTTP-based authentication did not work on the CKAN side.
+
+An unexplored alternative to an environment variable: http://docs.python.org/library/configparser.html
+
 ### What's next
 
 * [[Installing DataFAQs]]
