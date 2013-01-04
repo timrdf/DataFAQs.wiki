@@ -22,7 +22,7 @@ This page outlines the metadata that the [lodcloud group](http://datahub.io/grou
 
 ### Let's get to it
 
-The following two pages are intended to be "equivalent" ([1](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html)) descriptions for how to annotate the CKAN entry for your LOD Cloud bubble:
+The following two pages are intended to be "[equivalent](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html)" descriptions for how to annotate the CKAN entry for your LOD Cloud bubble:
 
 * http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/levels.html
 * http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation
