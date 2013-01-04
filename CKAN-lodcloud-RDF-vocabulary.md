@@ -7,7 +7,7 @@
 
 The [[CKAN]] infrastructure and it's flagship instance http://datahub.io can be used for any kind of dataset, and the [lodcloud group](http://thedatahub.org/group/lodcloud) is just one Data Hub group that focuses on listing the bubbles in the [LOD Cloud diagram](http://richard.cyganiak.de/2007/10/lod/). So, there are additional hurdles that a Linked Data publisher must jump through to be included in the LOD Cloud Diagram (in addition to listing it on Data Hub).
 
-* URIs must dereference ([Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation))
+* URIs must dereference ([Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
 * Must cite (or be cited) 50 or more URIs in other datasets ([Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
 * Describe your dataset according to [Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
 * Tag newly added data sets with **lod** ([lodcloud group](http://thedatahub.org/group/lodcloud), [Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
