@@ -5,6 +5,7 @@
 
 ### What we'll cover
 
+This page describes the need for the shell environment variable `X_CKAN_API_Key`.
 
 ### Let's get to it
 
