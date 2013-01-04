@@ -5,6 +5,18 @@
 
 ### What we'll cover
 
+The [[CKAN]] and it's flagship instance http://datahub.io can be used for any kind of dataset, and the [LOD Cloud](http://thedatahub.org/group/lodcloud) is just one group that focuses on the LOD cloud. So, there are additional hurdles that a Linked Data publisher must jump through in addition to listing it on Data Hub.
+
+* URIs must dereference ([Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation))
+* Must cite (or be cited) 50 or more URIs in other datasets ([Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
+* Describe your dataset according to [Guidelines for Collecting Metadata on Linked Datasets in CKAN](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
+* Tag newly added data sets with **lod** ([lodcloud group](http://thedatahub.org/group/lodcloud), [Guide](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation)).
+
+After you validate to level three, cygri or Anja need to add it to the lodcloud group, which is done by [public-lod email](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html): 
+
+* If you write an email to me or Anja, then we add it as soon as we get around to it.
+* If you don't write an email, then it will be added whenever we do the next update of the diagram.
+
 This page outlines the metadata that the [lodcloud group](http://datahub.io/group/lodcloud) uses to describe each bubble of the [LOD Cloud diagram](http://richard.cyganiak.de/2007/10/lod/). Although this kind of metadata would be natural to describe using RDF natively, they use CKAN to maintain the descriptions. This forces us to contort the descriptions into the attributes that CKAN uses in their dataset descriptions.
 
 ### Let's get to it
