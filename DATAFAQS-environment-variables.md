@@ -167,6 +167,7 @@ CKAN requires an API key to POST changes, and so the [python ckanclient](http://
 The python services access the environment variable using code similar to:
 
 ```
+# Instantiate the CKAN client.
 key = os.environ['X_CKAN_API_Key']
 if len(key) <= 1:
    print 'ERROR: https://github.com/timrdf/DataFAQs/wiki/Missing-CKAN-API-Key'
