@@ -74,9 +74,7 @@ limit 1
 
 #### How to handle: Level 2 (minimal) Missing download(s)
 
-When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports:
-
-_Missing download(s). Please provide a link to the download file(s) if available in the Downloads & Resources section, using one of the following formats: application/rdf+xml, text/turtle, application/x-ntriples, application/x-nquads, application/x-trig, text/n3._
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing download(s). Please provide a link to the download file(s) if available in the Downloads & Resources section, using one of the following formats: application/rdf+xml, text/turtle, application/x-ntriples, application/x-nquads, application/x-trig, text/n3._
 
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/vocab/ckan-lodcloud-rdf-vocabulary.png" alt="using and RDF vocabulary to describe ckan lodcloud dataset listings and using SADI services to produce and consume them to list on ckan using the ckan api"/>
