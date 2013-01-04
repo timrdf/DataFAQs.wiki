@@ -162,7 +162,7 @@ see DATAFAQS_PROVENANCE_CODE_RAW_BASE. The base URI for the page (not the source
 
 ### X_CKAN_API_Key
 
-CKAN requires an API key to POST changes, and so the [python ckanclient](http://pypi.python.org/pypi/ckanclient) follows suit. The FAqT Services access the key from the environment variable `X_CKAN_API_Key`, so that the key is not hard-coded into the service implementations.
+CKAN requires an API key to POST changes, and so the [python ckanclient](http://pypi.python.org/pypi/ckanclient) follows suit. The [[FAqT Service]]s access the key from the environment variable `X_CKAN_API_Key`, so that the key is not hard-coded into the service implementations.
 
 ### What's next
 
