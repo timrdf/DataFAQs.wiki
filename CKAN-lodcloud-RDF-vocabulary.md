@@ -34,7 +34,7 @@ Although "[Most of it can be expressed in VoID](http://lists.w3.org/Archives/Pub
 * https://bitbucket.org/ww/ckanrdf/overview produces RDF from a CKAN entry, but it doesn't account for the lodcloud conventions established in [CKANmetainformation](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
 * Will Waites has done quite a bit of [really nice work](https://bitbucket.org/okfn/gockan), which he describes [here](http://river.styx.org/ww/2011/04/semantic-ckan-revisited).
 
-Since there isn't an authoritative RDFization, we needed to create our own. Hopefully, all of these will converge at some point.
+Since there isn't an authoritative RDFization, we created our own. Hopefully, all of these will converge at some point.
 
 * [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) is a SADI service that accepts (via POST) a "proper" RDF description of a LOD Cloud bubble (e.g. [twc-healthdata.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata-materials/sample-inputs/twc-healthdata.ttl)) and updates the corresponding CKAN entry (e.g. http://datahub.io/dataset/twc-healthdata).
 * [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) is a SADI service that accepts (via POST) an instance of [datafaqs](http://prefix.cc/datafaqs):CKANDataset and returns a "proper" RDF description as a LOD Cloud bubble.
