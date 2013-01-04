@@ -7,11 +7,11 @@
 On this page, we describe how [CKAN](http://ckan.org) is used to catalog the datasets in the [[LOD Cloud]]. We start by showing how to list a dataset manually, then describe how some automation can assist the process. Next, we highlight some characteristics that CKAN collects using a manual process, to see if we can implement some [FAqT Services](FAqT Service) to help out.
 
 This page has the following sections:
-* [Generic, Manual CKAN](#ckan)
-* [LOD Cloud specific metadata](#lodcloud)
-* [Reading from CKAN with curl](#ckan-read)
-* [Submitting a dataset with ckanclient](#ckanclient)
-* [Submitting a dataset with RDF and SADI](#sadi)
+* [Generic, Manual CKAN](#ckan) - clicking around on the website to manually create and describe a dataset.
+* [LOD Cloud specific metadata](#lodcloud) - understanding what extra metadata the lodcloud group requires (and, how to encode it in CKAN terminology).
+* [Reading from CKAN with curl](#ckan-read) - using HTTP to programmatically get the descriptions that you put in manually.
+* [Submitting a dataset with ckanclient](#ckanclient) - using a python client instead of curl directly.
+* [Submitting a dataset with RDF and SADI](#sadi) - wrapping the python client so that we can use RDF instead.
 
 ### Let's get to it
 
