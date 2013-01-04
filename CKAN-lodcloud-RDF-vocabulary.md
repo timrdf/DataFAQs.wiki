@@ -32,7 +32,7 @@ Although "[Most of it can be expressed in VoID](http://lists.w3.org/Archives/Pub
 * There's an RDFization that takes most of [CKANmetainformation](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation) into account at http://semantic.ckan.net/ [[cygri email](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0008.html)].
 * http://dsi.lod-cloud.net/ shows a query of RDF describing lodcloud [[email to public-lod](http://lists.w3.org/Archives/Public/public-lod/2011Dec/0000.html)].
 * https://bitbucket.org/ww/ckanrdf/overview produces RDF from a CKAN entry, but it doesn't account for the lodcloud conventions established in [CKANmetainformation](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation).
-* Will Waites has done quite a bit of [really nice work](https://bitbucket.org/okfn/gockan), which he describes [here](http://river.styx.org/ww/2011/04/semantic-ckan-revisited).
+* Will Waites has done quite a bit of [really nice work](https://bitbucket.org/okfn/gockan), which he describes [here](http://river.styx.org/ww/2011/04/semantic-ckan-revisited). The RDF representation that gockan provided was really great. I've cached [an example](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan-materials/GoLD-farmers-market.ttl) back when it was running.
 
 Since there isn't an authoritative RDFization, we created our own. Hopefully, all of these will converge at some point.
 
