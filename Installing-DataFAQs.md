@@ -55,6 +55,8 @@ Installed /usr/lib/python2.7.2/site-packages/isodate-0.4.8-py2.7.egg
 Finished processing dependencies for faqt==0.0.1
 ```
 
+(Developers can see [[faqt.python package]] for how the package is created.)
+
 #### Installing sadi.py 
 
 DataFAQs maintains a [copy](https://github.com/timrdf/DataFAQs/raw/master/lib/sadi.python/sadi-0.1.5-py2.7.egg) of sadi.py that may be ahead of the [release on google code](http://code.google.com/p/sadi/downloads/list).
