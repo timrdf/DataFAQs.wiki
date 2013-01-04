@@ -1,6 +1,7 @@
 ### What's first
 
 * [[Getting started]]
+* `X_CKAN_API_Key` is a [DATAFAQS environment variable](DATAFAQS environment variables)
 
 ### What we'll cover
 
@@ -23,3 +24,5 @@ For more on CKAN API keys, see their pages:
 * Could use http://docs.python.org/library/configparser.html
 
 ### What's next
+
+* `X_CKAN_API_Key` is also discussed at [DATAFAQS environment variable](DATAFAQS environment variables)
