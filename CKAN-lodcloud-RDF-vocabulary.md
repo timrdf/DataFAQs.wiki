@@ -48,7 +48,7 @@ When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/valida
 
 _TODO_
 
-To find an interesting example resource:
+Find an interesting example resource:
 
 ```
 prefix void: <http://rdfs.org/ns/void#> 
