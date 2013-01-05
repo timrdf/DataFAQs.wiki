@@ -179,6 +179,7 @@ Then, click around the CKAN web UI:
 * Under an empty `Add...` enter
     * __Key__: namespace
     * __Value__: http://purl.org/twc/health/
+* Click `Save Changes`
 
 Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
 
