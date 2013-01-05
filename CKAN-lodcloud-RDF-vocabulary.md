@@ -167,6 +167,36 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
 ```
 
 
+#### How to handle Level 3: Missing instance namespace
+
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing instance namespace. Please provide the namespace used for instances of the dataset. For example, the namespace for DBpedia instances is http://dbpedia.org/resource/. This will be used to detect who links to your dataset._
+
+Then, click around the CKAN web UI:
+
+* http://datahub.io/dataset/twc-healthdata -> "[Resources (edit)](http://datahub.io/dataset/editresources/twc-healthdata)"
+* "[New resource...](http://datahub.io/dataset/editresources/twc-healthdata#)" in lower left.
+* "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
+* Paste in the `File URL` (e.g. http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17/provider/010054) and click `Add`.
+    * __Name__: 
+    * __Description__: 
+    * __Resource type__: 
+    * __Size (bytes)__: 
+    * __Mimetype__:
+    * __Mimetype (inner)__:
+
+__namespace__ 
+
+Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
+
+```
+@base  <http://datahub.io/> .
+
+<dataset/twc-healthdata>
+   a datafaqs:CKANDataset;
+   TODO
+.
+```
+
 #### How to handle Level N: next
 
 When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _TODO_
@@ -194,6 +224,9 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
    TODO
 .
 ```
+
+
+### Old
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/vocab/ckan-lodcloud-rdf-vocabulary.png" alt="using and RDF vocabulary to describe ckan lodcloud dataset listings and using SADI services to produce and consume them to list on ckan using the ckan api"/>
 
