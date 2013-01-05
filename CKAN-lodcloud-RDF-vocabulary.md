@@ -117,7 +117,13 @@ RDF to POST
 ```
 
 
-#### next
+#### How to handle Missing publisher information
+
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing publisher information. Please provide a tag indicating if the dataset was published by the producer of the data, or by a third party. The tag should be one of: published-by-producer, published-by-third-party._
+
+#### How to handle next
+
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _TODO_
 
 Then, click around the CKAN web UI:
 
