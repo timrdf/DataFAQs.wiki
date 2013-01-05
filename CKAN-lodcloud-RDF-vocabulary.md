@@ -201,12 +201,13 @@ Then, click around the CKAN web UI:
 * "[New resource...](http://datahub.io/dataset/editresources/twc-healthdata#)" in lower left.
 * "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
 * Paste in the `File URL` (e.g. http://healthdata.tw.rpi.edu/void) and click `Add`.
-    * __Name__: 
+    * __Name__: VoID Listing
     * __Description__: 
-    * __Resource type__: 
+    * __Format__: `meta/void` (per convention established in [Guidelines](http://www.w3.org/wiki/TaskForces/CommunityProjects/LinkingOpenData/DataSets/CKANmetainformation))
+    * __Resource type__: Data File
     * __Size (bytes)__: 
-    * __Mimetype__:
-    * __Mimetype (inner)__:
+    * __Mimetype__: `text/turtle`
+    * __Mimetype (inner)__: `text/turtle`
 * Click "Save Changes"
 
 Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
