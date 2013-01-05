@@ -59,6 +59,8 @@ where {
 limit 1
 ```
 
+Then, click around the CKAN web UI:
+
 * http://datahub.io/dataset/twc-healthdata -> "[Resources (edit)](http://datahub.io/dataset/editresources/twc-healthdata)"
 * "[New resource...](http://datahub.io/dataset/editresources/twc-healthdata#)" in lower left.
 * "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
@@ -69,6 +71,16 @@ limit 1
     * __Size (bytes)__: (enter value from: `curl > b; du -sh b`)
     * __Mimetype__: application/rdf+xml
     * __Mimetype (inner)__: application/rdf+xml
+
+Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
+
+```
+<dataset/twc-healthdata>
+   a datafaqs:CKANDataset;
+   void:exampleResource
+      <http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17/provider/010054>;
+.
+```
 
 #### How to handle: Level 2 (minimal) Missing download(s)
 
