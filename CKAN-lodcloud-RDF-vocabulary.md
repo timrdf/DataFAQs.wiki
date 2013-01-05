@@ -122,7 +122,7 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
 ```
 
 
-#### How to handle Missing publisher information
+#### How to handle Level 3: Missing publisher information
 
 When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing publisher information. Please provide a tag indicating if the dataset was published by the producer of the data, or by a third party. The tag should be one of: published-by-producer, published-by-third-party._
 
