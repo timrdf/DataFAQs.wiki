@@ -177,8 +177,8 @@ Then, click around the CKAN web UI:
 * "[Extras](http://datahub.io/dataset/edit/twc-healthdata#extras)" on left.
 * "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
 * Under an empty `Add...` enter
-    * __Key__: namespace
-    * __Value__: http://purl.org/twc/health/
+    * __Key__: `namespace`
+    * __Value__: `http://purl.org/twc/health/`
 * Click `Save Changes`
 
 Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
