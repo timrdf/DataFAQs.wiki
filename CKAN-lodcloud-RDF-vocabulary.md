@@ -250,6 +250,65 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
 .
 ```
 
+
+#### How to handle Level 3: Missing vocabularies used
+
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing vocabularies used. Provide vocabularies used by the data set as tags, e.g. format-skos, format-foaf._
+
+Find the vocabs used with:
+
+```
+prefix rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
+prefix conversion: <http://purl.org/twc/vocab/conversion/>
+
+select distinct ?vocab
+where {
+  {?dataset conversion:uses_predicate ?p . 
+   ?p rdfs:isDefinedBy ?vocab
+  }
+  union {
+   ?dataset conversion:uses_class ?c . 
+   ?c rdfs:isDefinedBy ?vocab
+  }
+}
+```
+
+Then, click around the CKAN web UI:
+
+* http://datahub.io/dataset/twc-healthdata -> "[Resources (edit)](http://datahub.io/dataset/editresources/twc-healthdata)"
+* "[New resource...](http://datahub.io/dataset/editresources/twc-healthdata#)" in lower left.
+* "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
+* Paste in the `File URL` (e.g. http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17/provider/010054) and click `Add`.
+    * __Name__: 
+    * __Description__: 
+    * __Resource type__: 
+    * __Size (bytes)__: 
+    * __Mimetype__:
+    * __Mimetype (inner)__:
+* Click "Save Changes"
+
+Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
+
+```
+@base  <http://datahub.io/> .
+
+<dataset/twc-healthdata>
+   a datafaqs:CKANDataset;
+   void:vocabulary
+                   <http://purl.org/linked-data/cube#>,
+                   <http://purl.org/vocab/vann/>,
+                   <http://usefulinc.com/ns/doap#>,
+                   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>,
+                   <http://www.w3.org/2000/01/rdf-schema#>,
+                   <http://www.w3.org/2000/10/swap/pim/contact#>,
+                   <http://www.w3.org/2002/07/owl#>,
+                   <http://www.w3.org/2006/vcard/ns#>,
+                   <http://www.w3.org/ns/prov#>,
+                   <http://xmlns.com/foaf/0.1/>;
+.
+```
+
+
 #### How to handle Level N: next
 
 When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _TODO_
