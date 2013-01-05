@@ -75,6 +75,8 @@ Then, click around the CKAN web UI:
 Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
 
 ```
+@base  <http://datahub.io/> .
+
 <dataset/twc-healthdata>
    a datafaqs:CKANDataset;
    void:exampleResource
@@ -113,13 +115,26 @@ Then, click around the CKAN web UI:
 Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
 
 ```
-RDF to POST
+@base  <http://datahub.io/> .
+
+<dataset/twc-healthdata>
+   a datafaqs:CKANDataset;
 ```
 
 
 #### How to handle Missing publisher information
 
 When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing publisher information. Please provide a tag indicating if the dataset was published by the producer of the data, or by a third party. The tag should be one of: published-by-producer, published-by-third-party._
+
+```
+@base  <http://datahub.io/> .
+
+<dataset/twc-healthdata>
+   a datafaqs:CKANDataset;
+   moat:taggedWithTag #<tag/published-by-producer>; 
+                      <tag/published-by-third-party>; 
+.
+```
 
 #### How to handle next
 
@@ -141,7 +156,12 @@ Then, click around the CKAN web UI:
 Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
 
 ```
-RDF to POST
+@base  <http://datahub.io/> .
+
+<dataset/twc-healthdata>
+   a datafaqs:CKANDataset;
+   TODO
+.
 ```
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/lodcloud/vocab/ckan-lodcloud-rdf-vocabulary.png" alt="using and RDF vocabulary to describe ckan lodcloud dataset listings and using SADI services to produce and consume them to list on ckan using the ckan api"/>
