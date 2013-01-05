@@ -339,7 +339,7 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
 .
 ```
 
-#### How to handle Level 3: next
+#### How to handle Level 3: Missing mapping(s)
 
 When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing mapping(s). If the data set provides vocabulary mappings to other vocabularies, provide a link to the mapping file in the Resources section, using the following format: mapping/<format>. Replace <format> with the mapping/rule language used, like R2R or RIF._
 
