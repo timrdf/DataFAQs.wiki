@@ -221,6 +221,35 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
 .
 ```
 
+#### How to handle Level 3: Missing information on vocabulary mappings
+
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing information on vocabulary mappings. Indicate whether mappings for proprietary vocabulary terms are provided (owl:equivalentClass, owl:equivalentProperty, rdfs:subClassOf, and/or rdfs:subPropertyOf links, or mappings expressed as RIF rules or using the R2R Mapping Language) by using the tag vocab-mappings. Use no-vocab-mappings otherwise._
+
+Then, click around the CKAN web UI:
+
+* http://datahub.io/dataset/twc-healthdata -> "[Resources (edit)](http://datahub.io/dataset/editresources/twc-healthdata)"
+* "[New resource...](http://datahub.io/dataset/editresources/twc-healthdata#)" in lower left.
+* "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
+* Paste in the `File URL` (e.g. http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17/provider/010054) and click `Add`.
+    * __Name__: 
+    * __Description__: 
+    * __Resource type__: 
+    * __Size (bytes)__: 
+    * __Mimetype__:
+    * __Mimetype (inner)__:
+* Click "Save Changes"
+
+Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
+
+```
+@base  <http://datahub.io/> .
+
+<dataset/twc-healthdata>
+   a datafaqs:CKANDataset;
+   moat:taggedWithTag <tag/vocab-mappings>;
+.
+```
+
 #### How to handle Level N: next
 
 When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _TODO_
