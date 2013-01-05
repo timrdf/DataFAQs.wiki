@@ -191,6 +191,35 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
 .
 ```
 
+#### How to handle Level 3: Missing voiD or Semantic Sitemap
+
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing voiD or Semantic Sitemap. Please provide a link to a voiD description or XML Sitemap if available in the Downloads & Resources section, using one of the following formats: meta/void, meta/sitemap._
+
+Then, click around the CKAN web UI:
+
+* http://datahub.io/dataset/twc-healthdata -> "[Resources (edit)](http://datahub.io/dataset/editresources/twc-healthdata)"
+* "[New resource...](http://datahub.io/dataset/editresources/twc-healthdata#)" in lower left.
+* "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
+* Paste in the `File URL` (e.g. http://healthdata.tw.rpi.edu/void) and click `Add`.
+    * __Name__: 
+    * __Description__: 
+    * __Resource type__: 
+    * __Size (bytes)__: 
+    * __Mimetype__:
+    * __Mimetype (inner)__:
+* Click "Save Changes"
+
+Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
+
+```
+@base  <http://datahub.io/> .
+
+<http://healthdata.tw.rpi.edu/void>
+   a void:DatasetDescription;
+   foaf:primaryTopic <dataset/twc-healthdata>;
+.
+```
+
 #### How to handle Level N: next
 
 When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _TODO_
@@ -207,6 +236,7 @@ Then, click around the CKAN web UI:
     * __Size (bytes)__: 
     * __Mimetype__:
     * __Mimetype (inner)__:
+* Click "Save Changes"
 
 Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py):
 
@@ -218,6 +248,16 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
    TODO
 .
 ```
+
+
+
+
+
+
+
+
+
+
 
 
 ### Old
