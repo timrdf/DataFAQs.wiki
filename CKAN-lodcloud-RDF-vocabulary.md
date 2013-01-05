@@ -343,6 +343,17 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
 
 When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing mapping(s). If the data set provides vocabulary mappings to other vocabularies, provide a link to the mapping file in the Resources section, using the following format: mapping/<format>. Replace <format> with the mapping/rule language used, like R2R or RIF._
 
+
+TODO: determine query that will give the eparam files:
+
+```
+<http://purl.org/twc/health/source/hub-healthdata-gov/dataset/food-recalls/version/2012-May-08/conversion/enhancement/1>
+   a conversion:LayerDataset, void:Dataset;
+   conversion:conversion_process [
+      a conversion:EnhancementConversionProcess;
+```
+
+
 Then, click around the CKAN web UI:
 
 * http://datahub.io/dataset/twc-healthdata -> "[Resources (edit)](http://datahub.io/dataset/editresources/twc-healthdata)"
