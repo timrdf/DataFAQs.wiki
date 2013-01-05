@@ -187,7 +187,7 @@ Or, assert it in RDF and POST it to [add-metadata.py](https://github.com/timrdf/
 
 <dataset/twc-healthdata>
    a datafaqs:CKANDataset;
-   TODO
+   void:uriSpace "http://purl.org/twc/health/";
 .
 ```
 
