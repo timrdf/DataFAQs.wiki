@@ -175,7 +175,6 @@ Then, click around the CKAN web UI:
 
 * http://datahub.io/dataset/twc-healthdata -> "[(Edit)](http://datahub.io/dataset/edit/twc-healthdata)"
 * "[Extras](http://datahub.io/dataset/edit/twc-healthdata#extras)" on left.
-* "[Link to a file](http://datahub.io/dataset/editresources/twc-healthdata#link-file)"
 * Under an empty `Add...` enter
     * __Key__: `namespace`
     * __Value__: `http://purl.org/twc/health/`
