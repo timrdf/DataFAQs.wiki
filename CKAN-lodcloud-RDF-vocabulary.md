@@ -44,7 +44,7 @@ Since there isn't an authoritative RDFization, we created our own. Hopefully, al
 
 #### How to handle: Level 2 (minimal) Missing example URI
 
-When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _TODO_
+When [validator](http://wifo5-03.informatik.uni-mannheim.de/lodcloud/ckan/validator/validate.php) reports: _Missing example URI. Please provide an example URI if available in the Downloads & Resources section, using one of the following formats: example/rdf+xml, example/turtle, example/ntriples, example/x-ntriples, example/x-quads, example/rdfa, example/x-trig._
 
 Find an interesting example resource:
 
