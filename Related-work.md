@@ -28,6 +28,8 @@ http://en.wikipedia.org/wiki/OntoClean
 
 [LDBC project](http://www.w3.org/mid/20121110174140.Horde.9G1LZT3WcOlQnnW0Ji6neCA@webmail.ics.forth.gr)
 
+http://blog.hubjects.com/2012/03/lov-stories-part-2-gardeners-and.html
+
 ### Tools
 
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
