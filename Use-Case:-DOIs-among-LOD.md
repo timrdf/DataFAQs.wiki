@@ -59,7 +59,7 @@ First, we'll make sure that we have described the dataset appropriately for our 
 .
 ```
 
-Next, we need to model the inputs and outputs for each FAqT Service. The input to a FAqT Service is a dcat:Dataset, but we can and should add additional descriptions that are appropriate for our use case.
+Next, we need to model the inputs and outputs for each FAqT Service. The input to a FAqT Service is a **dcat:Dataset**, but we can and should add additional descriptions that are appropriate for our use case.
 
 * For each http://dx.doi.org URI, SPARQL-query each Bubble's SPARQL endpoint to see if it is described there ([[BTE Between The Edges]] can be used to describe the domain of a URI).
 * For each **bibo:doi** value, SPARQL-query each Bubble's SPARQL endpoint to see if it is described there.
