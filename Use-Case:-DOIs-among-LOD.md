@@ -71,4 +71,6 @@ The final result that we are looking for would look something like the following
 .
 ```
 
+Since most LOD Cloud bubbles should have SPARQL endpoints, we'll avoid trying to access and load their **void:dataDumps** and instead query the SPARQL endpoint from within the FAqT Service. This assumption should be verified: how many bubbles offer endpoints, and how many offer data dumps, and how many do both/neither?
+
 ### What is next
