@@ -53,4 +53,22 @@ First, we'll make sure that we have described the dataset appropriately.
 
 Next, we need to model the inputs and outputs for each FAqT Service. The input to a FAqT Service is a dcat:Dataset, but we can and should add additional descriptions that are appropriate for our use case.
 
+* For each http://dx.doi.org URI, SPARQL-query each Bubble's SPARQL endpoint to see if it is described there.
+* For each bibo:doi value, SPARQL-query each Bubble's SPARQL endpoint to see if it is described there.
+
+The final result that we are looking for would look something like the following. The three **void:inDataset** would be asserted if the same URI is found in these datasets. The **owl:sameAs** would result when we find other URIs with the same **bibo:doi** in those sources. For the distinct URIs, we also indicate which LOD bubble they are from using **void:inDataset**.
+
+```
+<http://dx.doi.org/10.6073/AA/knb-lter-arc.1423.1>
+   void:inDataset <http://datahub.io/dataset/twc-logd>,
+                  <http://datahub.io/dataset/dbpedia>,
+                  <http://datahub.io/dataset/vivo-indiana-university>;
+   owl:sameAs <http://ieee.rkbexplorer.com/id/10.6073/AA/knb-lter-arc.1423.1>;
+
+.
+<http://ieee.rkbexplorer.com/id/10.6073/AA/knb-lter-arc.1423.1>
+   void:inDataset <http://datahub.io/dataset/rkb-explorer-ieee>;
+.
+```
+
 ### What is next
