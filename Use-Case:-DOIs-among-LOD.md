@@ -49,7 +49,15 @@ Then, we can commit the source data and the enhancement parameters (per [these c
 
 DataFAQs revolves around two things: Datasets and [[FAqT Service]]s. The data that we show above is the one dataset that we want to work with, i.e. "evaluate". We'll also need to create some FAqT Services to fulfill our use case of finding other Digital Objects that may be described elsewhere in the LOD Cloud.
 
-First, we'll make sure that we have described the dataset appropriately.
+First, we'll make sure that we have described the dataset appropriately for our use case. All that really matters is that the dataset describes some resources using the **bibo** vocabulary -- specifically, **bibo:doi**. We can reuse [VoID](http://www.w3.org/TR/void/) and [csv2rdf4lod's vocabulary](http://prefix.org/conversion) to do that:
+
+```
+<http://localhost/source/patrice/dataset/index-term-doi-pairs/version/2013-Jan-09>
+   a void:Dataset;
+   void:vocabulary bibo:;
+   conversion:uses_predicate bibo:doi;
+.
+```
 
 Next, we need to model the inputs and outputs for each FAqT Service. The input to a FAqT Service is a dcat:Dataset, but we can and should add additional descriptions that are appropriate for our use case.
 
