@@ -1,5 +1,6 @@
 ### What is first
 
+* [[Getting started]]
 * We did some DOI work at [vivohack11](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-vivohack11).
 
 ### What we will cover
