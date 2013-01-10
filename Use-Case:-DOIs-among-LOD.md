@@ -1,7 +1,10 @@
 ### What is first
 
+* We did some DOI work at [vivohack11](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-vivohack11).
+
 ### What we will cover
 
+This page describes how to use DataFAQs to find other LOD Cloud data sources that describe the same publications. This pattern could be applied more generally for a particular property's value (i.e., those that are often inverse functional).
 
 ### Let's get to it!
 
@@ -18,7 +21,7 @@ The DataOne project is working with some documents/datasets with indexing terms,
 "%285"|"doi:10.6073/AA/knb-lter-fce.108.5"
 ```
 
-With some quick csv2rdf4lod'ing, we can get good linked data URIs that reuse [bibo](http://prefix.cc/bibo):
+With some quick [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki)'ing, we can get good linked data URIs that reuse [bibo](http://prefix.cc/bibo):
 
 ```
 <http://dx.doi.org/10.5063/AA/nceas.227.15>
