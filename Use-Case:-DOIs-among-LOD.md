@@ -5,7 +5,7 @@
 
 ### What we will cover
 
-This page describes how to use DataFAQs to find other LOD Cloud data sources that describe the same publications. This pattern could be applied more generally for a particular property's value (i.e., those that are often inverse functional).
+This page describes how to use DataFAQs to find other LOD Cloud data sources that describe a set of publications. This pattern could be applied more generally for a particular property's value (i.e., those that are often inverse functional).
 
 ### Let's get to it!
 
