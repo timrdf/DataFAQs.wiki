@@ -44,3 +44,5 @@ Since we want to model this as good Linked Data, we can get better about the sou
 
 * __source identifier__: (what organization produced this data?)
 * __dataset identifier__: (what would the organization call it?)
+
+Then, we can commit the source data and the enhancement parameters (per [these conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed)) into an existing csv2rdf4lod node such as LOGD, whose [conversion data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) is [here](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/).
