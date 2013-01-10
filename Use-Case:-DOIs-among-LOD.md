@@ -83,4 +83,6 @@ Since most LOD Cloud bubbles should have SPARQL endpoints, we'll avoid trying to
 
 We can point out an existing SADI service [lift-ckan](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) (deployed [here](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan)) that accepts a **datafaqs:CKANDataset** and returns a well-structured RDF description using the DC Terms, VoID, and other vocabularies. This will include the **void:sparqlEndpoint** property, which we can use to query the dataset. [lift-ckan](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) can be used as a **datafaqs:DatasetAugmenter** within a [[FAqT Brick]] configuration (see "augmenters" in [[DataFAQs Core Services]]). Dataset augmenters provide additional descriptions about the POSTed URI and can supplement the descriptions provided by direct URI dereferencing. We need to do this because CKAN does not provide useful RDF descriptions when their datasets are dereferenced.
 
+We also need to find out all of the bubbles in the [lodcloud group](http://datahub.io/group/lodcloud). This can be done using the [by-ckan-group.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.py) [DataFAQs Core Service](DataFAQs Core Services).
+
 ### What is next
