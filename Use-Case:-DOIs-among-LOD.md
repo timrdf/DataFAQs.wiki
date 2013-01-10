@@ -39,3 +39,8 @@ With some quick [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/w
    bibo:doi "10.6073/AA/knb-lter-arc.1423.1" ;
    ov:csvRow "4"^^xsd:integer .
 ```
+
+Since we want to model this as good Linked Data, we can get better about the source identifier and the dataset identifier, per the [conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name):
+
+* __source identifier__: (what organization produced this data?)
+* __dataset identifier__: (what would the organization call it?)
