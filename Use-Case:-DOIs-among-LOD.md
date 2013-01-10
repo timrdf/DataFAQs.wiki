@@ -52,3 +52,5 @@ DataFAQs revolves around two things: Datasets and [[FAqT Service]]s. The data th
 First, we'll make sure that we have described the dataset appropriately.
 
 Next, we need to model the inputs and outputs for each FAqT Service. The input to a FAqT Service is a dcat:Dataset, but we can and should add additional descriptions that are appropriate for our use case.
+
+### What is next
