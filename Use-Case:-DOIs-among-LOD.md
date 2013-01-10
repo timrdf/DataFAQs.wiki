@@ -87,5 +87,6 @@ For a given **datafaqs:CKANDataset**, we need to find the SPARQL endpoint that i
 
 So, we've described our DOI dataset (as using bibo:doi), we've selected all 334 lodcloud datasets, and we've determined each lodcloud bubble's SPARQL endpoint (if available). This is enough metadata for a SADI service to query each SPARQL endpoint for the presence of our DOI URIs and our DOI values, and return a description of the dataset interconnections using the structure that we sketched above.
 
+To make all of this actually happen, we write a [[FAqT Brick]] configuration, and invoke the [df-epoch.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-epoch.sh) script. Though, we'll need to [Install DataFAQs](Installing DataFAQs) first.
 
 ### What is next
