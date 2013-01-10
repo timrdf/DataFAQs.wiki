@@ -48,3 +48,7 @@ Since we want to model this as good Linked Data, we can get better about the sou
 Then, we can commit the source data and the enhancement parameters (per [these conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed)) into an existing csv2rdf4lod node such as LOGD, whose [conversion data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) is [here](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/).
 
 DataFAQs revolves around two things: Datasets and [[FAqT Service]]s. The data that we show above is the one dataset that we want to work with, i.e. "evaluate". We'll also need to create some FAqT Services to fulfill our use case of finding other Digital Objects that may be described elsewhere in the LOD Cloud.
+
+First, we'll make sure that we have described the dataset appropriately.
+
+Next, we need to model the inputs and outputs for each FAqT Service. The input to a FAqT Service is a dcat:Dataset, but we can and should add additional descriptions that are appropriate for our use case.
