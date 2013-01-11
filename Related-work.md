@@ -32,6 +32,8 @@ http://blog.hubjects.com/2012/03/lov-stories-part-2-gardeners-and.html
 
 "There should be official sem web tests, badges and achievements based on passing things like this.  Described in linked data of course!" - Melvin Carvalho 4 Jan 2013 on public-lod
 
+http://sindice.com/developers/publishing
+
 ### Tools
 
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
