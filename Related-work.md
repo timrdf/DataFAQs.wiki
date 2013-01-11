@@ -107,6 +107,10 @@ query by temporal factors later, for example: 1) how the graph changed between 2
 
 [EARL [2] ReSpec HTML+RDFa rollup reports](http://www.w3.org/mid/E417CE81-9552-421F-816B-EEA87FA23B36@greggkellogg.net)
 
+
+For help in publishing great data, be sure you visit the Sindice Web Data Inspector. The Web Data Inspector will assist you by providing interactive data visualization and validation services. [1](http://sindice.com/developers/publishing)
+
+
 #### Webtest
 
 There are quite a few testing frameworks available but I think only two major once make sense for ckan. The first is Twill and the second is WebTest.
