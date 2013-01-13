@@ -15,10 +15,10 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 ### How to create a FAqT service
 
 * 1) Choose the service's relative path
-    * Choosing your new service's relative path keeps it organized among the other services in your collection.
-    * The path that we choose organizes service's source code in our code repository.
-    * The services' deployment URI will follow the same relative path.
-    * e.g. `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs.py]()the service [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py).py
+    * Choosing our new service's relative path keeps it organized among the other services.
+    * The path that we choose organizes the service's source code in our code repository.
+    * The same path is used when deploying the service.
+    * e.g. `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) in the code repository [here](https://github.com/timrdf/DataFAQs/blob/master/).
     * e.g. https://github.com/timrdf/DataFAQs/blob/master/ ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py)) and
     *      http://sparql.tw.rpi.edu/services/datafaqs/ ([deployed](http://sparql.tw.rpi.edu/services/datafaqs/))
     * http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/sparql-service-description/named-graphs
