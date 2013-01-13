@@ -21,7 +21,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * The path that we choose organizes the service's source code in our code repository, as well as when it is deployed on a server.
     * e.g. `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) in [this](https://github.com/timrdf/DataFAQs/blob/master/) code repository. Similarly, `services/sadi/faqt/sparql-service-description` is the (same) relative path for [named-graphs](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/sparql-service-description/named-graphs), which is the deployment location of the code above, relative to [this](http://aquarius.tw.rpi.edu/projects/datafaqs/) server.
     * Make the directory for the relative path. For example, if the service's relative path is `services/sadi/faqt/sparql-service-description`, `mkdir -p services/sadi/faqt/sparql-service-description` from within `DataFAQs/`. 
-* 2) Copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.py)
+* 2) Copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.py).
     * `cp services/sadi/faqt-template.py <relative-path>/<local-name>`, e.g. `cp services/sadi/faqt-template.py services/sadi/faqt/sparql-service-description/named-graphs.py`
 * 3) Edit your copy of the template to make it your own.
     * provide `servicePath = 'services/sadi'` (use `pwd | sed 's/^.*services/services/'`)
