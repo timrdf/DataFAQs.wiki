@@ -16,7 +16,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 * 0) First, git clone your fork of [git://github.com/timrdf/DataFAQs.git](https://github.com/timrdf/DataFAQs), which creates a directory `DataFAQs` on your local system.
 
-* 1) Choose the service's relative path
+* 1) Decide the **relative path** of the service you want to create.
     * Choosing our new service's relative path keeps it organized among the other services that we have created.
     * The path that we choose organizes the service's source code in our code repository, as well as when it is deployed on a server.
     * e.g. `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) in [this](https://github.com/timrdf/DataFAQs/blob/master/) code repository. Similarly, `services/sadi/faqt/sparql-service-description` is the (same) relative path for [named-graphs](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/sparql-service-description/named-graphs), which is the deployment location of the code above, relative to [this](http://aquarius.tw.rpi.edu/projects/datafaqs/) server.
