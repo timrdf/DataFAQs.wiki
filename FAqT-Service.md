@@ -14,11 +14,13 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 ### How to create a FAqT service
 
-* 1) choose the service's relative path
-    * e.g. [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py).py's relative path is `services/sadi/faqt/sparql-service-description`.
-    * This path will be relative to the source code root AND the deployment URI.
+* 1) Choose the service's relative path
+    * The path that we choose organizes service's source code in our code repository.
+    * The services' deployment URI will follow the same relative path.
+    * e.g. `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs.py]()the service [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py).py
     * e.g. https://github.com/timrdf/DataFAQs/blob/master/ ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py)) and
     *      http://sparql.tw.rpi.edu/services/datafaqs/ ([deployed](http://sparql.tw.rpi.edu/services/datafaqs/))
+    * http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/sparql-service-description/named-graphs
 * 2) copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.py) and fill it in
     * provide `servicePath = 'services/sadi'` (use `pwd | sed 's/^.*services/services/'`)
     * s/TEMPLATE-CLASS-NAME/ with a name for the python class
