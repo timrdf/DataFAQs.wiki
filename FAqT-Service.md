@@ -26,13 +26,13 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 * 3) Edit your copy of the template to make it your own.
     * `cd <relative-path>` e.g. `cd services/sadi/faqt/sparql-service-description/`
     * `vi <local-name>.py` e.g. `vi named-graphs.py`
-    * 3.A) Provide `servicePath = 'services/sadi'` (use `pwd | sed 's/^.*services/services/'`)
-    * 3.B) Replace `TEMPLATE-CLASS-NAME` with a name for the python class
-    * 3.C) Replace `TEMPLATE-NAME` with a name for the service (will become part of its external URI)
-    * 3.D) Provide a description in the attribute `serviceDescriptionText`
-    * 3.E) [optional] Provide a comment in the attribute `comment`
-    * 3.F) Replace the value of `result.protegedc_creator    = ''` with your email address
-    * 3.G) Replace the value of `dev_port = 9106` with a port reserved from below (add a new entry)
+    * 3.A) Replace the value of `servicePath = 'services/sadi'` (use `pwd | sed 's/^.*services/services/'`).
+    * 3.B) Replace `TEMPLATE-CLASS-NAME` with a name for the python class.
+    * 3.C) Replace `TEMPLATE-NAME` with a name for the service (will become part of its external URI).
+    * 3.D) Provide a description in the attribute `serviceDescriptionText`.
+    * 3.E) [optional] Provide a comment in the attribute `comment`.
+    * 3.F) Replace the value of `result.protegedc_creator    = ''` with your email address.
+    * 3.G) Replace the value of `dev_port = 9106` with a port reserved from below (add a new entry).
 * 4) Implement the `process(input)` method
     * add any new namespace prefixes that you want to use (e.g. `ns.register(sd='http://www.w3.org/ns/sparql-service-description#')`)
     * make sure the return values of `getInputClass` and `getOutputClass` reflect your SADI service.
