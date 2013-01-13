@@ -32,7 +32,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * 3.D) Provide a description in the attribute `serviceDescriptionText`.
     * 3.E) [optional] Provide a comment in the attribute `comment`.
     * 3.F) Replace the value of `result.protegedc_creator    = ''` with your email address.
-    * 3.G) Replace the value of `dev_port = 9106` with a port reserved from below (add a new entry).
+    * 3.G) Replace the value of `dev_port = 9106` with a port reserved in <a href="test-ports">this</a> list (add a new entry for your service).
 * 4) Implement the `process(input)` method
     * add any new namespace prefixes that you want to use (e.g. `ns.register(sd='http://www.w3.org/ns/sparql-service-description#')`)
     * make sure the return values of `getInputClass` and `getOutputClass` reflect your SADI service.
@@ -235,7 +235,7 @@ After [deploying the service](Sample FAqT deployment to) to its [public home](ht
 
 If you want to run an evaluation epoch with just the `in-sparql-endpoint` evaluation service and the two datasets in the example, use [this epoch configuration](https://github.com/timrdf/DataFAQs/blob/master/doc/examples/lodstat-1-good-1-bad/faqt-brick/epoch.ttl).
 
-### Test ports
+### <a id="test-ports"></a>Test ports
 
 This section is used to reserve ports for each FAqT evaluation service, so we can test many at the same time without having collisions. The services listed are available in the [repository](https://github.com/timrdf/DataFAQs/tree/master/services/sadi).
 
