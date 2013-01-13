@@ -14,13 +14,13 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 ### How to create a FAqT service
 
-First, git clone your fork of [[git://github.com/timrdf/DataFAQs.git]], which creates a directory `DataFAQs`.
+First, git clone your fork of [git://github.com/timrdf/DataFAQs.git], which creates a directory `DataFAQs`.
 
 * 1) Choose the service's relative path
     * Choosing our new service's relative path keeps it organized among the other services that we have created.
     * The path that we choose organizes the service's source code in our code repository, as well as when it is deployed on a server.
     * e.g. `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) in [this](https://github.com/timrdf/DataFAQs/blob/master/) code repository. Similarly, `services/sadi/faqt/sparql-service-description` is the (same) relative path for [named-graphs](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/sparql-service-description/named-graphs), which is the deployment location of the code above, relative to [this](http://aquarius.tw.rpi.edu/projects/datafaqs/) server.
-    * If the service's relative path is `services/sadi/faqt/sparql-service-description`, `mkdir -p services/sadi/faqt/sparql-service-description` from within `DataFAQs/`. 
+    * Make the directory for the relative path. For example, if the service's relative path is `services/sadi/faqt/sparql-service-description`, `mkdir -p services/sadi/faqt/sparql-service-description` from within `DataFAQs/`. 
 * 2) copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.py) and fill it in
     * provide `servicePath = 'services/sadi'` (use `pwd | sed 's/^.*services/services/'`)
     * s/TEMPLATE-CLASS-NAME/ with a name for the python class
