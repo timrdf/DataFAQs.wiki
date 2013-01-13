@@ -14,7 +14,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 ### How to create a FAqT service
 
-First, git clone your fork of git://github.com/timrdf/DataFAQs.git, which creates a directory `DataFAQs`.
+First, git clone your fork of [git://github.com/timrdf/DataFAQs.git](https://github.com/timrdf/DataFAQs), which creates a directory `DataFAQs` on your local system.
 
 * 1) Choose the service's relative path
     * Choosing our new service's relative path keeps it organized among the other services that we have created.
