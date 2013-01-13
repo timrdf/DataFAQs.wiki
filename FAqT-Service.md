@@ -17,8 +17,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 * 1) Choose the service's relative path
     * Choosing our new service's relative path keeps it organized among the other services.
     * The path that we choose organizes the service's source code in our code repository, as well as when it is deployed on a server.
-    * e.g. `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) in [this](https://github.com/timrdf/DataFAQs/blob/master/) code repository.
-    * similarly, `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/sparql-service-description/named-graphs), which is the code above deployed at [this](http://aquarius.tw.rpi.edu/projects/datafaqs/) server.
+    * e.g. `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) in [this](https://github.com/timrdf/DataFAQs/blob/master/) code repository. Similarly, `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/sparql-service-description/named-graphs), which is the code above deployed at [this](http://aquarius.tw.rpi.edu/projects/datafaqs/) server.
     * e.g. https://github.com/timrdf/DataFAQs/blob/master/ ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py)) and
     *      http://sparql.tw.rpi.edu/services/datafaqs/ ([deployed](http://sparql.tw.rpi.edu/services/datafaqs/))
     * http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/sparql-service-description/named-graphs
