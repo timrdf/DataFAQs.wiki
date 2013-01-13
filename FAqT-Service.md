@@ -28,7 +28,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * `vi <local-name>.py` e.g. `vi named-graphs.py`
     * 3.A) Replace the value of `servicePath = 'services/sadi'` (use `pwd | sed 's/^.*services/services/'`).
     * 3.B) Replace `TEMPLATE-CLASS-NAME` with a name for the python class.
-    * 3.C) Replace `TEMPLATE-NAME` with a name for the service (will become part of its external URI).
+    * 3.C) Replace `TEMPLATE-NAME` with a name for the service (will become part of its external URI); use **local-name** that you chose in Step 1.
     * 3.D) Provide a description in the attribute `serviceDescriptionText`.
     * 3.E) [optional] Provide a comment in the attribute `comment`.
     * 3.F) Replace the value of `result.protegedc_creator    = ''` with your email address.
