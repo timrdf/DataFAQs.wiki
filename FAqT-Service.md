@@ -32,7 +32,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * 3.D) Provide a description in the attribute `serviceDescriptionText`.
     * 3.E) [optional] Provide a comment in the attribute `comment`.
     * 3.F) Replace the value of `result.protegedc_creator    = ''` with your email address.
-    * 3.G) Replace the value of `dev_port = 9106` with a port reserved in <a href="test-ports">this</a> list (add a new entry for your service).
+    * 3.G) Replace the value of `dev_port = 9106` with a port reserved in <a href="#test-ports">this</a> list (add a new entry for your service).
 * 4) Implement the `process(input)` method
     * add any new namespace prefixes that you want to use (e.g. `ns.register(sd='http://www.w3.org/ns/sparql-service-description#')`)
     * make sure the return values of `getInputClass` and `getOutputClass` reflect your SADI service.
