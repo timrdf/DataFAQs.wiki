@@ -24,6 +24,8 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 * 2) Copy the [template](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.py).
     * `cp services/sadi/faqt-template.py <relative-path>/<local-name>`, e.g. `cp services/sadi/faqt-template.py services/sadi/faqt/sparql-service-description/named-graphs.py`
 * 3) Edit your copy of the template to make it your own.
+    * `cd <relative-path>` e.g. `cd services/sadi/faqt/sparql-service-description/`
+    * `vi <local-name>.py` e.g. `vi named-graphs.py`
     * provide `servicePath = 'services/sadi'` (use `pwd | sed 's/^.*services/services/'`)
     * s/TEMPLATE-CLASS-NAME/ with a name for the python class
     * s/TEMPLATE-NAME/ with a name for the service (will become part of its external URI)
