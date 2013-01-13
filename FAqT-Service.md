@@ -14,7 +14,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 ### How to create a FAqT service
 
-* 1) Choose the service's relative path
+* 1) Choose the service's relative path, so that it's organized among the other services.
     * The path that we choose organizes service's source code in our code repository.
     * The services' deployment URI will follow the same relative path.
     * e.g. `services/sadi/faqt/sparql-service-description` is the relative path for [named-graphs.py]()the service [services/sadi/faqt/sparql-service-description/named-graphs](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py).py
