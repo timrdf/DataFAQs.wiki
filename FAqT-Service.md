@@ -34,8 +34,8 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * 3.F) Replace the value of `result.protegedc_creator    = ''` with your email address.
     * 3.G) Replace the value of `dev_port = 9106` with a port reserved in <a href="#test-ports">this</a> list (add a new entry for your service).
 * 4) Implement the `process(input)` method
+    * Set the return values of `getInputClass` and `getOutputClass` to characterize your SADI service.
     * Add any new namespace prefixes that you want to use (e.g. `ns.register(sd='http://www.w3.org/ns/sparql-service-description#')`)
-    * Make sure the return values of `getInputClass` and `getOutputClass` reflect your SADI service.
     * Evaluate the dataset URI `input.subject` in `def process(self, input, output):` and say what you think about it by describing `output`. (For the SuRF and rdflib concepts, see [[SADI Semantic Web Services framework]])
     * Use [Beautiful Soup](FAqT Service using Beautiful Soup) or [Ripple](FAqT Service using Ripple)
 * 5) Test your service
