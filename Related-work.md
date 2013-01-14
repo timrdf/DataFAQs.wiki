@@ -34,6 +34,8 @@ http://blog.hubjects.com/2012/03/lov-stories-part-2-gardeners-and.html
 
 http://sindice.com/developers/publishing
 
+http://nanopub.org/wordpress/?page_id=57
+
 ### Tools
 
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
