@@ -285,6 +285,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9233 by-ckan-installation.py
 * 9234 with-rdf-extension.py
 * 9235 services/sadi/faqt/naming/between-the-edges
+* 9236 services/sadi/faqt/vocabulary/uses/prov
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
