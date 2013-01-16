@@ -5,7 +5,7 @@
 
 ### Let's get to it!
 
-Send http://datahub.io/dataset/dbpedia to http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan:
+Send http://datahub.io/dataset/dbpedia to http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan to get a good RDF description (dereferencing the URI doesn't provide such good RDF):
 
 ```
 $ cat dbpedia.ttl 
