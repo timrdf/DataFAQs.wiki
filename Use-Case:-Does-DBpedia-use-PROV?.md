@@ -9,6 +9,8 @@ Send http://datahub.io/dataset/dbpedia to http://aquarius.tw.rpi.edu/projects/da
 
 ```
 $ curl -H "Accept: text/turtle" -L http://datahub.io/dataset/dbpedia
+
+  <dcat:Dataset rdf:about="http://datahub.io/dataset/dbpedia">
 ...
         <dcat:distribution>
             <dcat:Distribution>
