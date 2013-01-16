@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-This page describes how to use DataFAQs to determine what -- if any -- PROV-O terms DBPedia uses. It shows how to reuse existing Linked Data and SADI services to answer the question.
+This page describes how to use [DataFAQs](https://github.com/timrdf/DataFAQs/wiki) to determine what -- if any -- [PROV-O](http://www.w3.org/TR/prov-o/) terms DBPedia asserts. It shows how to reuse existing Linked Data and [SADI](SADI Semantic Web Services framework) services to answer the question.
 
 ### Let's get to it!
 
