@@ -12,7 +12,7 @@ First, we need to find out where DBPedia's SPARQL endpoint is, and we can find t
 
 
 ```
-$ curl -H "Accept: text/turtle" -L http://datahub.io/dataset/dbpedia
+$ curl -H "Accept: application/rdf+xml" -L http://datahub.io/dataset/dbpedia
 
   <dcat:Dataset rdf:about="http://datahub.io/dataset/dbpedia">
 ...
