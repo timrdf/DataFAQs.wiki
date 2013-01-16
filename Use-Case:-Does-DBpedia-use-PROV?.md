@@ -80,3 +80,5 @@ prov:wasDerivedFrom a rdf:Property;
 ```
 
 ### What is next
+
+* The series of calls shown on this page can be specified by writing an RDF configuration (which uses PROV-O); see [[FAqT Brick]].
