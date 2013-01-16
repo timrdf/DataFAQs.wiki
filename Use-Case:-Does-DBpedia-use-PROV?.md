@@ -51,5 +51,19 @@ $ curl -H "Content-Type: text/turtle" -d @dbpedia.ttl http://aquarius.tw.rpi.edu
 Next, we POST the RDF description of DBPedia (which includes the reference to the SPARQL endpoint) to the SADI service 
 http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/vocabulary/uses/prov.py)).
 
+```
+$ bash-3.2$ grep "sparql" dbpedia-deref.ttl 
+...
+dcat:accessURL <http://dbpedia.org/sparql>
+...
+
+$ grep "sparql" dbpedia-lifted.ttl 
+...
+    void:sparqlEndpoint <http://dbpedia.org/sparql>;
+...
+
+
+curl -H "Content-Type: text/turtle" -d @dbpedia-deref.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov
+```
 
 ### What is next
