@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-This page describes how to use [DataFAQs](https://github.com/timrdf/DataFAQs/wiki) to determine which -- if any -- [PROV-O](http://www.w3.org/TR/prov-o/) terms DBPedia asserts in its SPARQL endpoint. It shows how to reuse existing Linked Data and [SADI](SADI Semantic Web Services framework) services to answer the question. BTW, the answer is that DBPedia only uses http://www.w3.org/ns/prov#wasDerivedFrom, and it uses it 11,547,302 times.
+This page describes how to use [DataFAQs](https://github.com/timrdf/DataFAQs/wiki) to determine which -- if any -- [PROV-O](http://www.w3.org/TR/prov-o/) terms are asserted in DBPedia's SPARQL endpoint. It shows how to reuse existing Linked Data and [SADI](SADI Semantic Web Services framework) services to answer the question. BTW, the answer is that DBPedia only uses http://www.w3.org/ns/prov#wasDerivedFrom, and it uses it 11,547,302 times.
 
 ### Let's get to it!
 
