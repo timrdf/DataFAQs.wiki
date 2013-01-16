@@ -14,6 +14,7 @@ $ cat dbpedia.ttl
 
 <http://datahub.io/dataset/dbpedia> a dcat:Dataset, datafaqs:CKANDataset;
 
+$ curl -H "Content-Type: text/turtle" -d @dbpedia.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan
 ```
 
 http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov
