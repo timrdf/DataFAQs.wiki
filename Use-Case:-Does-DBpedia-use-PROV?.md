@@ -49,7 +49,7 @@ $ curl -H "Content-Type: text/turtle" -d @dbpedia.ttl http://aquarius.tw.rpi.edu
 ```
 
 Next, we POST the RDF description of DBPedia (which includes the reference to the SPARQL endpoint) to the SADI service 
-http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/vocabulary/uses/prov.py)).
+http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/vocabulary/uses/prov.py)). We can post either the RDF that we got from dereferencing DBPedia's URI, or the RDF that we got from the lifting SADI service.
 
 ```
 $ bash-3.2$ grep "sparql" dbpedia-deref.ttl 
@@ -57,13 +57,21 @@ $ bash-3.2$ grep "sparql" dbpedia-deref.ttl
 dcat:accessURL <http://dbpedia.org/sparql>
 ...
 
+$ curl -H "Content-Type: text/turtle" -d @dbpedia-deref.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov
+...
+prov:wasDerivedFrom a rdf:Property;
+    sio:count 11547302 .
+...
+
 $ grep "sparql" dbpedia-lifted.ttl 
 ...
     void:sparqlEndpoint <http://dbpedia.org/sparql>;
 ...
 
-
-curl -H "Content-Type: text/turtle" -d @dbpedia-deref.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov
+$ curl -H "Content-Type: text/turtle" -d @dbpedia-lifted.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov
+...
+TODO
+...
 ```
 
 ### What is next
