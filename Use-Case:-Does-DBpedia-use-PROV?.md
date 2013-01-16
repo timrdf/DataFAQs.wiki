@@ -30,7 +30,7 @@ $ curl -H "Accept: application/rdf+xml" -L http://datahub.io/dataset/dbpedia
 ...
 ```
 
-Because CKAN doesn't always provide the best structured RDF, we can POST DBPedia's URI (http://datahub.io/dataset/dbpedia) to the SADI service that *does* provide a nice RDF description: http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan (dereferencing the URI provides a good enough representation for the SPARQL endpoint, but doesn't provide other details very well.):
+Because CKAN doesn't always provide the best structured RDF, we can POST DBPedia's URI (http://datahub.io/dataset/dbpedia) to the SADI service that *does* provide a nice RDF description: http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan. Dereferencing the URI provides a good enough representation for the SPARQL endpoint, but doesn't provide other details very well.
 
 ```
 $ cat dbpedia.ttl 
