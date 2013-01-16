@@ -8,7 +8,7 @@ This page describes how to use [DataFAQs](https://github.com/timrdf/DataFAQs/wik
 
 ### Let's get to it!
 
-First, we need to find out where DBPedia's SPARQL endpoint is, and we can find that out using Linked Data. Dereference DBPedia's URI to find out:
+First, we need to find out where DBPedia's SPARQL endpoint is, and we can find that out using Linked Data. Dereference DBPedia's URI to find out (unfortunately, CKAN does not return Turtle):
 
 
 ```
