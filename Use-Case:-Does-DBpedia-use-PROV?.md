@@ -33,6 +33,8 @@ $ curl -H "Accept: application/rdf+xml" -L http://datahub.io/dataset/dbpedia
 
 Because CKAN doesn't always provide the best structured RDF, we can POST DBPedia's URI (http://datahub.io/dataset/dbpedia) to the SADI service that *does* provide a nice RDF description: http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py)). Dereferencing the URI provides a good enough representation for the SPARQL endpoint, but doesn't provide other details very well.
 
+(Note: the SADI services deployed under http://aquarius.tw.rpi.edu/projects/datafaqs/services are currently broken with a HTTP 500, but the work fine if deployed on your local machine by running `python lift-ckan.py` from the same directory)
+
 ```
 $ cat dbpedia.ttl 
 @prefix dcat:     <http://www.w3.org/ns/dcat#> .
@@ -50,6 +52,8 @@ $ curl -H "Content-Type: text/turtle" -d @dbpedia.ttl http://aquarius.tw.rpi.edu
 
 Next, we POST the RDF description of DBPedia (which includes the reference to the SPARQL endpoint) to the SADI service 
 http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/vocabulary/uses/prov.py)). We can post either the RDF that we got from dereferencing DBPedia's URI, or the RDF that we got from the lifting SADI service.
+
+(Note: the SADI services deployed under http://aquarius.tw.rpi.edu/projects/datafaqs/services are currently broken with a HTTP 500, but the work fine if deployed on your local machine by running `python prov.py` from the same directory)
 
 ```
 $ grep "sparql" dbpedia-deref.ttl 
