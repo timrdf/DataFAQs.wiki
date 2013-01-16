@@ -52,7 +52,7 @@ Next, we POST the RDF description of DBPedia (which includes the reference to th
 http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov ([source code](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/vocabulary/uses/prov.py)). We can post either the RDF that we got from dereferencing DBPedia's URI, or the RDF that we got from the lifting SADI service.
 
 ```
-$ bash-3.2$ grep "sparql" dbpedia-deref.ttl 
+$ grep "sparql" dbpedia-deref.ttl 
 ...
 dcat:accessURL <http://dbpedia.org/sparql>
 ...
