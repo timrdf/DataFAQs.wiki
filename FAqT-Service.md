@@ -38,7 +38,7 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * Add any new namespace prefixes that you want to use (e.g. `ns.register(sd='http://www.w3.org/ns/sparql-service-description#')`)
     * Evaluate the dataset URI `input.subject` in `def process(self, input, output):` and say what you think about it by describing `output`. (For the SuRF and rdflib concepts, see [[SADI Semantic Web Services framework]])
     * Use [Beautiful Soup](FAqT Service using Beautiful Soup) or [Ripple](FAqT Service using Ripple)
-    * Execute SPARQL queries using [SuRF](http://packages.python.org/SuRF/query.html#constructing-queries-in-a-programmatic-way), similar to how [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py#L216) does it.
+    * Use [SuRF](http://packages.python.org/SuRF/query.html#constructing-queries-in-a-programmatic-way) to execute SPARQL queries against the POSTed RDF graph similar to how [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py#L216) does it.
 * 5) Test your service.
     * Create sample inputs in `<TEMPLATE-NAME>-materials/sample-inputs/` (e.g. [mondeca.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs-materials/sample-inputs/mondeca.ttl))
     * Temporarily deploy the service on localhost (e.g. `python named-graphs.py`)
