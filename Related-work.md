@@ -190,6 +190,8 @@ thorough detail.
 
 ### Conferences and Workshops 
 
+http://ontolog.cim3.net/cgi-bin/wiki.pl?ConferenceCall_2013_01_17
+
 ISWC 2012:
 * http://iswc2012.semanticweb.org/sites/default/files/76490417.pdf
 
