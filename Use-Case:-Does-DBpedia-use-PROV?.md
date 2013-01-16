@@ -1,6 +1,7 @@
 ### What is first
 
 * [[Getting started]]
+* We use [SADI](SADI Semantic Web Services framework) as part of the solution.
 
 ### What we will cover
 
