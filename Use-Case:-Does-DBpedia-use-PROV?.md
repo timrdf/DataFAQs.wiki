@@ -1,7 +1,10 @@
 ### What is first
 
+* [[Getting started]]
+
 ### What we will cover
 
+This page describes how to use DataFAQs to determine what -- if any -- PROV-O terms DBPedia uses. It shows how to reuse existing Linked Data and SADI services to answer the question.
 
 ### Let's get to it!
 
