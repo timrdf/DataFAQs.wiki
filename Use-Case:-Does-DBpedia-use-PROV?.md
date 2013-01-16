@@ -70,7 +70,8 @@ $ grep "sparql" dbpedia-lifted.ttl
 
 $ curl -H "Content-Type: text/turtle" -d @dbpedia-lifted.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/faqt/vocabulary/uses/prov
 ...
-TODO
+prov:wasDerivedFrom a rdf:Property;
+    sio:count 11547302 .
 ...
 ```
 
