@@ -36,6 +36,8 @@ http://sindice.com/developers/publishing
 
 http://nanopub.org/wordpress/?page_id=57
 
+Clinical Quality Linked Data release from HDI 2011 mentioned at [hhs challenge](http://www.healthdata.gov/blog/domain-challenge-1-metadata)
+
 ### Tools
 
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
