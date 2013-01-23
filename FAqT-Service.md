@@ -289,6 +289,7 @@ This section is used to reserve ports for each FAqT evaluation service, so we ca
 * 9236 services/sadi/faqt/vocabulary/uses/prov
 * 9237 services/sadi/faqt/vocabulary/uses/dcat
 * 9238 services/sadi/faqt/vocabulary/uses/void
+* 9239 services/sadi/faqt/vocabulary/uses/dcterms
 
 The [faqt-template.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt-template.rpy) includes a print out with a sample of how to call it:
 
