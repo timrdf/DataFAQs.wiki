@@ -192,6 +192,8 @@ thorough detail.
 
 ### Conferences and Workshops 
 
+http://www.iaria.org/conferences2013/ICIW13.html
+
 http://data.semanticweb.org/usewod/2013/ 
 
 http://ontolog.cim3.net/cgi-bin/wiki.pl?ConferenceCall_2013_01_17
