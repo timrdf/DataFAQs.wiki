@@ -192,6 +192,8 @@ thorough detail.
 
 ### Conferences and Workshops 
 
+http://www.w3.org/2013/04/odw/
+
 http://www.iaria.org/conferences2013/ICIW13.html
 
 http://data.semanticweb.org/usewod/2013/ 
