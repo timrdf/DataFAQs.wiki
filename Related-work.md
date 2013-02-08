@@ -38,7 +38,7 @@ http://nanopub.org/wordpress/?page_id=57
 
 Clinical Quality Linked Data release from HDI 2011 mentioned at [hhs challenge](http://www.healthdata.gov/blog/domain-challenge-1-metadata)
 
-[survey of ontology use](http://www.w3.org/mid/CACHzV2P2vjhObt1EKy2+F--Q_6cmWhcfqL0T43XvEo01QE=NMA@mail.gmail.com) by Paul Warren Knowledge Media Institute
+[survey of ontology use](CACHzV2PRo8jbc+65+8p=egF1czpi-_LuX-hwMLF2ggt-TdfPDQ@mail.gmail.com) by Paul Warren Knowledge Media Institute
 
 ### Tools
 
