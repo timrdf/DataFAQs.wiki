@@ -117,6 +117,8 @@ query by temporal factors later, for example: 1) how the graph changed between 2
 For help in publishing great data, be sure you visit the Sindice Web Data Inspector. The Web Data Inspector will assist you by providing interactive data visualization and validation services. [1](http://sindice.com/developers/publishing)
 
 
+http://www.bioontology.org/wiki/index.php/Ontology_Metrics?pop=true
+
 #### Webtest
 
 There are quite a few testing frameworks available but I think only two major once make sense for ckan. The first is Twill and the second is WebTest.
