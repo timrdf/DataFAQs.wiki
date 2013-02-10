@@ -30,22 +30,22 @@ Processing faqt-0.0.1-py2.7.egg
 Moving faqt-0.0.1-py2.7.egg to /usr/lib/python2.7.2/site-packages
 ...
 
-Installed /Users/lebot/afrl/usr/lib/python2.7.2/site-packages/faqt-0.0.1-py2.7.egg
+Installed /Users/me/usr/lib/python2.7.2/site-packages/faqt-0.0.1-py2.7.egg
 ...
 
-Installed /Users/lebot/afrl/usr/lib/python2.7.2/site-packages/surf.rdflib-1.0.0_r338-py2.7.egg
+Installed /Users/me/usr/lib/python2.7.2/site-packages/surf.rdflib-1.0.0_r338-py2.7.egg
 ...
 
-Installed /Users/lebot/afrl/usr/lib/python2.7.2/site-packages/rdfextras-0.2-py2.7.egg
+Installed /Users/me/usr/lib/python2.7.2/site-packages/rdfextras-0.2-py2.7.egg
 ...
 
-Installed /Users/lebot/afrl/usr/lib/python2.7.2/site-packages/SuRF-1.1.4_r352-py2.7.egg
+Installed /Users/me/usr/lib/python2.7.2/site-packages/SuRF-1.1.4_r352-py2.7.egg
 ...
 
-Installed /Users/lebot/afrl/usr/lib/python2.7.2/site-packages/rdflib-3.2.1-py2.7.egg
+Installed /Users/me/usr/lib/python2.7.2/site-packages/rdflib-3.2.1-py2.7.egg
 ...
 
-Installed /Users/lebot/afrl/usr/lib/python2.7.2/site-packages/pyparsing-1.5.6-py2.7.egg
+Installed /Users/me/usr/lib/python2.7.2/site-packages/pyparsing-1.5.6-py2.7.egg
 ...
 
 Installed /usr/lib/python2.7.2/site-packages/simplejson-2.6.1-py2.7-macosx-10.8-intel.egg
