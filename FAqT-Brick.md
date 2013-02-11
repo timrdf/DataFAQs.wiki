@@ -269,18 +269,18 @@ bash-3.2$ df-epoch.sh --force-epoch
 
 ### Removing an epoch's slice
 
-If you want to get rid of an epoch, first remove the epoch-specific materials from `datafaqs.localhost/epochs` and use `datafaqs-purge-unlisted-epochs.sh` to take care of the rest:
+If you want to get rid of an epoch, first remove the epoch-specific materials from `datafaqs.localhost/epochs` and use `df-purge-orphaned-epochs.sh` to take care of the rest:
 
 ```
 bash-3.2$ rm -rf __PIVOT_epoch/2012-01-13_17_49_46/
 
-bash-3.2$ datafaqs-purge-unlisted-epochs.sh 
-usage: datafaqs-purge-unlisted-epochs.sh <-n | -w>
+bash-3.2$ df-purge-orphaned-epochs.sh
+usage: df-purge-orphaned-epochs.sh <-n | -w>
 
   -n: perform dry run; do not modify anything.
   -w: remove all epochs that are not listed in __PIVOT_epoch/
 
-bash-3.2$ datafaqs-purge-unlisted-epochs.sh -w
+bash-3.2$ df-purge-orphaned-epochs.sh -w
 [INFO] Removing 2012-01-13_17_49_46
 [INFO] Removing 2012-01-13_17_49_46
 [INFO] Removing 2012-01-13_17_49_46
@@ -289,7 +289,7 @@ bash-3.2$ datafaqs-purge-unlisted-epochs.sh -w
 ...
 ```
 
-`datafaqs-purge-unlisted-epochs.sh` walks the rest of the FAqT brick and removes all materials created during epochs that are *not* listed in `__PIVOT_epoch/`. The example usage above removes the forced epoch that was created in the `--force-epoch` example earlier.
+`df-purge-orphaned-epochs.sh` walks the rest of the FAqT brick and removes all materials created during epochs that are *not* listed in `__PIVOT_epoch/`. The example usage above removes the forced epoch that was created in the `--force-epoch` example earlier.
 
 ### Reapplying the FAqT service evaluations within an epoch
 
