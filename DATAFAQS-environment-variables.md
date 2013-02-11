@@ -57,7 +57,7 @@ Places in the implementation that use `DATAFAQS_BASE_URI`:
 
 * Used by [bin/df-epoch.sh](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch.sh) to name some graphs, named graphs (e.g. `<$DATAFAQS_BASE_URI/datafaqs/epoch/$epoch/config/faqt-services>` and `void:dataDump <{{DATAFAQS_BASE_URI}}/datafaqs/dump/{{DUMP}}>`)
 * Used by [bin/df-epoch-metadata.py](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch-metadata.py) to determine URIs of graphs, named graphs, epochs, faqt services, datasets, etc. (e.g. `<{{DATAFAQS_BASE_URI}}/datafaqs/epoch/{{EPOCH}}>`)
-* Used by [packages/faqt.python/faqt/faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py) to self-report provenance of any [[FAqT Service]] that extends this superclass:
+* Used by [packages/faqt.python/faqt/faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py) to self-report provenance of any [[FAqT Service]] that extends this superclass (see example below). Note that this environment variable must be accessible to the service via [mod_env](http://httpd.apache.org/docs/2.2/mod/mod_env.html) if the services are deployed using [mod_python](http://www.modpython.org/).
 
 ```
 # curl http://lod.melagrid.org/services/sadi/faqt/vocabulary/uses/prov
@@ -68,13 +68,14 @@ Places in the implementation that use `DATAFAQS_BASE_URI`:
 ...
 <#attribution-afe7ae56-7483-11e2-8185-96c47a284d2a>
     a prov:Attribution;
-    prov:agent   <http://howdy.melagrid.org/datafaqs/services/sadi/faqt/vocabulary/uses/prov>; # ADDED
+    prov:agent   <http://howdy.melagrid.org/datafaqs/services/sadi/faqt/vocabulary/uses/prov>; # ADDED (was <>)
     prov:hadPlan <https://raw.github.com/timrdf/DataFAQs/master/services/sadi/faqt/vocabulary/uses/prov.py> .
 ...
-<http://howdy.melagrid.org/datafaqs/services/sadi/faqt/vocabulary/uses/prov> # ADDED
-   a datafaqs:FAqTService, prov:Agent, foaf:Agent;
-   rdfs:seeAlso  <https://github.com/timrdf/DataFAQs/wiki/FAqT-Service>;
-   prov:generatedAtTime "2013-02-11T19:46:11.527095"^^xsd:dateTime .
+<http://howdy.melagrid.org/datafaqs/services/sadi/faqt/vocabulary/uses/prov> # ADDED (was <>)
+   a datafaqs:FAqTService,
+     prov:Agent, foaf:Agent;                                                 # ADDED
+   rdfs:seeAlso  <https://github.com/timrdf/DataFAQs/wiki/FAqT-Service>;     # ADDED
+   prov:generatedAtTime "2013-02-11T19:46:11.527095"^^xsd:dateTime .         # ADDED
 ```
 
 
