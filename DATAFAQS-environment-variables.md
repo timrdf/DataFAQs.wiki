@@ -57,7 +57,7 @@ Places in the implementation that use `DATAFAQS_BASE_URI`:
 
 * Used by [bin/df-epoch.sh](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch.sh) to name some graphs, named graphs (e.g. `<$DATAFAQS_BASE_URI/datafaqs/epoch/$epoch/config/faqt-services>` and `void:dataDump <{{DATAFAQS_BASE_URI}}/datafaqs/dump/{{DUMP}}>`)
 * Used by [bin/df-epoch-metadata.py](https://github.com/timrdf/DataFAQs/tree/master/bin/df-epoch-metadata.py) to determine URIs of graphs, named graphs, epochs, faqt services, datasets, etc. (e.g. `<{{DATAFAQS_BASE_URI}}/datafaqs/epoch/{{EPOCH}}>`)
-* Used by [packages/faqt.python/faqt/faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py) to self-report provenance of any [[FAqT Service]] that extends this superclass (see example below). Note that this environment variable must be accessible to the service via [mod_env](http://httpd.apache.org/docs/2.2/mod/mod_env.html) if the services are deployed using [mod_python](http://www.modpython.org/).
+* Used by [packages/faqt.python/faqt/faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py) to self-report provenance of any [[FAqT Service]] that extends this superclass (see example below). Note that this environment variable must be accessible to the service via [mod_env](http://httpd.apache.org/docs/2.2/mod/mod_env.html) (e.g. `PassEnv`, `SetEnv`, or `/etc/apache2/envvar`) if the services are deployed using [mod_python](http://www.modpython.org/).
 
 ```
 # curl http://lod.melagrid.org/services/sadi/faqt/vocabulary/uses/prov
