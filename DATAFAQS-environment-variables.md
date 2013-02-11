@@ -147,14 +147,11 @@ exit .
 
 If you don't care, set it with `/dev/null`; if you want to poke around, use `export DATAFAQS_LOG_DIR=`pwd``
 
-### DATAFAQS_PROVENANCE_CODE_RAW_BASE
+### DATAFAQS_PROVENANCE_CODE_RAW_BASE and DATAFAQS_PROVENANCE_CODE_PAGE_BASE
 
-The base URI for the version-controlled source code of the FAqT Services.
-Used in [[faqt.python package]] to provide PROV-O assertions about the services.
-
-### DATAFAQS_PROVENANCE_CODE_PAGE_BASE
-
-see DATAFAQS_PROVENANCE_CODE_RAW_BASE. The base URI for the page (not the source code). Used in [[faqt.python package]] to provide PROV-O assertions about the services.
+* `DATAFAQS_PROVENANCE_CODE_RAW_BASE ` is the base URI for the version-controlled **source code** of the FAqT Services.
+Used in the superclass of all [[FAqT Service]]s, i.e., [[faqt.python package]] ([faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py)) to provide PROV-O assertions about the services.
+* `DATAFAQS_PROVENANCE_CODE_PAGE_BASE` is the base URI for the **page** about the source code (as opposed to the **source code** itself). Used in [[faqt.python package]] to provide PROV-O assertions about the services.
 
 ### CSV2RDF4LOD_HOME
 
