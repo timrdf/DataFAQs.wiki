@@ -470,6 +470,7 @@ Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and
 * https://github.com/okfn/ckan/blob/master/ckan/lib/accept.py handles conneg to CKAN URIs.
 * http://docs.ckan.org/en/latest/linked-data-and-rdf.html
 * http://lab.linkeddata.deri.ie/2011/grefine-ckan/
+* http://semantic.ckan.net/sparql is still alive as of Feb 2013, as a second-life maintained by OpenLink.
 
 ### What's next
 
