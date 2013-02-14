@@ -119,6 +119,9 @@ For help in publishing great data, be sure you visit the Sindice Web Data Inspec
 
 http://www.bioontology.org/wiki/index.php/Ontology_Metrics?pop=true
 
+
+http://aers.data2semantics.org/yasgui/ pulled the list of LOD SPARQL endpoints from http://semantic.ckan.net/sparql (which is no longer supported).
+
 #### Webtest
 
 There are quite a few testing frameworks available but I think only two major once make sense for ckan. The first is Twill and the second is WebTest.
