@@ -471,6 +471,7 @@ Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and
 * http://docs.ckan.org/en/latest/linked-data-and-rdf.html
 * http://lab.linkeddata.deri.ie/2011/grefine-ckan/
 * http://semantic.ckan.net/sparql is still alive as of Feb 2013, as a second-life maintained by OpenLink.
+* https://github.com/srkunze/ckanext-semantic searches for the oldest VoID stats or oldest dataset without any VoID stats and then generated the corresponding VoID and save it to a given triplestore.
 
 ### What's next
 
