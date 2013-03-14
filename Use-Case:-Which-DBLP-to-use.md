@@ -15,8 +15,6 @@ The fourth [6] provides a description and some code [7] about how theirs was cre
 The end of my story actually fizzles out, since [4] and [5] provide what I need, so I can hopefully reuse theirs instead of needing to reproduce their results from scratch.
 But that fact remains that four efforts were made to transform one dataset, which seems to oppose the "convergence story" that semantic web usual cling on to.
 
-Are there some recurring factors in this very simple example that we can use to highlight some of the issues that we think are important for the community?
-
 [1] http://datahub.io/dataset?q=DBLP
 
 [2] http://datahub.io/dataset/dblp
