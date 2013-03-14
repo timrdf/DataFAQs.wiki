@@ -23,9 +23,15 @@ Tim
 p.s. I'm still trying to figure out if I can help co-chair...
 
 [1] http://datahub.io/dataset?q=DBLP
+
 [2] http://datahub.io/dataset/dblp
+
 [3] http://datahub.io/dataset/fu-berlin-dblp
+
 [4] http://datahub.io/dataset/rkb-explorer-dblp
+
 [5] http://datahub.io/dataset/l3s-dblp
+
 [6] http://datahub.io/dataset/sweto-dblp
+
 [7] http://knoesis.wright.edu/library/ontologies/swetodblp/
