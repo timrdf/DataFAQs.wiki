@@ -17,11 +17,6 @@ But that fact remains that four efforts were made to transform one dataset, whic
 
 Are there some recurring factors in this very simple example that we can use to highlight some of the issues that we think are important for the community?
 
-Regards,
-Tim
-
-p.s. I'm still trying to figure out if I can help co-chair...
-
 [1] http://datahub.io/dataset?q=DBLP
 
 [2] http://datahub.io/dataset/dblp
