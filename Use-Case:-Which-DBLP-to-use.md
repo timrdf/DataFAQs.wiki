@@ -28,3 +28,11 @@ But that fact remains that four efforts were made to transform one dataset, whic
 [6] http://datahub.io/dataset/sweto-dblp
 
 [7] http://knoesis.wright.edu/library/ontologies/swetodblp/
+
+### RKB Explorer
+
+http://datahub.io/dataset/rkb-explorer-ieee for a project that finished about 5 years ago.
+(Like all the rkbexplorer sites).
+
+They did NLP using IAI Saabrucken to help.
+That is we (they) did a whole knowledge classification thing, then trained a classifier and then ran it on the papers. The output can be seen at http://www.rkbexplorer.com/saarbrucken/
