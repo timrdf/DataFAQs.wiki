@@ -1,6 +1,7 @@
 ### What is first?
 
 * [[DataFAQs Core Services]] includes referencers, which can wrap sameas.org
+* The best publication (as of Mar 2013) on sameas.org is [here](http://eprints.soton.ac.uk/267587/)
 
 ### What we will cover?
 
