@@ -46,6 +46,8 @@ Stian's responses to Sarven's provenance dataset: http://www.w3.org/mid/51364C90
 
 [The Amsterdam Manifesto on Data Citation Principles](https://docs.google.com/document/d/1ON0yy2_jT2VxL_Cdm03HgMSNnN1A6VzvDQrTi577-ig/mobilebasic?pli=1)
 
+http://sites.tufts.edu/liam/deliverables/prospectus-for-linked-archival-metadata-a-guidebook/
+
 ### Tools
 
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
