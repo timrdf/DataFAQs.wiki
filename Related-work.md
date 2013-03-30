@@ -44,6 +44,8 @@ Stian's responses to Sarven's provenance dataset: http://www.w3.org/mid/51364C90
 
 [Why Linked Data is Not Enough for Scientists](http://eprints.soton.ac.uk/271587/)
 
+[The Amsterdam Manifesto on Data Citation Principles](https://docs.google.com/document/d/1ON0yy2_jT2VxL_Cdm03HgMSNnN1A6VzvDQrTi577-ig/mobilebasic?pli=1)
+
 ### Tools
 
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
