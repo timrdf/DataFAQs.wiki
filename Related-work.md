@@ -4,6 +4,8 @@ http://linkeduniversities.org/lu/index.php/datasets-and-endpoints/
 
 ### Discussions 
 
+[The Amsterdam Manifesto on Data Citation Principles](https://docs.google.com/document/d/1ON0yy2_jT2VxL_Cdm03HgMSNnN1A6VzvDQrTi577-ig/mobilebasic?pli=1)
+
 There have been some discussions about the semantic web reaching the "[slope of enlightment](http://www.gartner.com/id=1758314)" [on the lifesci list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/2011Dec/0024.html).
 
 [http://semwebquality.org](http://semwebquality.org/mediawiki/index.php?title=SemWebQuality.org) has some very nice materials regarding data quality.
