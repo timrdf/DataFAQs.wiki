@@ -52,6 +52,8 @@ http://sites.tufts.edu/liam/deliverables/prospectus-for-linked-archival-metadata
 
 ### Tools
 
+https://github.com/cbaillie/QualityAssessmentFramework
+
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
 
 Mondeca hosts a [dashbord showing SPARQL endpoint status](http://labs.mondeca.com/sparqlEndpointsStatus/) for all SPARQL endpoints mentioned in http://thedatahub.org/group/lodcloud (Dr. Pierre-Yves Vandenbussche).
