@@ -12,7 +12,7 @@ How to use DataFAQs within Prizms.
 ```
 lebot@datafaqstest:~$ bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")
 
-lebot@datafaqstest:~$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user lodcloud --repos git@github.com:timrdf/lodcloud.git --our-base-uri http://aquarius.tw.rpi.edu/projects/datafaqstest --our-source-id us --our-datahub-id datafaqs
+lebot@datafaqstest:~$ prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user lodcloud --repos git@github.com:timrdf/lodcloud.git --upstream-ckan --our-base-uri http://aquarius.tw.rpi.edu/projects/datafaqstest --our-source-id us --our-datahub-id datafaqs
 ```
 
 ### What is next
