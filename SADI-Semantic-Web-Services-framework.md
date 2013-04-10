@@ -290,7 +290,7 @@ When using Eclipse Indigo, change the type `doc/generate sadi service.launch` to
 `<launchConfiguration type="org.eclipse.m2e.Maven2LaunchConfigurationType">`
 This is because the zip that the SADI people offer is for older Eclipse.
 
-Thanks to Nick del Rio for his [create war.launch](https://github.com/nicholasdelrio/ELSeWeb/blob/master/sadi-services-v2/doc/eclipse/generate%20war.launch). Plop it into your doc/eclipse directory (next to `generate sadi service.launch` from the `sadi-service-skeleton-0.1.1-e3.7.zip`), refresh within eclipse, and it'll be available from `Run -> Run Configurations... -> Maven Build`.
+Thanks to Nick del Rio for his [create war.launch](https://github.com/nicholasdelrio/ELSeWeb/blob/master/sadi-services-v2/doc/eclipse/generate%20war.launch). Plop it into your `doc/eclipse/` directory (next to `generate sadi service.launch` from the `sadi-service-skeleton-0.1.1-e3.7.zip`), refresh within eclipse, and it'll be available from `Run -> Run Configurations... -> Maven Build`.
 
 After dropping `target/sadi-services.war` into a tomcat `webapps/` directory, http://localhost:8080/sadi-services/ will list the services.
 
