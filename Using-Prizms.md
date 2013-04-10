@@ -10,7 +10,7 @@ How to use DataFAQs within Prizms.
 
 
 ```
-bash < <(curl -sL http://purl.org/twc/install/prizms) 
+bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")
 ```
 
 ### What is next
