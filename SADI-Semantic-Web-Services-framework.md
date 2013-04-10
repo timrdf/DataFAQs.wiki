@@ -6,7 +6,7 @@
 
 ### What we'll cover
 
-This page provides some developer notes that try to help those that want to write a SADI service. Although the focus is on using the python implementation, there are some bits about using java, too. We use python because we've found it much easier to develop, maintain, and deploy.
+This page provides some developer notes that try to help those that want to write a SADI service. Although the focus is on using the python implementation, there are some bits about using java, too. We use python because we've found it much easier to develop, maintain, and deploy. However, we've recently decided to switch to Java to implement SADI services because the python stack has been too brittle (e.g., it can't parse non-ASCII RDF, it fails to execute SPARQL-as-string in SuRF, and it "randomly" hits AttributeError:n3 on larger POSTed inputs).
 
 ### Let's get to it
 
