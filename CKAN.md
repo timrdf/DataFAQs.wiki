@@ -465,6 +465,76 @@ from ckan-sadi import *
 Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and extend that class as you show below, then have your classes extend that one.
 
 
+### Dataset changes
+
+(Apr 2013)
+
+http://docs.ckan.org/en/latest/api.html#get-able-api-functions describes how to construct the URL for the functions listed at http://docs.ckan.org/en/latest/ckan.logic.action.get.html
+
+* http://docs.ckan.org/en/latest/ckan.logic.action.get.html#ckan.logic.action.get.package_revision_list), and another one to get the revision details 
+    * e.g. for [klappstuhlclub](http://datahub.io/api/3/action/package_revision_list?id=klappstuhlclub)
+
+```
+{
+  "help": "Return a dataset (package)'s revisions as a list of dictionaries.\n\n    :param id: the id or name of the dataset\n    :type id: string\n\n    ",
+  "success": true,
+  "result": [
+    {
+      "id": "3d1b86ca-557a-4be2-82e6-2eeb2d9f0e4b",
+      "timestamp": "2011-10-05T15:32:01.037585",
+      "message": "",
+      "author": "139.18.255.65",
+      "approved_timestamp": null
+    },
+    {
+      "id": "998ebea5-d7e1-4c13-a76a-d7e9b8dd9688",
+      "timestamp": "2011-09-12T07:32:17.038294",
+      "message": "",
+      "author": "http:\/\/kurzum.myopenid.com\/",
+      "approved_timestamp": null
+    },
+    {
+      "id": "82b23f1a-5fdb-40f3-88a9-b4bbb1b46e76",
+      "timestamp": "2011-09-09T08:23:54.817967",
+      "message": "",
+      "author": "anjeve",
+      "approved_timestamp": null
+    },
+    {
+      "id": "20f06b51-2db0-49ca-888d-7facfc4d2a42",
+      "timestamp": "2011-09-09T08:18:29.275626",
+      "message": "",
+      "author": "anjeve",
+      "approved_timestamp": null
+    },
+    {
+      "id": "275cb117-0a25-4a66-bdf1-092bb99ea853",
+      "timestamp": "2011-09-09T07:56:31.842035",
+      "message": "",
+      "author": "anjeve",
+      "approved_timestamp": null
+    },
+    {
+      "id": "9e81f0ab-d0b5-49e1-a82c-11c5951a550f",
+      "timestamp": "2011-09-09T07:56:01.188565",
+      "message": "",
+      "author": "anjeve",
+      "approved_timestamp": null
+    },
+    {
+      "id": "28abe894-2cf1-4eb6-bd93-b14e0292042b",
+      "timestamp": "2011-09-09T07:53:14.447832",
+      "message": "creation",
+      "author": "http:\/\/kurzum.myopenid.com\/",
+      "approved_timestamp": null
+    }
+  ]
+}
+```
+
+* http://docs.ckan.org/en/latest/ckan.logic.action.get.html#ckan.logic.action.get.revision_show). Wit
+
+
 ### Misc CKAN bits
 
 * https://github.com/okfn/ckan/blob/master/ckan/lib/accept.py handles conneg to CKAN URIs.
