@@ -532,7 +532,8 @@ http://docs.ckan.org/en/latest/api.html#get-able-api-functions describes how to 
 }
 ```
 
-* http://docs.ckan.org/en/latest/ckan.logic.action.get.html#ckan.logic.action.get.revision_show). Wit
+* http://docs.ckan.org/en/latest/ckan.logic.action.get.html#ckan.logic.action.get.revision_show).
+    * e.g. [anjeve's revision on 2011-09-09](http://datahub.io/api/3/action/revision_show?id=82b23f1a-5fdb-40f3-88a9-b4bbb1b46e76)
 
 
 ### Misc CKAN bits
