@@ -535,6 +535,8 @@ http://docs.ckan.org/en/latest/api.html#get-able-api-functions describes how to 
 * http://docs.ckan.org/en/latest/ckan.logic.action.get.html#ckan.logic.action.get.revision_show).
     * e.g. [anjeve's revision on 2011-09-09](http://datahub.io/api/3/action/revision_show?id=82b23f1a-5fdb-40f3-88a9-b4bbb1b46e76)
 
+Still need to find the call for e.g. http://datahub.io/revision/diff/farmers-markets-geographic-data-united-states?diff_entity=package&oldid=6278d190-33b2-4bf9-9e77-8a0f35d2540c&diff=9c2545b8-ebf1-42bf-ac92-633ff5ceba3f
+
 
 ### Misc CKAN bits
 
