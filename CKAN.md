@@ -546,6 +546,7 @@ Still need to find the call for e.g. http://datahub.io/revision/diff/farmers-mar
 * http://semantic.ckan.net/sparql is still alive as of Feb 2013, as a second-life maintained by OpenLink.
 * https://github.com/srkunze/ckanext-semantic searches for the oldest VoID stats or oldest dataset without any VoID stats and then generated the corresponding VoID and save it to a given triplestore.
 * Sean put together this overview of the CKAN code: https://gist.github.com/seanh/3414107
+* https://github.com/open-data/ckanapi
 
 ### What's next
 
