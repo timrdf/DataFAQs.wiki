@@ -306,7 +306,7 @@ mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceName=lift-ckan
 
 http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2
 
-`webapp/WEB-INF/web.xml` maps the requested URL to the Java class name using the following two snippets:
+`webapp/WEB-INF/web.xml` maps the requested URL to the Java class name using the following two snippets. For example, this enables requests to http://localhost:8080/sadi-services/faqt/sparql-service-description/named-graphs to invoke the `processInput(Resource input, Resource output)` method on the Java class `edu.rpi.tw.data.quality.sadi.faqt.sparql_service_description.NamedGraphs`.
 
 ```
   <servlet-mapping>
