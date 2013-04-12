@@ -294,6 +294,19 @@ Thanks to Nick del Rio for his [create war.launch](https://github.com/nicholasde
 
 After dropping `target/sadi-services.war` into a tomcat `webapps/` directory, http://localhost:8080/sadi-services/ will list the services.
 
+Reimplementing lift-ckan.py, from `DataFAQs/src/eclipse_workspace/sadi-services`:
+
+```
+mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceName=lift-ckan /
+  -DserviceClass=edu.rpi.tw.data.quality.sadi.ckan.LiftCKAN /
+  -DinputClass=http://purl.org/twc/vocab/datafaqs#CKANDataset /
+  -DoutputClass=http://purl.org/twc/vocab/datafaqs#CKANDataset /
+  -DcontactEmail=lebot@rpi.edu
+```
+
+http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2
+
+
 ### (INCOMPLETE) Example SADI Service: HomologeneClusterConsistency
 
 (Notes on SADI for LOBD with Jim McCusker)
