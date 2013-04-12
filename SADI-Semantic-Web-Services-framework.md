@@ -306,6 +306,20 @@ mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceName=lift-ckan
 
 http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2
 
+`webapp/WEB-INF/web.xml` maps the requested URL to the Java class name using the following two snippets:
+
+```
+  <servlet-mapping>
+    <servlet-name>named-graphs</servlet-name>
+    <url-pattern>/faqt/sparql-service-description/named-graphs</url-pattern>
+  </servlet-mapping>
+  ...
+  <servlet>
+    <servlet-name>named-graphs</servlet-name>
+    <servlet-class>edu.rpi.tw.data.quality.sadi.faqt.sparql_service_description.NamedGraphs</servlet-class>
+  </servlet>
+```
+
 
 ### (INCOMPLETE) Example SADI Service: HomologeneClusterConsistency
 
