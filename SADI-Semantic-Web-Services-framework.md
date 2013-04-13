@@ -323,7 +323,7 @@ http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2
 
 Project-level workflow to develop a Java SADI service:
 
-* Deploy dependency [utilities/ckanclient-j/github/CKANClient-J](https://github.com/timrdf/CKANClient-J)
+* Deploy dependency [utilities/ckanclient-j/github/CKANClient-J](https://github.com/timrdf/CKANClient-J) into local `~/.m2/repository`
     * `ant dist`
     * `source pom.sh`
 * Edit Java source code, e.g. [LiftCKAN.java](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/ckan/LiftCKAN.java)
