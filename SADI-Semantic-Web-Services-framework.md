@@ -329,7 +329,7 @@ Project-level workflow to develop a Java SADI service:
 * Edit Java source code, e.g. [LiftCKAN.java](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/ckan/LiftCKAN.java)
 * Build the .war from [DataFAQs/src/eclipse_workspace/sadi-services](https://github.com/timrdf/DataFAQs/tree/master/src/java/sadi-services)
     * `mvn org.apache.maven.plugins:maven-war-plugin:2.2:war` -> `target/sadi-services.war` = [services/sadi/sadi-services.war](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/sadi-services.war)
-* Plop into a Tomcat `webapps/`
+* Plop into a Tomcat `webapps/` and see the listing at e.g. http://aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/
 
 ### (INCOMPLETE) Example SADI Service: HomologeneClusterConsistency
 
