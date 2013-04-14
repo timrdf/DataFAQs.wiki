@@ -503,6 +503,28 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
 .
 ```
 
+### Finding invalid RDF results
+
+The following command will list the files returned that were not valid RDF.
+
+```
+find __PIVOT_epoch/2013-04-14/__PIVOT_dataset/ -name "augmentation-*" -o -name "reference-*" | xargs valid-rdf.sh -v | grep "^no"
+```
+
+e.g., when `reference-1` contains HTML, we can see where it came from from the corresponding `get-reference-1.sh`:
+
+```
+bash-3.2$ head -5  __PIVOT_epoch/2013-04-14/__PIVOT_dataset//thedatahub.org/dataset/webnmasunotraveler/reference-1
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+ <head>
+  <title>Index of /metadata</title>
+ </head>
+bash-3.2$ cat __PIVOT_epoch/2013-04-14/__PIVOT_dataset//thedatahub.org/dataset/webnmasunotraveler/get-reference-1.sh 
+curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://webenemasuno.linkeddata.es/metadata > reference-1
+```
+
+
 
 ### What's next
 
