@@ -320,12 +320,12 @@ http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2
   </servlet>
 ```
 
-
 Project-level workflow to develop a Java SADI service:
 
 * Deploy dependency [utilities/ckanclient-j/github/CKANClient-J](https://github.com/timrdf/CKANClient-J) into local `~/.m2/repository`
     * `ant dist`
     * `source pom.sh`
+    * A good intro to [gson](http://www.javacreed.com/gson-deserialiser-example/)
 * Edit Java source code, e.g. [LiftCKAN.java](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/ckan/LiftCKAN.java)
 * Build the .war from [DataFAQs/src/eclipse_workspace/sadi-services](https://github.com/timrdf/DataFAQs/tree/master/src/java/sadi-services)
     * `mvn org.apache.maven.plugins:maven-war-plugin:2.2:war` -> `target/sadi-services.war` = [services/sadi/sadi-services.war](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/sadi-services.war)
