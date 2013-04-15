@@ -469,6 +469,8 @@ Since it'll be in your python path. You can have ckan-sadi.py import sadi.py and
 
 (Apr 2013)
 
+CKAN lists dataset changes (e.g. [klappstuhlclub](http://datahub.io/dataset/history/klappstuhlclub))
+
 http://docs.ckan.org/en/latest/api.html#get-able-api-functions describes how to construct the URL for the functions listed at http://docs.ckan.org/en/latest/ckan.logic.action.get.html
 
 * http://docs.ckan.org/en/latest/ckan.logic.action.get.html#ckan.logic.action.get.package_revision_list), and another one to get the revision details 
