@@ -258,6 +258,8 @@ SePublica2012 an ESWC2012 Workshop
 
 Journal of Web Semantics Special Issue on Evaluation of Semantic Technologies. Special Issue on Visualisation of and Interaction with Semantic Web Data. Special issue of the International Journal on Semantic Web and Information Systems http://www.ijswis.org/?q=node%2F41 Editors: Matthew Rowe , Aba-Sah Dadzie
 
+http://ontologymatching.org/publications.html
+
 ### Work before Linked Data ###
 
 * wang & strong (1996 – beyond accuracy) Recommended by Helena
