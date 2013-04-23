@@ -50,6 +50,8 @@ Stian's responses to Sarven's provenance dataset: http://www.w3.org/mid/51364C90
 
 http://sites.tufts.edu/liam/deliverables/prospectus-for-linked-archival-metadata-a-guidebook/
 
+http://www.dbis.informatik.hu-berlin.de/fileadmin/research/papers/conferences/2009-ldow-hartig.pdf
+
 ### Tools
 
 https://github.com/cbaillie/QualityAssessmentFramework
