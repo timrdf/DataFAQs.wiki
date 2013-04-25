@@ -368,6 +368,11 @@ http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2
   </servlet>
 ```
 
+```
+mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceClass=edu.rpi.tw.data.quality.sadi.faqt.lodcloud.basic.TaggedWithLOD -DinputClass=http://purl.org/twc/vocab/datafaqs#CKANDataset -D
+outputClass=http://purl.org/twc/vocab/datafaqs#Evaluated -DcontactEmail=lebot@rpi.edu -DserviceName=tagged-with-lod
+```
+
 Project-level workflow to develop a Java SADI service:
 
 * Deploy dependency [utilities/ckanclient-j/github/CKANClient-J](https://github.com/timrdf/CKANClient-J) into local `~/.m2/repository`
