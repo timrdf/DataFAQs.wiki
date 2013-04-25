@@ -344,7 +344,8 @@ After dropping `target/sadi-services.war` into a tomcat `webapps/` directory, ht
 Reimplementing lift-ckan.py, from `DataFAQs/src/eclipse_workspace/sadi-services`:
 
 ```
-mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceName=lift-ckan /
+mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service /
+  -DserviceName=lift-ckan /
   -DserviceClass=edu.rpi.tw.data.quality.sadi.ckan.LiftCKAN /
   -DinputClass=http://purl.org/twc/vocab/datafaqs#CKANDataset /
   -DoutputClass=http://purl.org/twc/vocab/datafaqs#CKANDataset /
