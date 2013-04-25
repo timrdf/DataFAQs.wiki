@@ -9,6 +9,8 @@
 
 This page provides some developer notes that try to help those that want to write a SADI service. Although the focus initial was on using the python implementation, there are some bits about using java that will evolve. We originally used python because we've found it much easier to develop, maintain, and deploy. However, we've recently decided to switch to Java to implement SADI services because the python stack has been too brittle in our uses (e.g., it can't parse non-ASCII RDF, it fails to execute SPARQL-as-string in SuRF, and it "randomly" hits AttributeError:n3 on larger POSTed inputs).
 
+* [Using Java](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java)
+
 ### Let's get to it
 
 The SADI Semantic Web-Services framework is __web services done right__, and we're excited to incorporate it as a fundamental design element for [DataFAQs](https://github.com/timrdf/DataFAQs/wiki). This page provides some information about how to set up your own SADI service, and thus a DataFAQs FAqT service.
