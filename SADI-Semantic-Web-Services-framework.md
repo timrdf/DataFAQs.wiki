@@ -18,6 +18,8 @@ The SADI Semantic Web-Services framework is __web services done right__, and we'
 
 For a walk through on how to talk to an existing SADI service, see the [page on csv2rdf4lod's wiki](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SADI-Semantic-Web-Services-framework).
 
+### sadi.py
+
 The following technologies are stacked together to create your sadi.py service:
 
 * your sadi.py service
@@ -25,8 +27,6 @@ The following technologies are stacked together to create your sadi.py service:
 * SuRF
 * rdflib
 * python
-
-### sadi.py
 
 [Jim McCusker](http://tw.rpi.edu/instances/JamesMcCusker) contributed a [python implementation](http://code.google.com/p/sadi/source/browse/trunk/python/sadi.python/sadi/sadi.py) to the [SADI code base](http://code.google.com/p/sadi/source/checkout), adding a third language to the two that already exist (Java and Perl).
 
