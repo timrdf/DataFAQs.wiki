@@ -352,7 +352,6 @@ mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service /
   -DcontactEmail=lebot@rpi.edu
 ```
 
-http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2
 
 `webapp/WEB-INF/web.xml` maps the requested URL to the Java class name using the following two snippets. For example, this enables requests to http://localhost:8080/sadi-services/faqt/sparql-service-description/named-graphs to invoke the `processInput(Resource input, Resource output)` method on the Java class `edu.rpi.tw.data.quality.sadi.faqt.sparql_service_description.NamedGraphs`.
 
@@ -378,7 +377,7 @@ Project-level workflow to develop a Java SADI service:
 * Deploy dependency [utilities/ckanclient-j/github/CKANClient-J](https://github.com/timrdf/CKANClient-J) into local `~/.m2/repository`
     * `ant dist`
     * `source pom.sh`
-    * A good intro to [gson](http://www.javacreed.com/gson-deserialiser-example/) (and how to handle [lists in gson](http://stackoverflow.com/questions/5722043/load-from-json-in-list-of-elements))
+    * A good intro to [gson](http://www.javacreed.com/gson-deserialiser-example/) (and how to handle [lists in gson](http://stackoverflow.com/questions/5722043/load-from-json-in-list-of-elements)). [gson on mavencentral](http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2).
 * Edit Java source code, e.g. [LiftCKAN.java](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/ckan/LiftCKAN.java)
 * Build the .war from [DataFAQs/src/eclipse_workspace/sadi-services](https://github.com/timrdf/DataFAQs/tree/master/src/java/sadi-services)
     * `mvn org.apache.maven.plugins:maven-war-plugin:2.2:war` -> `target/sadi-services.war` = [services/sadi/sadi-services.war](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/sadi-services.war)
