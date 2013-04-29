@@ -378,9 +378,9 @@ t -DoutputClass=http://purl.org/twc/vocab/datafaqs#Evaluated -DcontactEmail=lebo
 Project-level workflow to develop a Java SADI service:
 
 * Deploy dependency [utilities/ckanclient-j/github/CKANClient-J](https://github.com/timrdf/CKANClient-J) into local `~/.m2/repository`
+    * A good intro to using [gson](http://www.javacreed.com/gson-deserialiser-example/) (and how to handle [lists in gson](http://stackoverflow.com/questions/5722043/load-from-json-in-list-of-elements)). [gson on mvnrepository](http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2).
     * `ant dist`
     * `source pom.sh`
-    * A good intro to [gson](http://www.javacreed.com/gson-deserialiser-example/) (and how to handle [lists in gson](http://stackoverflow.com/questions/5722043/load-from-json-in-list-of-elements)). [gson on mvnrepository](http://mvnrepository.com/artifact/com.google.code.gson/gson/2.2.2).
 * Edit Java source code, e.g. [LiftCKAN.java](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/ckan/LiftCKAN.java)
 * Build the .war from [DataFAQs/src/java/sadi-services](https://github.com/timrdf/DataFAQs/tree/master/src/java/sadi-services)
     * `mvn org.apache.maven.plugins:maven-war-plugin:2.2:war` -> `target/sadi-services.war` = [services/sadi/sadi-services.war](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/sadi-services.war)
