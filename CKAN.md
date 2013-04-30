@@ -312,6 +312,8 @@ returns
 }
 ```
 
+### Updating a dataset
+
 **Q:** Add a tag to a dataset?
 
 For example, tag http://thedatahub.org/dataset/white-house-visitor-access-records with "no-deref-vocab"
