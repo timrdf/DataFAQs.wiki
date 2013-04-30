@@ -138,6 +138,8 @@ http://aers.data2semantics.org/yasgui/ pulled the list of LOD SPARQL endpoints f
 
 ckanext-qa
 
+http://purl.org/openorg/corrections
+
 #### Webtest
 
 There are quite a few testing frameworks available but I think only two major once make sense for ckan. The first is Twill and the second is WebTest.
