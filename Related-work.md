@@ -54,6 +54,8 @@ http://www.dbis.informatik.hu-berlin.de/fileadmin/research/papers/conferences/20
 
 ### Tools
 
+http://wiki.publicdata.eu/wiki/CSV2RDF_Application
+
 https://github.com/cbaillie/QualityAssessmentFramework
 
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
