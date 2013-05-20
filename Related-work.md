@@ -52,6 +52,8 @@ http://sites.tufts.edu/liam/deliverables/prospectus-for-linked-archival-metadata
 
 http://www.dbis.informatik.hu-berlin.de/fileadmin/research/papers/conferences/2009-ldow-hartig.pdf
 
+[Nine simple ways to make it easier to (re)use your data](http://software-carpentry.org/blog/2013/05/reuse-your-data.html?utm_content=bufferf7b50&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer)
+
 ### Tools
 
 http://wiki.publicdata.eu/wiki/CSV2RDF_Application
