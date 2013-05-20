@@ -4,7 +4,7 @@ http://linkeduniversities.org/lu/index.php/datasets-and-endpoints/
 
 ### Discussions 
 
-"[the web is powered by feedback loops between people and information]", [Jon Kleinberg](https://twitter.com/fabien_gandon/status/335448356358877184) 
+"the web is powered by feedback loops between people and information", [Jon Kleinberg](https://twitter.com/fabien_gandon/status/335448356358877184) 
 
 [The Amsterdam Manifesto on Data Citation Principles](https://docs.google.com/document/d/1ON0yy2_jT2VxL_Cdm03HgMSNnN1A6VzvDQrTi577-ig/mobilebasic?pli=1)
 
