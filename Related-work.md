@@ -54,6 +54,8 @@ http://www.dbis.informatik.hu-berlin.de/fileadmin/research/papers/conferences/20
 
 [Nine simple ways to make it easier to (re)use your data](http://software-carpentry.org/blog/2013/05/reuse-your-data.html?utm_content=bufferf7b50&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer)
 
+http://www.data.gov/blog/under-hood-open-data-engine
+
 ### Tools
 
 http://wiki.publicdata.eu/wiki/CSV2RDF_Application
