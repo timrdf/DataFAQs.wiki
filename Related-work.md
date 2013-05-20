@@ -56,6 +56,8 @@ http://www.dbis.informatik.hu-berlin.de/fileadmin/research/papers/conferences/20
 
 http://www.data.gov/blog/under-hood-open-data-engine
 
+[Beyond Data: Building a Web of Needs](http://events.linkeddata.org/ldow2013/papers/ldow2013-paper-13.pdf)
+
 ### Tools
 
 http://wiki.publicdata.eu/wiki/CSV2RDF_Application
