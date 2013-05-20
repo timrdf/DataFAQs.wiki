@@ -58,6 +58,8 @@ http://www.data.gov/blog/under-hood-open-data-engine
 
 [Beyond Data: Building a Web of Needs](http://events.linkeddata.org/ldow2013/papers/ldow2013-paper-13.pdf)
 
+[7 Points about RDF Validation](http://throwww.com/a/7kv)
+
 ### Tools
 
 http://wiki.publicdata.eu/wiki/CSV2RDF_Application
