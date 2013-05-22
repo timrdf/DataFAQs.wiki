@@ -551,6 +551,7 @@ Still need to find the call for e.g. http://datahub.io/revision/diff/farmers-mar
 * https://github.com/srkunze/ckanext-semantic searches for the oldest VoID stats or oldest dataset without any VoID stats and then generated the corresponding VoID and save it to a given triplestore.
 * Sean put together this overview of the CKAN code: https://gist.github.com/seanh/3414107
 * https://github.com/open-data/ckanapi
+* [Open Data and the Academy: An Evaluation of CKAN for Research Data Management](https://docs.google.com/document/d/1j-LlplRIF_rpIqwB9aUyTYU6nBa9Juyg1x8KBmp4PbE/edit)
 
 ### What's next
 
