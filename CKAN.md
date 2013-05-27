@@ -324,7 +324,7 @@ To modify a dataset listing, you need an API key, which is listed in your user h
 
 <img src="https://github.com/timrdf/DataFAQs/raw/master/doc/ckan/tutorial/your-api-key-is.png" alt="screenshot: logging into CKAN shows you your API key"/>
 
-The example from the [CKAN tutorial](http://wiki.ckan.org/Using_the_API):
+The example from the [CKAN tutorial](http://wiki.ckan.org/Using_the_API) (the test site is now at http://demo.ckan.org/):
 ```
 $ curl http://test.ckan.net/api/rest/package/test -d '{"name":"test", "title":"Changed Test package"}' -H "Authorization:your-api-key"
 ```
@@ -375,6 +375,8 @@ also denied:
 ```
 curl http://thedatahub.org/api/rest/package/white-house-visitor-access-records --data-urlencode @white-house-visitor-access-records -H "Authorization:Aa8...Bb2"
 ```
+
+(try http://demo.ckan.org/)
 
 http://test.ckan.net/dataset/9f825e18-0e0c-40f6-8895-b5392c1ac18a
 
