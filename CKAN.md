@@ -543,6 +543,22 @@ http://docs.ckan.org/en/latest/api.html#get-able-api-functions describes how to 
 
 Still need to find the call for e.g. http://datahub.io/revision/diff/farmers-markets-geographic-data-united-states?diff_entity=package&oldid=6278d190-33b2-4bf9-9e77-8a0f35d2540c&diff=9c2545b8-ebf1-42bf-ac92-633ff5ceba3f
 
+### CKAN test sites
+
+As of May 2013:
+
+There are three demo sites that we currently maintain, they are mostly
+similar but run slightly different versions:
+
+All sites databases are regularly wiped out and recreated so nothing
+in there should be considered permanent. User accounts are different
+from the ones on datahub.io.
+
+* http://demo.ckan.org: runs the latest released stable version and
+some extensions.
+* http://master.ckan.org: runs the latest development version (master branch)
+* http://beta.ckan.org: runs the next release version (this hasn't
+still been updated as we haven't branched the next release yet)
 
 ### Misc CKAN bits
 
