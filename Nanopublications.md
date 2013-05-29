@@ -10,20 +10,22 @@ http://www.openphacts.org/documents/publications/OpenPHACTS_Nanopublication_Guid
 @prefix up: <http://purl.uniprot.org/core/> .
 @prefix pav: <http://swan.mindinformatics.org/ontologies/1.2/pav/> 
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
 {
-:nanopub1 np:hasAssertion :G1;
-np:hasProvenance :G2;
-np:hasSupporting :G3.
-:G1 a np:Assertion.
-:G2 a np:Provenance.
-:G3 a np:Supporting.
+  :nanopub1
+     np:hasAssertion  :G1;
+     np:hasProvenance :G2;
+     np:hasSupporting :G3.
+
+  :G1 a np:Assertion.
+  :G2 a np:Provenance.
+  :G3 a np:Supporting.
 }
 
 :G1 {
   <http://purl.uniprot.org/uniprot/O76074>
-    up:classifiedWith go:GO_0000287, go:GO_0005737, 
-                      go:GO_0007165, 
-                      go:GO_0008270, go:GO_0009187, go:GO_0030553.
+     up:classifiedWith go:GO_0000287, go:GO_0005737, go:GO_0007165, 
+                       go:GO_0008270, go:GO_0009187, go:GO_0030553.
 }
 
 :G2 { 
