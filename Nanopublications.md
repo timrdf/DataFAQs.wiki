@@ -13,22 +13,22 @@ http://www.openphacts.org/documents/publications/OpenPHACTS_Nanopublication_Guid
 
 {
   :nanopub1
-     np:hasAssertion  :G1;
-     np:hasProvenance :G2;
-     np:hasSupporting :G3.
+     np:hasAssertion  :assertion;
+     np:hasProvenance :provenance;
+     np:hasSupporting :supporting.
 
-  :G1 a np:Assertion.
-  :G2 a np:Provenance.
-  :G3 a np:Supporting.
+  :assertion  a np:Assertion.
+  :provenance a np:Provenance.
+  :supporting a np:Supporting.
 }
 
-:G1 {
+:assertion {
   <http://purl.uniprot.org/uniprot/O76074>
      up:classifiedWith go:GO_0000287, go:GO_0005737, go:GO_0007165, 
                        go:GO_0008270, go:GO_0009187, go:GO_0030553.
 }
 
-:G2 { 
+:provenance { 
   :nanopub1 pav:versionNumber "1.1"
   :nanopub1 pav:previousVersion "1.0".
   :nanopub1 dct:created "2009-09-03"^^xsd:date.
