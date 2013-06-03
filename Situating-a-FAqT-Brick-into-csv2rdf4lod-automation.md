@@ -31,8 +31,8 @@ A FAqT Brick in DataFAQs also uses three aspects, but they are different. They a
 
 *Using df: and cr: to distinguish terminology scope*, the df:epoch aspect is analogous to cr:version, since each time the FAqT Brick is run we have a new subset of data.
 
-df:dataset is NOT like cr:dataset, since df:dataset is a multi-element dimension in DataFAQS while cr:dataset is just the name of the bucket of data that is being gathered (this is the distinction between metadata and data; DataFAQs does the former and csv2rdf4lod does the latter).
+__df:dataset__ is NOT like cr:dataset, since df:dataset is a multi-element dimension in DataFAQS while cr:dataset is just the name of the bucket of data that is being gathered (this is the distinction between metadata and data; DataFAQs does the former and csv2rdf4lod does the latter).
 
-df:faqt does not have an analog in csv2rdf4lod. Like df:dataset, it is the multi-element dimension of the evaluation service that provides metadata about each of the elements in the df:dataset dimension.
+__df:faqt__ does not have an analog in csv2rdf4lod. Like df:dataset, it is the multi-element dimension of the evaluation service that provides metadata about each of the elements in the df:dataset dimension.
 
-The fixed specification of df:dataset and df:faqt are analogous to cr:dataset.
+__cr:dataset__ is analogous to the fixed specification of df:dataset and df:faqt.
