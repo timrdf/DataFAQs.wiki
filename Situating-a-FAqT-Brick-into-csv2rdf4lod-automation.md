@@ -58,3 +58,7 @@ csv2rdf4lod requires the following aspects, in that order:
 #### Setting it up - epoch.ttl
 
 [Automated creation of a new Versioned Dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset) provides some conventions for where to situate triggers that csv2rdf4lod-automation can recognize to automate the reconstruction of a dataset. In DataFAQs, an "epoch.ttl" file sits at the root to specify what evaluations should be performed. This aligns with choosing "`faqt-brick`" as the version identifier above, resulting in its placement at [data/source/us/how-o-is-lod/version/faqt-brick/epoch.ttl](https://github.com/timrdf/lodcloud/blob/master/data/source/us/how-o-is-lod/version/faqt-brick/epoch.ttl).
+
+#### Exposing DataFAQs epochs as csv2rdf4lod versions
+
+As we mentioned before, DataFAQs' epochs are spread throughout the faqt-brick directory root. So, it does not provide a direct way to "package" up each evaluation run "version". So, if this is desirable, then we'll need a widget to walk the faqt-brick and output a one-click into the csv2rdf4lod convention of `data/source/us/how-o-is-lod/version/faqt-brick/publish/us-how-o-is-lod-2013-Jun-15.ttl.gz`. This might be as easy as building the right unix find command and feeding the file paths to [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh).
