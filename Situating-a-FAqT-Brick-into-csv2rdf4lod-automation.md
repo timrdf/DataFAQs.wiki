@@ -9,6 +9,8 @@ The organization of a FAqT Brick was designed independently of [csv2rdf4lod-auto
 
 ### Let's get to it
 
+#### Comparing organizational schemes
+
 First, we need to review the organizing schemes that csv2rdf4lod and DataFAQs use.
 
 csv2rdf4lod organizes datasets by forming a hierarchy out of the following aspects:
