@@ -46,3 +46,11 @@ __df:dataset__ is NOT like cr:dataset, since df:dataset is a multi-element dimen
 __df:faqt__ does not have an analog in csv2rdf4lod. Like df:dataset, it is the multi-element dimension of the evaluation service that provides metadata about each of the elements in the df:dataset dimension.
 
 __cr:dataset__ is analogous to the fixed specification of df:dataset and df:faqt.
+
+#### Setting it up
+
+csv2rdf4lod requires the following aspects, in that order:
+
+* source identifier - this is a short string that names the agent person/organization that provided the dataset. Since <df:dataset, df:faqt> defines our cr:dataset, **we** are the source organization. For the lodcloud project "us" is the source identifier that we use to name ourselves. So, we'll work within https://github.com/timrdf/lodcloud/tree/master/data/source/us
+* dataset identifier - this is a short string that the source organization uses to name the set of data that they provide. Since <df:dataset, df:faqt> defines our cr:dataset, we need to choose an identifier for it. In our example, we're reproducing the [licensing survey](http://www.licensius.com/blog/lodlicenses), so we'll choose the string "`how-o-is-lod`".
+* version identifier - this is a short string that names the "update/revision/release" of the dataset identified above. Unfortunately, DataFAQs' notion of "version" (df:epoch) is spread throughout a FAqT Brick, so it isn't as easy to follow csv2rdf4lod here. Also, since DataFAQs currently requires that it works from a directory called "`faqt-brick`", we'll choose that as the "all versions" version identifier.
