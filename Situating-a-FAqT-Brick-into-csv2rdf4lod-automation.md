@@ -9,6 +9,8 @@ The organization of a FAqT Brick was designed independently of [csv2rdf4lod-auto
 
 ### Let's get to it
 
+First, we need to review the organizing schemes that csv2rdf4lod and DataFAQs use.
+
 csv2rdf4lod organizes datasets by forming a hierarchy out of the following aspects:
 
 * source
@@ -21,7 +23,16 @@ Using these aspects, we can create the URIs:
 * http://datafaqs.tw.rpi.edu/source/epa-gov/dataset/air-quality-system (an abstract dataset; union of versions)
 * http://datafaqs.tw.rpi.edu/source/epa-gov/dataset/air-quality-system/version/2013-Jan-01 (a concrete dataset of triples created from one retrieval of EPA's data files)
 
-faqt brick:
+A FAqT Brick in DataFAQs also uses three aspects, but they are different. They are also not strictly hierarchical like csv2rdf4lod is.
+
 * epoch - dataset
 * faqt - epoch
 * faqt - dataset - epoch
+
+*Using df: and cr: to distinguish terminology scope*, the df:epoch aspect is analogous to cr:version, since each time the FAqT Brick is run we have a new subset of data.
+
+df:dataset is NOT like cr:dataset, since df:dataset is a multi-element dimension in DataFAQS while cr:dataset is just the name of the bucket of data that is being gathered (this is the distinction between metadata and data; DataFAQs does the former and csv2rdf4lod does the latter).
+
+df:faqt does not have an analog in csv2rdf4lod. Like df:dataset, it is the multi-element dimension of the evaluation service that provides metadata about each of the elements in the df:dataset dimension.
+
+The fixed specification of df:dataset and df:faqt are analogous to cr:dataset.
