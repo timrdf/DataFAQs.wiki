@@ -5,6 +5,6 @@
 
 ### What we will cover
 
-The organization of a FAqT Brick was designed independently of [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), but the organization "[SDV organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)" principles that csv2rdf4lod-automation fosters is compelling within practical applications, so this page explores how a FAqT Brick can live within a [[data conversion root]](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root).
+The organization of a FAqT Brick was designed independently of [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), but the organization "[SDV organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)" principles that csv2rdf4lod-automation fosters is compelling within practical applications, so this page explores how a FAqT Brick can live within a [data conversion root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root).
 
 ### Let's get to it
