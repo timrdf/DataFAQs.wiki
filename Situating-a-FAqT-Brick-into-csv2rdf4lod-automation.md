@@ -68,3 +68,10 @@ To find all RDF that is POSTed to the FAqT services in a given epoch:
 ```
 find __PIVOT_epoch/2013-06-04/__PIVOT_dataset -name post.nt.rdf
 ```
+
+To find all RDF that is returned by the FAqT services in a given epoch:
+
+```
+find __PIVOT_faqt -name evaluation.rdf | grep __PIVOT_epoch/2013-06-12
+```
+
