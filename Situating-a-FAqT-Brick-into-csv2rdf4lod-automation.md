@@ -69,9 +69,12 @@ To find all RDF that is POSTed to the FAqT services in a given epoch:
 find __PIVOT_epoch/2013-06-04/__PIVOT_dataset -name post.nt.rdf
 ```
 
+Piping this list to `xargs -n 1 rdf2nt.sh >> publish/2013-06-12.posted.nt` will situate the aggregation into a csv2rdf4lod-automation publishing convention.
+ 
 To find all RDF that is returned by the FAqT services in a given epoch:
 
 ```
 find __PIVOT_faqt -name evaluation.rdf | grep __PIVOT_epoch/2013-06-12
 ```
 
+Piping this list to `xargs -n 1 rdf2nt.sh >> publish/2013-06-12.evals.nt` will situate the aggregation into a csv2rdf4lod-automation publishing convention.
