@@ -63,6 +63,8 @@ csv2rdf4lod requires the following aspects, in that order:
 
 As we mentioned before, DataFAQs' epochs are spread throughout the faqt-brick directory root. So, it does not provide a direct way to "package" up each evaluation run "version". If we want to expose a single FAqT Brick epoch as a csv2rdf4lod version, we will need a widget to walk the faqt-brick and output a one-click into the csv2rdf4lod convention of `data/source/us/how-o-is-lod/version/2013-Jun-15/publish/us-how-o-is-lod-2013-Jun-15.ttl.gz` (assuming epoch->version "2013-Jun-15"; also, note the new directory `version/2013-Jun-15`). This might be as easy as building the right unix find command and feeding the file paths to [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh).
 
+##### An epoch's POSTed content
+
 To find all RDF that is POSTed to the FAqT services in a given epoch:
 
 ```
@@ -71,6 +73,8 @@ find __PIVOT_epoch/2013-06-04/__PIVOT_dataset -name post.nt.rdf
 
 Piping this list to `xargs -n 1 rdf2nt.sh >> publish/2013-06-12.posted.nt` will situate the aggregation into a csv2rdf4lod-automation publishing convention.
  
+##### An epoch's evaluations
+
 To find all RDF that is returned by the FAqT services in a given epoch:
 
 ```
