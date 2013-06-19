@@ -32,7 +32,8 @@ situate:
 * Number of interlinks [from each dataset [to each other dataset]]
 * Accessible via data dump, accessible via SPARQL query, accessible via crawling
 * For each property in a dataset, the number of extra-namespace URI values that are dereferencable
-* The density of extra-namespace URI values in a dataset to the size of the dataset.
+* Density: Number of extra-namespace URI values in a dataset / The size of the dataset.
+* Density: Number of extra-namespace URI values in a dataset / Number of instances of a given class in the dataset.
 
 Tummarello 2007
 * Distribution of URIs over documents
