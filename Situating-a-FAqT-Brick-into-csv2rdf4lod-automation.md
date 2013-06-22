@@ -1,6 +1,6 @@
 ### What is first
 
-[[FAqT Brick]] talks about how to specify and execute an analysis with:
+The [[FAqT Brick]] page talks about how to specify and execute an analysis with:
 * A set of evaluation services
 * A set of datasets to evaluate
 * Performed at different epochs over time
