@@ -5,11 +5,7 @@ The [[FAqT Brick]] page talks about how to specify and execute an analysis with:
 * A set of datasets to evaluate
 * Performed at different epochs over time
 
-Conceptually, this is exactly what we need to achieve our Linked Open __meta__Data goals. But practically, it has been difficult to work with, share, and replicate.
-
-In contrast, the "source-dataset-version" organization fostered by csv2rdf4lod-automation provides approachable, sharable, and replicable structure.
-
-So, how can we combine the best of both worlds? That's what we try to tackle here.
+Conceptually, this is exactly what we need to achieve our Linked Open __meta__Data goals. But practically, it has been difficult to work with, share, and replicate. In contrast, the "source-dataset-version" organization fostered by csv2rdf4lod-automation provides approachable, sharable, and replicable structure. So, how can we combine the best of both worlds? That's what we try to tackle here.
 
 ### What we will cover
 
