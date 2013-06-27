@@ -45,7 +45,15 @@ Ding 2005
 Wang 2006
 * schema level gauges
 
-
+[Stárka 2012](http://ceur-ws.org/Vol-905/StarkaEtAl_COLD2012.pdf)
+* Lengths of terms (URI, bnode, and literal)
+* Term prefix and suffix
+* Frequency occurrence of a term in position S, P, or O.
+    * covers "number of triples per predicate" (270-1,000s)
+    * 2-20 triples per subject.
+* "Simple" and "Double" Projections
+* Star signatures (set of predicates in/out) of every graph node -- causes "star classes". Number and sizes of star classes can reflect uniformity in a graph.
+* Path patterns from a source and target node.
 
 
 [Helena's survey](https://docs.google.com/spreadsheet/viewform?formkey=dHpvcWxHbVJvX3ZMVTdPZWZydndtaXc6MQ)
