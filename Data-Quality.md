@@ -55,5 +55,8 @@ Wang 2006
 * Star signatures (set of predicates in/out) of every graph node -- causes "star classes". Number and sizes of star classes can reflect uniformity in a graph.
 * Path patterns from a source and target node.
 
+[Langegger 2009](http://langegger.at/papers/RDFStats-WebS-DEXA09.pdf)
+* instances per class
+
 
 [Helena's survey](https://docs.google.com/spreadsheet/viewform?formkey=dHpvcWxHbVJvX3ZMVTdPZWZydndtaXc6MQ)
