@@ -62,6 +62,6 @@ Wang 2006
 [Helena's survey](https://docs.google.com/spreadsheet/viewform?formkey=dHpvcWxHbVJvX3ZMVTdPZWZydndtaXc6MQ)
 
 [Hogan 2012](http://www.sciencedirect.com/science/article/pii/S1570826812000352)
-* Number quads crawled from number of documents
+* Number [unique] {quads,triples} crawled from number of documents
 * Time period and intervals crawled
 * Number of data providers (according to Pay-Level-Domains)
