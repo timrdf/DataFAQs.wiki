@@ -63,5 +63,5 @@ Wang 2006
 
 [Hogan 2012](http://www.sciencedirect.com/science/article/pii/S1570826812000352)
 * Number of [unique] {quads,triples} crawled from number of documents
-* Time period and intervals crawled
+* Time period[s] crawled
 * Number of data providers (according to Pay-Level-Domains)
