@@ -62,6 +62,7 @@ Wang 2006
 [Helena's survey](https://docs.google.com/spreadsheet/viewform?formkey=dHpvcWxHbVJvX3ZMVTdPZWZydndtaXc6MQ)
 
 [Hogan 2012](http://www.sciencedirect.com/science/article/pii/S1570826812000352)
-* Number of [unique] {quads,triples} crawled from number of documents
-* Time period[s] crawled
-* Number of data providers (according to Pay-Level-Domains)
+* Number of crawl seed URIs (42,500 from a 2009 crawl)
+* Number of [unique] {quads,triples} crawled from number of documents ([1.106 BQ] 1.118 BQ, [947 MT])
+* Time period[s] crawled (May 2010 and 9 monthly March-November 2010)
+* Number of data providers, according to Pay-Level-Domains (778)
