@@ -152,6 +152,10 @@ ckanext-qa
 
 http://purl.org/openorg/corrections
 
+
+
+http://lod.openlinksw.com and http://lod.openlinksw.com/sparql hosts 51 Billion+ Triples culled from across the LOD Cloud. Basically, all the datasets that OpenLink can get our hands on. -Kingsley Jul 2013
+
 #### Webtest
 
 There are quite a few testing frameworks available but I think only two major once make sense for ckan. The first is Twill and the second is WebTest.
