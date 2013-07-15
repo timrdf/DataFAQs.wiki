@@ -62,6 +62,31 @@ http://www.data.gov/blog/under-hood-open-data-engine
 
 [7 Points about RDF Validation](http://throwww.com/a/7kv)
 
+### Surveys
+
+Jul 15 2013
+
+```
+Dear Timothy Lebo,
+
+With its increased rate of adoption, Linked Data is becoming a valuable commodity in numerous domains across the web. But, how valuable is Linked Data after all? How much did it cost to create and publish a dataset as RDF? What is the value of a dataset? To gather information on details of the creation of datasets and then estimate the value of Linked Open Data in terms of time and money, we are conducting a survey. We came across your dataset at [1]. Thus, we would like to request you to fiil out the survey at: http://goo.gl/dLAl8.
+
+This survey contains 23 questions and will take about 10-15 minutes to complete. The results of this survey will be summarized and used to estimate the value of Linked Data and will be made accessible to the survey participants as well as the general public. Please note: if you have more than one dataset that you have published, please fill the questionnaire separately for each of the datasets.
+
+Thank you very much for your time.
+
+[1] http://datahub.io/dataset/twc-ieeevis
+
+Regards,
+Ms. Amrapali Zaveri
+
+University of Leipzig - Department of Computer Science
+Paulinium 618, Augustusplatz 10, 04109 Leipzig, Germany
+http://aksw.org/AmrapaliZaveri
+```
+
+Helena's survey
+
 ### Tools
 
 http://wiki.publicdata.eu/wiki/CSV2RDF_Application
