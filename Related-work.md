@@ -4,7 +4,7 @@ http://linkeduniversities.org/lu/index.php/datasets-and-endpoints/
 
 ### Discussions 
 
-"Using http://data.police.uk/about/  as an example of how to do a really good statement about open data quality", [JeniT]
+"Using http://data.police.uk/about/  as an example of how to do a really good statement about open data quality", [JeniT](https://twitter.com/jenit/status/357462429459943424)
 
 
 "the web is powered by feedback loops between people and information", [Jon Kleinberg](https://twitter.com/fabien_gandon/status/335448356358877184) 
