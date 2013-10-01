@@ -92,6 +92,8 @@ Helena's survey
 
 ### Tools
 
+http://mappings.dbpedia.org/server/statistics/en/?show=100000
+
 OOPS! OntOlogy Pitfall Scanner http://oeg-lia3.dia.fi.upm.es/oops/index-content.jsp
 
 http://wiki.publicdata.eu/wiki/CSV2RDF_Application
