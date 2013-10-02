@@ -94,6 +94,8 @@ http://thomaslevine.com/!/open-data-licensing/
 
 ### Tools
 
+http://www.google.com/url?q=http%3A%2F%2Fsparqles.okfn.org&sa=D&sntz=1&usg=AFQjCNF8JP0m0cavehfwp6GywspeHMcebA
+
 http://graphite.ecs.soton.ac.uk/prov/
 
 http://mappings.dbpedia.org/server/statistics/en/?show=100000
