@@ -90,6 +90,8 @@ http://aksw.org/AmrapaliZaveri
 
 Helena's survey
 
+http://thomaslevine.com/!/open-data-licensing/
+
 ### Tools
 
 http://graphite.ecs.soton.ac.uk/prov/
