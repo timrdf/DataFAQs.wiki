@@ -118,6 +118,14 @@ From http://packages.python.org/SuRF/install.html#installing-surf-plugins:
 easy_install -U surf.allegro_franz
 ```
 
+### SuRF depends on pre-4 rdflib
+
+```
+  File "/usr/local/lib/python2.7/dist-packages/SuRF-1.1.4_r352-py2.7.egg/surf/rdf.py", line 63, in <module>
+    __exports__ = [BNode, ClosedNamespace, ConjunctiveGraph, Graph, Literal,
+NameError: name 'BNode' is not defined
+```
+
 ### AllegroGraph's API is not installed
 
 ```
