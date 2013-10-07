@@ -45,6 +45,26 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
     * Invoke the service
         * Modify the example call that the service offers: `curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9106/named-graphs`
 
+### How to run a FAqT service locally
+
+Add the following to `__main__`, like in [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py#L580).
+
+```
+      reader= open(sys.argv[1],"r")
+      mimeType = "application/rdf+xml"
+      if len(sys.argv) > 2:
+         mimeType = sys.argv[2]
+      if len(sys.argv) > 3:
+         writer = open(sys.argv[3],"w")
+
+      graph = resource.processGraph(reader,mimeType)
+
+      if len(sys.argv) > 3:
+         writer.write(resource.serialize(graph,mimeType))
+      else:
+         print resource.serialize(graph,mimeType)
+```
+
 ### A second example
 
 In this section, we'll walk through a second example. The FAqT service that we create here will reproduce some of the analysis that [LODStats](http://aksw.org/projects/LODStats) does. On 4 Feb 2012, [they report](http://stats.lod2.eu/) that [59 datasets](http://stats.lod2.eu/rdfdoc/?valid=1&sparql=1) were accessible via SPARQL endpoints and [142 datasets](http://stats.lod2.eu/rdfdoc/?errors=1&sparql=1) had SPARQL endpoint errors.
