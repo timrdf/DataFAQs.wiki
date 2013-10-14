@@ -4,6 +4,8 @@ http://linkeduniversities.org/lu/index.php/datasets-and-endpoints/
 
 ### Discussions 
 
+http://wiki.lib.sun.ac.za/index.php/OpenData
+
 "Using http://data.police.uk/about/  as an example of how to do a really good statement about open data quality", [JeniT](https://twitter.com/jenit/status/357462429459943424)
 
 
