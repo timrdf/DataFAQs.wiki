@@ -342,6 +342,8 @@ Thanks to Nick del Rio for his [create war.launch](https://github.com/nicholasde
 
 After dropping `target/sadi-services.war` into a tomcat `webapps/` directory, http://localhost:8080/sadi-services/ will list the services.
 
+### SADI using Java take 2
+
 Reimplementing lift-ckan.py, from `DataFAQs/src/eclipse_workspace/sadi-services`:
 
 ```
