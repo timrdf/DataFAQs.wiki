@@ -1,7 +1,7 @@
 This page describes different FAqT Services
 
 
-### DBPedia URI from wikipedia
+### DBPedia URI from Wikipedia page URL
 
 Need to get from http://en.wikipedia.org/wiki/.us to http://dbpedia.org/resource/.us
 
