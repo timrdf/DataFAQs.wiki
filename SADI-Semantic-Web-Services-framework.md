@@ -200,7 +200,7 @@ TypeError: expected string or buffer
 
 ### SADI using Java
 
-(jump ahead to [Using Java take 2](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2)
+(jump ahead to [Using Java take 2](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2))
 
 The SADI folks offer [a tutorial](http://code.google.com/p/sadi/wiki/BuildingServicesInJava) for setting up a sadi service implemented in Java. It is the best place to start.
 
