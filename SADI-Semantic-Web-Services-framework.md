@@ -11,7 +11,7 @@ This page provides some developer notes that try to help those that want to writ
 
 * [Using Python](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadipy)
 * [Using Java](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java)
-* [Using Java (take 2)](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java)
+* [Using Java (take 2)](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2)
 * [SADI vs. other web services frameworks](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#comparing-sadi-to-other-web-services)
 
 ### Let's get to it
