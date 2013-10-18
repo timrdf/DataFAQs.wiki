@@ -200,6 +200,8 @@ TypeError: expected string or buffer
 
 ### SADI using Java
 
+(jump ahead to [Using Java take 2](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2)
+
 The SADI folks offer [a tutorial](http://code.google.com/p/sadi/wiki/BuildingServicesInJava) for setting up a sadi service implemented in Java. It is the best place to start.
 
 The following steps use the skeleton they provide to recreate a [VisKO](http://trust.utep.edu/visko/) service that converts postscript to pdf. The steps avoid using Eclipse because the maven run configuration that the SADI folks offer isn't appearing.
