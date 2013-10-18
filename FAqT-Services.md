@@ -3,6 +3,8 @@ This page describes different FAqT Services
 
 ### DBPedia URI from Wikipedia page URL
 
+Following [SADI in Java take 2](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2):
+
 Need to get from http://en.wikipedia.org/wiki/.us to http://dbpedia.org/resource/.us
 
 Need to know what type http://en.wikipedia.org/wiki/.us is, and need to decorate it with foaf:isPrimaryTopicOf (or, similar) the DBPedia URI.
