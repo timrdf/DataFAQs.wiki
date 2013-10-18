@@ -390,6 +390,7 @@ Project-level workflow to develop a Java SADI service:
 * Build the .war from [DataFAQs/src/java/sadi-services](https://github.com/timrdf/DataFAQs/tree/master/src/java/sadi-services)
     * `mvn org.apache.maven.plugins:maven-war-plugin:2.2:war` -> `target/sadi-services.war` = [services/sadi/sadi-services.war](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/sadi-services.war)
 * Plop into a Tomcat `webapps/` and see the listing at e.g. http://aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/
+    * (see `utilities/apache-tomcat/notes.rtf`; currently running version 7.0.34)
 * Prizms [will install it](https://github.com/timrdf/prizms/wiki/Installing-Prizms) for you if you let it.
 
 ### Issues 
