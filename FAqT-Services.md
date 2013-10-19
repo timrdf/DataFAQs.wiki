@@ -1,7 +1,9 @@
 This page describes different FAqT Services
 
 
-### wikipedia-2-dbpedia - DBPedia URI from Wikipedia page URL
+### wikipedia-2-dbpedia
+
+DBPedia URI from Wikipedia page URL
 
 Following [SADI in Java take 2](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2):
 
