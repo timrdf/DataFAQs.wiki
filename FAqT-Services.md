@@ -26,3 +26,5 @@ When http://en.wikipedia.org/wiki/.us comes out of the SADI service, we want it 
 mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceClass=edu.rpi.tw.data.naming.WikipediaPrimaryTopic -DinputClass=http://www.geonames.org/ontology#WikipediaArticle -Doutpu
 tClass=http://purl.org/twc/vocab/data-carver#DocumentWithPrimaryTopic -DcontactEmail=lebot@rpi.edu -DserviceName=wikipedia-2-dbpedia
 ```
+
+Deployed at http://datafaqstest.tw.rpi.edu/sadi-services/wikipedia-2-dbpedia
