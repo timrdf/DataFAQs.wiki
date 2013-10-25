@@ -28,3 +28,8 @@ tClass=http://purl.org/twc/vocab/data-carver#DocumentWithPrimaryTopic -DcontactE
 ```
 
 Deployed at http://datafaqstest.tw.rpi.edu/sadi-services/wikipedia-2-dbpedia
+
+### search-lov-v1
+
+http://lov.okfn.org/dataset/lov/apidoc/
+http://lov.okfn.org/dataset/lov/api/v1/search?q=Latitude
