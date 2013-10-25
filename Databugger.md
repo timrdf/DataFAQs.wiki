@@ -1,3 +1,5 @@
+[[Related work]]
+
 (announced by Dimitris Kontokostas)
 
 We are pleased to announce the release of the beta version of Databugger, a test-driven data debugging framework for the Web of Data.
