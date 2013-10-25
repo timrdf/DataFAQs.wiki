@@ -96,6 +96,9 @@ http://thomaslevine.com/!/open-data-licensing/
 
 ### Tools
 
+[[Databugger]]
+
+
 http://www.google.com/url?q=http%3A%2F%2Fsparqles.okfn.org&sa=D&sntz=1&usg=AFQjCNF8JP0m0cavehfwp6GywspeHMcebA
 
 http://graphite.ecs.soton.ac.uk/prov/
