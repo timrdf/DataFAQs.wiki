@@ -31,7 +31,7 @@ Deployed at http://datafaqstest.tw.rpi.edu/sadi-services/wikipedia-2-dbpedia
 
 ### search-lov-v1
 
-Linked Open Vocabularies offers an API that it documents at http://lov.okfn.org/dataset/lov/apidoc/. For example,
+Linked Open Vocabularies offers an API that is documented at http://lov.okfn.org/dataset/lov/apidoc/. For example,
 http://lov.okfn.org/dataset/lov/api/v1/search?q=Movie returns 
 
 ```
