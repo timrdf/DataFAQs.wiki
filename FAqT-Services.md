@@ -190,6 +190,8 @@ Change http://www.w3.org/ns/prov#Entity to http://provenanceweb.org/ns/pml#Query
 
 We'll need to [[GSON]] the JSON response into a Java object.
 
+Call the service with `curl -H "Content-Type: application/rdf+xml" -d @movie.ttl.rdf http://localhost:8080/sadi-services/search-lov-v1`
+
 ### datasets-by-ckan-sparql-endpoint
 
 e.g. [Buil-Aranda et al.](http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf) used http://datahub.io/api/2/search/resource?format=api/sparql&all_fields=1&limit=10000 to find all SPARQL endpoints listed on datahub.io
