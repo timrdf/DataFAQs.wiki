@@ -4,3 +4,6 @@ GSON is a very nice Java library to map JSON into Java objects (and vice versa).
 
 ### Let's get to it
 
+[List<DatasetRevision> getDatasetRevisions(String datasetName)](https://github.com/timrdf/CKANClient-J/blob/master/src/org/ckan/Client.java#L198) uses GSON.
+* First, get a JSON string (with GET or POST).
+* Next, create an inner class for the response.
