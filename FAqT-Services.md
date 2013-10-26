@@ -186,3 +186,66 @@ First, make the stub:
 mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceClass=edu.rpi.tw.data.lov.SearchLOVv1 -DinputClass=http://www.w3.org/ns/prov#Entity -DoutputClass=http://www.w3.org/ns/prov#Entity -DcontactEmail=lebot@rpi.edu -DserviceName=search-lov-v1 -DserviceDescription="Returns a list of Classes and Properties that match a flat string search"```
 
 Change http://www.w3.org/ns/prov#Entity to http://provenanceweb.org/ns/pml#Query and http://www.w3.org/ns/prov#Answer, respectively in the .java.
+
+### datasets-by-ckan-sparql-endpoint
+
+
+e.g. http://datahub.io/api/2/search/resource?format=api/sparql&all_fields=1&limit=10000 returns all 
+
+http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf
+
+```
+{
+   "count":492,
+   "results":[
+      {
+         "id":"bb268209-3d26-49c1-ab58-d46453192bb1",
+         "resource_group_id":"00cf0fb4-2e22-9538-2f0e-df7043f92f4d",
+         "url":"http://sgd.bio2rdf.org/sparql",
+         "format":"api/sparql",
+         "description":"SPARQL endpoint",
+         "hash":"",
+         "name":null,
+         "resource_type":null,
+         "mimetype":null,
+         "mimetype_inner":null,
+         "size":null,
+         "created":null,
+         "last_modified":null,
+         "cache_url":null,
+         "cache_last_updated":null,
+         "webstore_url":null,
+         "webstore_last_updated":null,
+         "position":0,
+         "package_id":"089742e2-8df6-4009-ad69-65172968a5bb",
+         "tracking_summary":{
+            "total":5,
+            "recent":3
+         }
+      },
+      {
+         "id":"8623a25b-bc4b-4d39-81b1-9fd5247315c1",
+         "resource_group_id":"01122cb7-d173-48c1-ac7a-3913903dd7b0",
+         "url":"http://opendatacommunities.org/sparql",
+         "format":"api/sparql",
+         "description":"SPARQL endpoint deref-vocab ",
+         "hash":"",
+         "name":null,
+         "resource_type":null,
+         "mimetype":null,
+         "mimetype_inner":null,
+         "size":null,
+         "created":null,
+         "last_modified":null,
+         "cache_url":null,
+         "cache_last_updated":null,
+         "webstore_url":null,
+         "webstore_last_updated":null,
+         "position":3,
+         "package_id":"b0137f1f-2990-4075-8a74-31c8ded47191",
+         "tracking_summary":{
+            "total":21,
+            "recent":3
+         }
+      },
+```
