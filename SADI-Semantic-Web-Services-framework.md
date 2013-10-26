@@ -429,3 +429,4 @@ If you're trying to write an evaluation service:
 
 * [[FAqT Service]] will describe how to steal our template to create an evaluation service that others can call.
 * [[Sample FAqT deployment]] will describe how to deploy the SADI service that you just developed.
+* [[GSON]] is a very nice Java library to map JSON into Java objects (and vice versa).
