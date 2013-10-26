@@ -189,7 +189,6 @@ Change http://www.w3.org/ns/prov#Entity to http://provenanceweb.org/ns/pml#Query
 
 ### datasets-by-ckan-sparql-endpoint
 
-
 e.g. http://datahub.io/api/2/search/resource?format=api/sparql&all_fields=1&limit=10000 returns all 
 
 http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf
