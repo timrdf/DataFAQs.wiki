@@ -251,3 +251,9 @@ e.g. [Buil-Aranda et al.](http://vmwebsrv01.deri.ie/sites/default/files/publicat
          }
       },
 ```
+
+Create the SADI service:
+
+```
+mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceClass=edu.rpi.tw.data.quality.sadi.faqt.discovery.endpoints.CKANSPARQLEndpoints -DinputClass=http://www.w3.org/ns/prov#Entity -DoutputClass=http://www.w3.org/ns/prov#Entity -DcontactEmail=lebot@rpi.edu -DserviceName=ckan-list-sparql-endpoints -DserviceDescription="Returns a list of the SPARQL endpoints listed in the given CKAN instance."
+```
