@@ -276,6 +276,10 @@ curl
   -d ' @prefix moat: <http://moat-project.org/ns#> . <http://ckan.net/tag/lifesciences> moat:name "lifesciences" ; a moat:Tag .' http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets
 ```
 
+### by-ckan-with-sparql-endpoint
+
+upcoming: https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#datasets-by-ckan-sparql-endpoint
+
 ### select-faqts/towards/by-ckan-tag (5/5)
 
 TODO
