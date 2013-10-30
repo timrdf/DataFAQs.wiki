@@ -37,6 +37,7 @@ public class MyClass {
 
 	@Override
 	public void doMyJSONThing() {
+              String content; // The JSON String.
               ...
 	      Gson       gson    = new Gson();
 	      JsonParser jparser = new JsonParser();
