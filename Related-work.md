@@ -96,6 +96,8 @@ http://thomaslevine.com/!/open-data-licensing/
 
 ### Tools
 
+http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf
+
 [[Databugger]]
 
 
