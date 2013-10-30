@@ -30,7 +30,7 @@ When the JSON looks like:
          ]
 ```
 
-use:
+use (thanks to [stackoverflow](http://stackoverflow.com/questions/9598707/gson-throwing-expected-begin-object-but-was-begin-array)):
 
 ```
 public class MyClass {
