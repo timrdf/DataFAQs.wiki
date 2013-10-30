@@ -36,7 +36,7 @@ use:
 public class MyClass {
 
 	@Override
-	public void do() {
+	public void doMyJSONThing() {
               ...
 	      Gson       gson    = new Gson();
 	      JsonParser jparser = new JsonParser();
