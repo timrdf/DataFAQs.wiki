@@ -11,6 +11,8 @@ GSON is a very nice Java library to map JSON into Java objects (and vice versa).
 
 #### Arrays up front
 
+When the JSON looks like:
+
 ```
 [
             {
