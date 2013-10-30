@@ -42,7 +42,7 @@ public class MyClass {
 	      JsonParser jparser = new JsonParser();
 	      for( JsonElement object : jparser.parse(content).getAsJsonArray() ) {
 	         MyClass.URI uri = gson.fromJson(object, MyClass.URI.class);
-	         Resource focus = m.createResource(uri.uri);
+	         System.out.println(uri.uri);
 	      }
 	   }
 	}
