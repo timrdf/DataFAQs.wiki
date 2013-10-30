@@ -43,6 +43,9 @@ public class MyClass {
 	      for( JsonElement object : jparser.parse(content).getAsJsonArray() ) {
 	         MyClass.URI uri = gson.fromJson(object, MyClass.URI.class);
 	         System.out.println(uri.uri);
+	         for( String duplicate : uri.duplicates ) {
+	            System.out.println(duplicate);
+	         }
 	      }
 	   }
 	}
