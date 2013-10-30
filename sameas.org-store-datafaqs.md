@@ -118,3 +118,4 @@ curl -L -H "Accept: application/json." http://sameas.org/?uri=http://dbpedia.org
 ### What is next?
 
 * Hugh has already started using the new system for http://differentfrom.org. They have also made everything work RESTfully. There is a site at http://beta.ragld.com/services/ that has a few other services, as well as a proxy for sameAs.org.
+* Wrapped as a SADI service: https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#sameas-org
