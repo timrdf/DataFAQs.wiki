@@ -7,3 +7,50 @@ GSON is a very nice Java library to map JSON into Java objects (and vice versa).
 [List<DatasetRevision> getDatasetRevisions(String datasetName)](https://github.com/timrdf/CKANClient-J/blob/master/src/org/ckan/Client.java#L198) uses GSON.
 * First, get a JSON string (with GET or POST).
 * Next, create an inner class for the response.
+
+
+#### Arrays up front
+
+```
+[
+            {
+               "uri":"http://dbpedia.org/resource/Edinburgh",
+               "numDuplicates":"176",
+               "duplicates": [
+                 "http://dbpedia.org/resource/Eidyn",
+                 "http://dbpedia.org/resource/Embra",
+                 "http://dbpedia.org/resource/Embro",
+                 "http://yago-knowledge.org/resource/Edinburgh",
+                 "http://yago-knowledge.org/resource/Areas_of_Edinburgh",
+                 "http://yago-knowledge.org/resource/Edinburgh_Inspiring_Capital"
+               ]
+            }
+         ]
+```
+
+use:
+
+```
+public class MyClass {
+
+	@Override
+	public void do() {
+              ...
+	      Gson       gson    = new Gson();
+	      JsonParser jparser = new JsonParser();
+	      for( JsonElement object : jparser.parse(content).getAsJsonArray() ) {
+	         MyClass.URI uri = gson.fromJson(object, MyClass.URI.class);
+	         Resource focus = m.createResource(uri.uri);
+	      }
+	   }
+	}
+
+	/**
+	 * For GSON
+	 */
+	public class URI {
+	   public String       uri;
+	   public List<String> duplicates;
+	}
+}
+```
