@@ -14,7 +14,7 @@ GSON is a very nice Java library to map JSON into Java objects (and vice versa).
 When the JSON looks like:
 
 ```
-[
+         [
             {
                "uri":"http://dbpedia.org/resource/Edinburgh",
                "numDuplicates":"176",
