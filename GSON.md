@@ -51,8 +51,8 @@ public class MyClass {
 	 * For GSON
 	 */
 	public class URI {
-	   public String       uri;
-	   public List<String> duplicates;
+	   public String       uri;        // The "uri" attribute in the JSON object
+	   public List<String> duplicates; // The "duplicates" attribute in the JSON object
 	}
 }
 ```
