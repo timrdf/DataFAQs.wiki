@@ -267,3 +267,7 @@ mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceClass=edu.rpi.
 http://stackoverflow.com/questions/18252458/use-apache-jena-to-get-rdf-from-url
 
 Preliminaries at https://github.com/timrdf/DataFAQs/wiki/sameas.org-store-datafaqs
+
+### point-in-country
+
+
