@@ -29,3 +29,11 @@ Dimitris Kontokostas
 [5] http://dbpedia.med.auth.gr/metamin/public/tests/item/dbt:20130617/all (demo)
 [6] http://dbpedia.org 
 [7] http://aksw.org
+
+
+* Databugger itself: http://databugger.aksw.org:8080/databugger/
+* Project page: http://aksw.org/Projects/Databugger.html
+* Github: https://github.com/AKSW/Databugger
+* Paper:
+** "Test-driven Evaluation of Linked Data Quality"
+** http://svn.aksw.org/papers/2014/WWW_Databugger/public.pdf
