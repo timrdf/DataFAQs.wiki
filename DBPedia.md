@@ -9,6 +9,25 @@ So, [universities in countries](http://bit.ly/1iNlwE1)
 
 #### 7 Dec 2013
 
+If you restrict
+yourself to the DBpedia ontology, you'll get much more sensible
+results.  E.g., if you execute this query on the DBpedia SPARQL
+endpoint (http://dbpedia.org/sparql) (which includes the prefix
+dbpedia-owl: <http://dbpedia.org/ontology/>):
+
+```
+ select ?country (count(?university) as ?count)
+ where {
+   ?university a dbpedia-owl:University
+   optional{ ?university dbpedia-owl:country ?country}
+ }
+ group by ?country
+```
+
+you get much better results.  For more about the differences, see this
+StackOverflow question (http://stackoverflow.com/q/17237144/1281433),
+and some of the DBpedia documentation that the answer links to.
+
 Two other cases where the noise in the raw infobox data affected people's results:
 
 http://stackoverflow.com/q/16977418/1281433
