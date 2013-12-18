@@ -2,9 +2,7 @@
 
 #### 8 Dec 2013
 
-Kingsley:
-
-* dbp: is a legacy namespace for properties.
+* dbp: is a legacy namespace for properties. (i.e. "raw infobox data")
 * dbo: is the current namespace for properties.
 
 So, [universities in countries](http://bit.ly/1iNlwE1)
