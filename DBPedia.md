@@ -1,4 +1,6 @@
 ## dbp vs. dbo
+ 
+About how infoboxes are parsed (dbp vs. dbo): http://wiki.dbpedia.org/Datasets?v=bli#h338-10
 
 #### 8 Dec 2013
 
