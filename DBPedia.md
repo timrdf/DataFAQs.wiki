@@ -2,10 +2,7 @@
 
 #### 12 Dec 2013
 
-Petar Ristoski set up a web page [1] where all classes from the DBpedia ontology are available for download as separate .csv and .json files.
-
-[1] http://web.informatik.uni-mannheim.de/DBpediaAsTables/DBpediaClasses.htm
-
+Petar Ristoski set up a [web page](http://web.informatik.uni-mannheim.de/DBpediaAsTables/DBpediaClasses.htm)  where all classes from the DBpedia ontology are available for download as separate .csv and .json files. 
 ## DBPedia Live
 
 #### 12 Dec 2013
