@@ -11,6 +11,21 @@
 
 So, [universities in countries](http://bit.ly/1iNlwE1)
 
+```
+prefix dbpedia: <http://dbpedia.org/resource/>
+prefix dbo:     <http://dbpedia.org/ontology/>
+prefix dbp:     <http://dbpedia.org/property/>
+
+select ?country count(distinct ?university) as ?count
+where {
+           ?university dbo:type dbpedia:Public_university ;
+            dbp:country ?country .
+           filter (isIRI(?country))
+}
+group by ?country
+order by desc(?count)
+```
+
 #### 7 Dec 2013
 
 If you restrict
