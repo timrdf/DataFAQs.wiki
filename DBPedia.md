@@ -1,6 +1,7 @@
 ## dbp vs. dbo
  
-About how infoboxes are parsed (dbp vs. dbo): http://wiki.dbpedia.org/Datasets?v=bli#h338-10
+* About how infoboxes are parsed (dbp vs. dbo): http://wiki.dbpedia.org/Datasets?v=bli#h338-10
+* Example for how to specify an infobox mapping: http://mappings.dbpedia.org/index.php/Main_Page#Mapping_Example
 
 #### 8 Dec 2013
 
