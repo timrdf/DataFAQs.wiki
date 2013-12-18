@@ -7,7 +7,7 @@ Petar Ristoski set up a [web page](http://web.informatik.uni-mannheim.de/DBpedia
 
 #### 14 Nov 2013 
 
-Announce the first version of [DBpedia as Tables](http://wiki.dbpedia.org/DBpediaAsTables)
+Announced the first version of [DBpedia as Tables](http://wiki.dbpedia.org/DBpediaAsTables)
 
 #### 12 Dec 2013
 
