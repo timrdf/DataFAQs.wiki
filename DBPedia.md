@@ -9,6 +9,15 @@ Kingsley:
 
 So, [universities in countries](http://bit.ly/1iNlwE1)
 
+#### 7 Dec 2013
+
+Two other cases where the noise in the raw infobox data affected people's results:
+
+http://stackoverflow.com/q/16977418/1281433
+http://stackoverflow.com/q/18834426/1281433
+
+-Josh Taylor
+
 ## DBPedia tables
 
 #### 12 Dec 2013
