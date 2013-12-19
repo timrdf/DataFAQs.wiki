@@ -1,8 +1,7 @@
 ### Datasets 
 
-http://linkeduniversities.org/lu/index.php/datasets-and-endpoints/
-
-
+* http://linkeduniversities.org/lu/index.php/datasets-and-endpoints/
+* http://data.linkededucation.org/linkedup/catalog/browse/
 
 ### Discussions 
 
