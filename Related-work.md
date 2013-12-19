@@ -104,8 +104,9 @@ http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf
 
 [[Databugger]]
 
-
-http://www.google.com/url?q=http%3A%2F%2Fsparqles.okfn.org&sa=D&sntz=1&usg=AFQjCNF8JP0m0cavehfwp6GywspeHMcebA
+SPARQL Endpoint Status (sparql-es)
+* http://sparqles.okfn.org/iswc2013/ data from paper
+* http://www.google.com/url?q=http%3A%2F%2Fsparqles.okfn.org&sa=D&sntz=1&usg=AFQjCNF8JP0m0cavehfwp6GywspeHMcebA
 
 http://graphite.ecs.soton.ac.uk/prov/
 
