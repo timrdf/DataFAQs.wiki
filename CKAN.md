@@ -570,6 +570,7 @@ still been updated as we haven't branched the next release yet)
 * Sean put together this overview of the CKAN code: https://gist.github.com/seanh/3414107
 * https://github.com/open-data/ckanapi
 * [Open Data and the Academy: An Evaluation of CKAN for Research Data Management](https://docs.google.com/document/d/1j-LlplRIF_rpIqwB9aUyTYU6nBa9Juyg1x8KBmp4PbE/edit)
+* Relationships among datasets: https://github.com/okfn/ckan/wiki/Dataset-relationships
 
 * http://ckan.org/2013/07/01/new-look-datahub/
 ```
