@@ -97,7 +97,7 @@ http://aksw.org/AmrapaliZaveri
 
 Helena's survey
 
-http://thomaslevine.com/!/open-data-licensing/
+A lot of open data isn't openly licensed: http://thomaslevine.com/!/open-data-licensing/
 
 ### Tools
 
