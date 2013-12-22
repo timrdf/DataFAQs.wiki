@@ -310,6 +310,8 @@ result:file--gitignore
 #
 # The following is actually 
 # https://github.com/tetherless-world/opendap/blob/27d235ea566148d0980eda1b230c83090b8b9bd9/.gitignore
+# raw:
+# https://raw.github.com/tetherless-world/opendap/27d235ea566148d0980eda1b230c83090b8b9bd9/.gitignore
 #
 result:file--gitignore_commit-27d235ea566148d0980eda1b230c83090b8b9bd9
     a prov:Entity ;
