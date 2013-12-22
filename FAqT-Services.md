@@ -300,7 +300,7 @@ Enhancements to the git2prov service, [to be] provided by the SADI wrapper:
 <http://git2prov.org/git2prov?giturl=https%3A%2F%2Fgithub.com%2Ftetherless-world%2Fopendap.git&serialization=PROV-O#> .
 
 #
-# The following is actually 
+# The following (version-less) file path is actually 
 # https://github.com/tetherless-world/opendap/blob/master/.gitignore
 # raw:
 # https://raw.github.com/tetherless-world/opendap/master/.gitignore
@@ -310,7 +310,7 @@ result:file--gitignore
     rdfs:label ".gitignore"@en .
 
 #
-# The following is actually 
+# The following file version is actually 
 # https://github.com/tetherless-world/opendap/blob/27d235ea566148d0980eda1b230c83090b8b9bd9/.gitignore
 # raw:
 # https://raw.github.com/tetherless-world/opendap/27d235ea566148d0980eda1b230c83090b8b9bd9/.gitignore
@@ -329,6 +329,22 @@ result:file--gitignore_commit-27d235ea566148d0980eda1b230c83090b8b9bd9
     prov:specializationOf result:file--gitignore ;
     prov:wasAttributedTo result:user-Tim-Lebo ;
     prov:wasGeneratedBy result:commit-27d235ea566148d0980eda1b230c83090b8b9bd9 .
+
+#
+# The following commit is actually
+# https://github.com/tetherless-world/opendap/commit/27d235ea566148d0980eda1b230c83090b8b9bd9
+#
+result:commit-758c0b46960303157f1f7acd3df8ebde6166697b
+    a prov:Activity ;
+    rdfs:label "git2prov applied to opendap git repo"@en ;
+    prov:endedAtTime "2013-12-21T22:31:06.000Z"^^xsd:dateTime ;
+    prov:qualifiedAssociation [
+        a prov:Association ;
+        prov:agent result:user-Tim-Lebo ;
+        prov:hadRole "author, committer"@en
+    ] ;
+    prov:startedAtTime "2013-12-21T22:31:06.000Z"^^xsd:dateTime ;
+    prov:wasAssociatedWith result:user-Tim-Lebo .
 ```
 
 2) Use Nepomuk instead of RDFS for the file name
