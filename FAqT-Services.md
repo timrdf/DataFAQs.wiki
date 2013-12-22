@@ -289,3 +289,18 @@ curl -sH "Content-Type: application/rdf+xml" -d @opendap.ttl.rdf http://opendap.
 * Example input: [opendap.ttl.rdf](https://github.com/timrdf/DataFAQs/blob/master/services/test/git2prov/sample-inputs/opendap.ttl.rdf)
 * Example output: [opendap.ttl.rdf.out.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/test/git2prov/sample-inputs/opendap.ttl.rdf.out.ttl)
 
+Enhancements to the git2prov service, provided by the SADI wrapper:
+
+1) Use the GitHub URL for the general file.
+
+```
+@prefix result: <http://git2prov.org/git2prov?giturl=https%3A%2F%2Fgithub.com%2Ftetherless-world%2Fopendap.git&serialization=PROV-O#> .
+
+result:file--gitignore  # This is https://github.com/tetherless-world/opendap/blob/master/.gitignore
+    a prov:Entity ;
+    rdfs:label ".gitignore"@en .
+```
+
+2) Use Nepomuk instead of RDFS for the file name
+
+See http://www.semanticdesktop.org/ontologies/nfo/#fileName
