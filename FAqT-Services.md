@@ -271,3 +271,7 @@ Preliminaries at https://github.com/timrdf/DataFAQs/wiki/sameas.org-store-datafa
 ### point-in-country
 
 edu.rpi.tw.data.geo.PointInCountry
+
+### git2prov
+
+edu.rpi.tw.data.provenance.Git2PROV
