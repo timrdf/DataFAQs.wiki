@@ -291,14 +291,37 @@ curl -sH "Content-Type: application/rdf+xml" -d @opendap.ttl.rdf http://opendap.
 
 Enhancements to the git2prov service, [to be] provided by the SADI wrapper:
 
+(When talking about a Github Repo...)
+
 1) Use the GitHub URL for the general file.
 
 ```
 @prefix result: <http://git2prov.org/git2prov?giturl=https%3A%2F%2Fgithub.com%2Ftetherless-world%2Fopendap.git&serialization=PROV-O#> .
 
-result:file--gitignore  # This is https://github.com/tetherless-world/opendap/blob/master/.gitignore
+#
+# The following is actually https://github.com/tetherless-world/opendap/blob/master/.gitignore
+#
+result:file--gitignore 
     a prov:Entity ;
     rdfs:label ".gitignore"@en .
+
+#
+# The following is actually https://github.com/tetherless-world/opendap/blob/27d235ea566148d0980eda1b230c83090b8b9bd9/.gitignore
+#
+result:file--gitignore_commit-27d235ea566148d0980eda1b230c83090b8b9bd9
+    a prov:Entity ;
+    prov:qualifiedAttribution [
+        a prov:Attribution, "authorship"@en ;
+        prov:agent result:user-Tim-Lebo
+    ] ;
+    prov:qualifiedGeneration [
+        a prov:Generation ;
+        prov:activity result:commit-27d235ea566148d0980eda1b230c83090b8b9bd9 ;
+        prov:atTime "2013-12-21T19:09:41.000Z"^^xsd:dateTime
+    ] ;
+    prov:specializationOf result:file--gitignore ;
+    prov:wasAttributedTo result:user-Tim-Lebo ;
+    prov:wasGeneratedBy result:commit-27d235ea566148d0980eda1b230c83090b8b9bd9 .
 ```
 
 2) Use Nepomuk instead of RDFS for the file name
