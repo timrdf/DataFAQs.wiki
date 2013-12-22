@@ -366,7 +366,7 @@ See http://www.semanticdesktop.org/ontologies/nfo/#fileName
 ```
 <https://github.com/tetherless-world/opendap/tree/758c0b46960303157f1f7acd3df8ebde6166697b>
    a prov:Collection, doap:GitRepository;
-   prov:specializationOf https://github.com/tetherless-world/opendap.git;
+   prov:specializationOf <https://github.com/tetherless-world/opendap.git>;
    prov:hadMember <https://github.com/tetherless-world/opendap/blob/758c0b46960303157f1f7acd3df8ebde6166697b/.gitignore>;
 .
 ```
