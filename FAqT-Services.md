@@ -289,7 +289,7 @@ curl -sH "Content-Type: application/rdf+xml" -d @opendap.ttl.rdf http://opendap.
 * Example input: [opendap.ttl.rdf](https://github.com/timrdf/DataFAQs/blob/master/services/test/git2prov/sample-inputs/opendap.ttl.rdf)
 * Example output: [opendap.ttl.rdf.out.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/test/git2prov/sample-inputs/opendap.ttl.rdf.out.ttl)
 
-Enhancements to the git2prov service, provided by the SADI wrapper:
+Enhancements to the git2prov service, [to be] provided by the SADI wrapper:
 
 1) Use the GitHub URL for the general file.
 
