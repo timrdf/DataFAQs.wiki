@@ -344,3 +344,7 @@ See http://www.semanticdesktop.org/ontologies/nfo/#fileName
                    result:file-lodspeakr-settings-inc-php;
 .
 ```
+
+4) Model the file containment relation.
+
+http://www.semanticdesktop.org/ontologies/nfo/#belongsToContainer
