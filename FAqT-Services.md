@@ -274,4 +274,15 @@ edu.rpi.tw.data.geo.PointInCountry
 
 ### git2prov
 
-edu.rpi.tw.data.provenance.Git2PROV
+* Implementation in edu.rpi.tw.data.provenance.Git2PROV
+* Deployed at http://opendap.tw.rpi.edu/sadi-services/git2prov
+
+Run with:
+
+```
+curl -sH "Content-Type: application/rdf+xml" -d @opendap.ttl.rdf http://opendap.tw.rpi.edu/sadi-services/git2prov
+```
+
+* Example input: [opendap.ttl.rdf](https://github.com/timrdf/DataFAQs/blob/master/services/test/git2prov/sample-inputs/opendap.ttl.rdf)
+* Example output: [opendap.ttl.rdf.out.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/test/git2prov/sample-inputs/opendap.ttl.rdf.out.ttl)
+
