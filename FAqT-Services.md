@@ -334,3 +334,13 @@ result:file--gitignore_commit-27d235ea566148d0980eda1b230c83090b8b9bd9
 2) Use Nepomuk instead of RDFS for the file name
 
 See http://www.semanticdesktop.org/ontologies/nfo/#fileName
+
+3) Model the Git repo as a prov:Collection of the files
+
+```
+<https://github.com/tetherless-world/opendap.git>
+    a prov:Collection, doap:GitRepository;
+    prov:hadMember result:file--gitignore,
+                   result:file-lodspeakr-settings-inc-php;
+.
+```
