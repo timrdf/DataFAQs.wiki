@@ -302,6 +302,8 @@ Enhancements to the git2prov service, [to be] provided by the SADI wrapper:
 #
 # The following is actually 
 # https://github.com/tetherless-world/opendap/blob/master/.gitignore
+# raw:
+# https://raw.github.com/tetherless-world/opendap/master/.gitignore
 #
 result:file--gitignore 
     a prov:Entity ;
