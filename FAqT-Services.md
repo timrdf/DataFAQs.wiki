@@ -279,7 +279,7 @@ http://git2prov.org will return a PROV description of the commits in a Git repos
 * Implementation for our SADI wrapper for that service is in [edu.rpi.tw.data.provenance.Git2PROV](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/provenance/Git2PROV.java#L31). It accepts instances of [doap](http://prefix.cc/doap):GitRepository and outputs them described as instances of [prov](http://prefix.cc/prov):Entity.
 * Deployed at http://opendap.tw.rpi.edu/sadi-services/git2prov and any other recently-updated [Prizms](https://github.com/timrdf/prizms/wiki) node.
 
-Run with:
+Invoke the SADI service wrapper with:
 
 ```
 curl -sH "Content-Type: application/rdf+xml" -d @opendap.ttl.rdf http://opendap.tw.rpi.edu/sadi-services/git2prov
