@@ -274,7 +274,7 @@ edu.rpi.tw.data.geo.PointInCountry
 
 ### git2prov
 
-* Implementation in edu.rpi.tw.data.provenance.Git2PROV
+* Implementation in [edu.rpi.tw.data.provenance.Git2PROV](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/provenance/Git2PROV.java#L31)
 * Deployed at http://opendap.tw.rpi.edu/sadi-services/git2prov
 
 Run with:
