@@ -97,6 +97,9 @@ sadi.py and SURF build on top of rdflib, an RDF api for python. See
 * http://code.google.com/p/rdflib/wiki/Learning
 * http://readthedocs.org/docs/rdflib/en/latest/
 
+
+sadi.py's Turtle parse [issue is fixable](http://stackoverflow.com/questions/3872427/how-to-send-line-break-with-curl/7241617#7241617) with --data-binary.
+
 ### Python
 
 See [[Python notes]]
