@@ -126,6 +126,8 @@ easy_install -U surf.allegro_franz
 NameError: name 'BNode' is not defined
 ```
 
+See https://github.com/timrdf/DataFAQs/issues/125
+
 ### AllegroGraph's API is not installed
 
 ```
