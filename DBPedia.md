@@ -5,6 +5,20 @@
 * Mapping Guide: http://mappings.dbpedia.org/index.php/Mapping_Guide
 * Yet another overview: http://wiki.dbpedia.org/Ontology39?v=g9b
 
+#### 23 Jan 2014
+
+you can improve / increate the data that are extracted from Wikipedia by better mapping the infobox to the DBpedia ontology [1] [2]
+This is a crowdsourced process that needs regular updates due to changes in Wikipedia templates
+
+Once you improve the mappings, DBpedia Live [3] will reflect all the changes (within a short time) but dbpedia.org will be updated on the next static release.
+
+Best,
+Dimitris
+
+[1] http://mappings.dbpedia.org/index.php/Mapping_en:Infobox_German_location
+[2] http://mappings.dbpedia.org/server/templatestatistics/en/?template=Infobox_German_location
+[3] http://live.dbpedia.org
+
 #### 8 Dec 2013
 
 * dbp: is a legacy namespace for properties. (i.e. "raw infobox data")
