@@ -111,6 +111,8 @@ A lot of open data isn't openly licensed: http://thomaslevine.com/!/open-data-li
 
 ### Tools
 
+http://linter.structured-data.org/
+
 http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf
 
 [[Databugger]]
