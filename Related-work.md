@@ -82,6 +82,8 @@ http://www.data.gov/blog/under-hood-open-data-engine
 
 [7 Points about RDF Validation](http://throwww.com/a/7kv)
 
+Paul Houle used wikipedia visit histories to measure importance in dbpedia, reported on the [dbpedia list](http://sourceforge.net/mailarchive/message.php?msg_id=31978520).
+
 ### Surveys
 
 Jul 15 2013
