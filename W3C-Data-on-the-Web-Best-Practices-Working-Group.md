@@ -1,7 +1,7 @@
 I can't afford to participate in the W3C [Data on the Web Best Practices Working Group](https://www.w3.org/2013/dwbp/wiki) (DWBP WG), so I'm keeping notes here to track what's going on.
 
-* Feb 20 2014
-    * Eric Stephan's reading list: https://www.w3.org/2013/dwbp/wiki/Reading_Material_for_DWBP_Working_Group_Members
+* Feb 21 2014 https://www.w3.org/2013/dwbp/wiki/Use_Cases#ISO_GEO_Story
+* Feb 20 2014 Eric Stephan's reading list: https://www.w3.org/2013/dwbp/wiki/Reading_Material_for_DWBP_Working_Group_Members
 * Feb 2014
     * 1.  Use cases https://www.w3.org/2013/dwbp/wiki/Use_cases_timetable
     * 2.  Best practices
