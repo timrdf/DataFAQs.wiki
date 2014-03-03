@@ -1,7 +1,13 @@
-DERI's RDFAlerts lint service is listed at:
+DERI's RDFAlerts lint service (http://swse.deri.org/RDFAlerts/) is listed at:
 
 * https://www.w3.org/2001/sw/wiki/RDF_Alerts
 * http://notes.3kbo.com/validators.
+
+We're mirroring it in [Prizms Nodes]:
+
+* http://opendap.tw.rpi.edu/RDFAlerts
+
+### Mar 2014
 
 https://groups.google.com/forum/#!topic/pedantic-web/BwNegOuIu5A
 
