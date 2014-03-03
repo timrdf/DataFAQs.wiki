@@ -6,6 +6,8 @@ DERI's RDFAlerts lint service (http://swse.deri.org/RDFAlerts/) is listed at:
 We're mirroring it in [Prizms Nodes](https://github.com/timrdf/prizms/wiki/Prizms-Nodes):
 
 * http://opendap.tw.rpi.edu/RDFAlerts
+* http://ieeevis.tw.rpi.edu/RDFAlerts
+* http://lodcloud.tw.rpi.edu/RDFAlerts
 
 ### Mar 2014
 
