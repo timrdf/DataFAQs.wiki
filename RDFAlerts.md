@@ -8,6 +8,7 @@ We're mirroring it in [Prizms Nodes](https://github.com/timrdf/prizms/wiki/Prizm
 * http://opendap.tw.rpi.edu/RDFAlerts
 * http://ieeevis.tw.rpi.edu/RDFAlerts
 * http://lodcloud.tw.rpi.edu/RDFAlerts
+* http://provenanceweb.org/RDFAlerts
 
 ### Mar 2014
 
