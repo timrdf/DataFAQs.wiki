@@ -1,32 +1,11 @@
+DERI's RDFAlerts lint service is listed at:
+
+* https://www.w3.org/2001/sw/wiki/RDF_Alerts
+* http://notes.3kbo.com/validators.
+
 https://groups.google.com/forum/#!topic/pedantic-web/BwNegOuIu5A
 
-
-the URI for the RDF:Alerts service (http://swse.deri.org/RDFAlerts/) gives me a 404.
-
- 
-
-Does anybody know if it’s still arround somewhere?
-
- 
-
-Two pages where it is still linked from are https://www.w3.org/2001/sw/wiki/RDF_Alerts  and http://notes.3kbo.com/validators.
-
- 
-
-Cheers, Joachim
-
- 
-
---
-
-Joachim Neubert
-
-I was maintaining the service but unfortunately I've changed jobs and 
-it's difficult to keep an eye on it or to support it. 
-
-For now, I reloaded the service at http://swse.deri.org/RDFAlerts/. But 
-I cannot promise it will survive there for ever. :/ 
-
+It is fading deployment at http://swse.deri.org/RDFAlerts/, since Aidan doesn't work at DERI anymore (Mar 2014). But, he can still refresh it.
 
 However, a while back the Sindice team integrated parts of the 
 RDF:Alerts service into their system. The service they built is still 
