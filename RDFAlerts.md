@@ -37,3 +37,19 @@ Best,
 Aidan 
 
 https://github.com/timrdf/DataFAQs/blob/master/lib/RDFAlerts.war
+
+#### Source code
+
+The code is gathering dust in the following SVN:
+
+http://sw.deri.org/2008/12/alerts/code/
+
+The usual disclaimers about code for research prototypes apply, particularly since I remember fiddling with parts to help with the Sindice integration. ;)
+
+
+
+On a side note, it would be a really great project for someone to look into building a more modern validator: e.g., for RDF 1.1, for syntaxes other than RDF/XML, taking into account OWL 2, etc.
+
+The RDF:Alerts validator was a quick effort to capture the most common types of errors we were experiencing working with Web data (as discussed in this group), but I think carrying that idea further with more stable tools would be of great use to the community.
+
+For example, we had plans for automated validator badges that publishers could display to bootstrap a minimal quality guarantee for data-sets ... but this idea (and others) fell by the wayside in the interest of making space for other projects.
