@@ -65,7 +65,7 @@ Finished processing dependencies for sadi
 
 sadi.py services accept turtle when HTTP request header "Content-Type" is `text/turtle` ([preferred](http://www.iana.org/assignments/media-types/text/turtle)) or `application/x-turtle` (will work).
 
-### SuRF
+#### SuRF
 
 SuRF is an object mapping library that lets you work with RDF data as if they were Python objects. SuRF has a [Google Code](http://code.google.com/p/surfrdf/) project and [list](http://code.google.com/p/surfrdf/w/list), but is primarily documented at http://packages.python.org/SuRF/. SuRF provides a [handful of vocabulary namespaces](http://packages.python.org/SuRF/modules/namespace.html#registered-general-purpose-namespaces) by default.
 
@@ -90,7 +90,7 @@ Less severe issues are likely to be solved fairly quickly.
 
 Access rdflib's graph from a SuRF store with `store.reader.graph`
 
-### rdflib
+#### rdflib
 
 sadi.py and SURF build on top of rdflib, an RDF api for python. See
 
@@ -100,11 +100,11 @@ sadi.py and SURF build on top of rdflib, an RDF api for python. See
 
 sadi.py's Turtle parse [issue is fixable](http://stackoverflow.com/questions/3872427/how-to-send-line-break-with-curl/7241617#7241617) with --data-binary.
 
-### Python
+#### Python
 
 See [[Python notes]]
 
-### Example SADI Service: Identified Resource -> SameAs Resource 
+#### Example SADI Service: Identified Resource -> SameAs Resource 
 
 running [services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/contextual-inverse-functional/contextual-inverse-functional.rpy):
 
@@ -161,13 +161,13 @@ will return owl:sameAs triples to instances from a [query against LOGD's SPARQL 
 
 [[Sample FAqT deployment]] describes how to deploy this service using twistd.
 
-### Other example python SADI services
+#### Other example python SADI services
 
 Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
 
 http://sadiframework.org/registry/ allows others to submit SADI service URIs, whose descriptions are available from a [SPARQL endpoint](http://biordf.net/sparql) in the graph named `<http://sadiframework.org/registry/>`. A wrapper to that endpoint is available [here](http://sadiframework.org/registry/sparql/). SADI services registered at http://sadiframework.org/registry/ are listed at http://sadiframework.org/registry/services. See also the [Resources](http://sadiframework.org/content/links-and-docs/) tab. 
 
-### Debugging in the python interpreter
+#### Debugging in the python interpreter
 
 ```
 bash-3.2$ python
@@ -200,6 +200,12 @@ Traceback (most recent call last):
   File "/System/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/json/decoder.py", line 360, in decode
 TypeError: expected string or buffer
 ```
+
+### SADI using sadi.py (take 2)
+
+Jim updated sadi.py to eliminate SuRF dependencies. Instead, it uses just rdflib 4. He still points to https://code.google.com/p/sadi/wiki/BuildingServicesInPython for its documentation, and suggests to use virtualenv.
+
+Flask http://flask.pocoo.org/docs/
 
 ### SADI using Java
 
