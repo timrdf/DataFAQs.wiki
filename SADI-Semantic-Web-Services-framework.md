@@ -207,6 +207,10 @@ Jim updated sadi.py to eliminate SuRF dependencies. Instead, it uses just rdflib
 
 Flask http://flask.pocoo.org/docs/
 
+`virtualenv —-no-site-packages MY_NEW_SADI_ENV_DIR`
+
+
+
 ### SADI using Java
 
 (jump ahead to [Using Java take 2](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2))
