@@ -1,5 +1,7 @@
 I can't afford to participate in the W3C [Data on the Web Best Practices Working Group](https://www.w3.org/2013/dwbp/wiki) (DWBP WG), so I'm keeping notes here to track what's going on.
 
+* Mar 19 2014
+    * this is a very important point, Ig. My thoughts exactly when I suggested we look at the Hypertext Application Language (HAL) proposal [1] in the first meeting. It was in fact an invitation for us to think about data "in" the web, as in "part of the web itself". We don't necessarily have to follow HAL, but should look at is as a source of inspiration. The way links are represented in resources in Subbu Allamaraju's RESTful Webservices Cookbook [2] is another source of inspiration. [1] http://tools.ietf.org/html/draft-kelly-json-hal [2] http://books.google.com.br/books?id=LDuzpQlVuG4C
 * Feb 28 2014 [Use Cases](https://www.w3.org/2013/dwbp/wiki/Use_Cases)
 * Feb 27 2014 [BetaNYC Use Case](http://lists.w3.org/Archives/Public/public-dwbp-wg/2014Feb/0069.html)
 * Feb 21 2014 https://www.w3.org/2013/dwbp/wiki/Use_Cases#ISO_GEO_Story
