@@ -5,6 +5,25 @@
 * Mapping Guide: http://mappings.dbpedia.org/index.php/Mapping_Guide
 * Yet another overview: http://wiki.dbpedia.org/Ontology39?v=g9b
 
+#### 20 March 2014
+
+For more details on how DBpedia Live works I suggest you read the related publication [1].
+Regarding the updates, we offer the dbpintegrator tool [2] that can sync your local triple store with DBpedia Live. This is the suggested option if you plan to make heavy use of the endpoint.
+
+Once you have the syncing done,we now provide the following properties:
+- dbpedia-owl:wikiPageExtracted 
+- dbpedia-owl:wikiPageModified
+that you can use to check for newly extracted pages.
+
+DBpedia Live gets all information from the articles except from abstracts and images. Abstracts will be supported soon while for images we cannot offer real-time updates due to the current image Extractor architecture.
+
+Best,
+Dimitris
+
+[1] Mohamed Morsey, Jens Lehmann, Sören Auer, Claus Stadler, Sebastian Hellmann, (2012) «DBpedia and the live extraction of structured data from Wikipedia", Program: electronic library and information systems, Vol. 46 Iss: 2, pp.157 – 181
+http://jens-lehmann.org/files/2012/program_el_dbpedia_live.pdf
+[2] http://sourceforge.net/projects/dbpintegrator/
+
 #### 23 Jan 2014
 
 you can improve / increate the data that are extracted from Wikipedia by better mapping the infobox to the DBpedia ontology [1] [2]
