@@ -1,3 +1,7 @@
+### Let's get to it
+
+#### Datasets
+
 * 2014, in progress ([crawl announcement](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html), [challenge site](http://challenge.semanticweb.org/2014/))
 * 2013 ???
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/))
@@ -5,6 +9,10 @@
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
 * 2009, 1.4 BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
 
-### Questions
+#### Questions
 
 * How many contexts (i.e. dereferenced URIs)?
+
+### What is next
+
+* [Characterizing a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs)
