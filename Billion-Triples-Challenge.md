@@ -29,6 +29,14 @@ btc-2009-chunk-000.gz starts out as `S P O C`:
 <Date:Apr2001> <http://www.aktors.org/ontology/portal#month-of> "4" <http://www.hyphen.info/rdf/csukData/edinburgh/EdinburghPublications7.rdf> .
 <Date:Apr2001> <http://www.aktors.org/ontology/portal#year-of> "2001" <http://www.hyphen.info/rdf/csukData/edinburgh/EdinburghPublications7.rdf> .
 ```
+
+datatyped literals look like:
+
+```
+<http://ajft.org/2004/10/07/208-0861_img.jpg> <http://www.w3.org/2000/10/swap/pim/exif#dateTime> "2004-10-07T07:36:51+1000" <http://ajft.org/rdf/ajft.rdf> .
+<http://ajft.org/2004/10/15/208-0868_img.jpg> <http://www.w3.org/2000/10/swap/pim/exif#dateTime> "2004-10-15T20:57:52+1000" <http://ajft.org/2004/10/15/208-0868_img.rdf> .
+<http://ajft.org/2004/10/15/208-0868_img.jpg> <http://www.w3.org/2000/10/swap/pim/exif#dateTime> "2004-10-15T20:57:52+1000" <http://ajft.org/rdf/ajft.rdf> .
+```
 #### Questions
 
 * How many contexts (i.e. dereferenced URIs)?
