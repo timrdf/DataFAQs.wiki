@@ -41,6 +41,7 @@ datatyped literals look like `S P O^^D C`:
 #### Questions
 
 * How many contexts (i.e. dereferenced URIs)?
+    * `gunzip -c ../source/*.gz | awk '{print $(NF-1)}' | gzip > c.gz`
 
 ### What is next
 
