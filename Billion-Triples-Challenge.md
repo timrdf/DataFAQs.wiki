@@ -16,7 +16,7 @@
 
 ##### 2009 BTC
 
-btc-2009-chunk-000.gz starts out as `S-P-O-C`:
+btc-2009-chunk-000.gz starts out as `S P O C`:
 ```
 <Date:1988> <http://www.aktors.org/ontology/portal#year-of> "1988" <http://www.hyphen.info/rdf/csukData/edinburgh/EdinburghPublications4.rdf> .
 <Date:1988> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.aktors.org/ontology/portal#Calendar-Date> <http://www.hyphen.info/rdf/csukData/edinburgh/EdinburghPublications4.rdf> .
