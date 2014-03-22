@@ -49,7 +49,7 @@ http://sw.deri.org/2008/12/alerts/code/
 
 The usual disclaimers about code for research prototypes apply, particularly since I remember fiddling with parts to help with the Sindice integration. ;)
 
-
+We've forked their code at https://github.com/timrdf/RDFAlerts.
 
 On a side note, it would be a really great project for someone to look into building a more modern validator: e.g., for RDF 1.1, for syntaxes other than RDF/XML, taking into account OWL 2, etc.
 
