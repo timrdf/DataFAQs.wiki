@@ -30,7 +30,7 @@ btc-2009-chunk-000.gz starts out as `S P O C`:
 <Date:Apr2001> <http://www.aktors.org/ontology/portal#year-of> "2001" <http://www.hyphen.info/rdf/csukData/edinburgh/EdinburghPublications7.rdf> .
 ```
 
-datatyped literals look like:
+datatyped literals look like `S P O^^D C`:
 
 ```
 <http://140.203.154.158:8081/browse/PLUGIN-9> <http://baetle.googlecode.com/svn/ns/#due_date> "2008-06-01T23:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <http://140.203.154.158:8081/RDFDump/RDFDump.rdf> .
