@@ -7,7 +7,7 @@
 #### Datasets
 
 * 2014, in progress ([crawl announcement](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html), [challenge site](http://challenge.semanticweb.org/2014/))
-* There was no 2013 crawl (confirmed by [Andreas Harth](http://harth.org/andreas/) 22 March 2014)
+* 2013 - There was no 2013 crawl (confirmed by [Andreas Harth](http://harth.org/andreas/) 22 March 2014)
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/))
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
