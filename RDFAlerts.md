@@ -10,6 +10,7 @@ We're mirroring it in [Prizms Nodes](https://github.com/timrdf/prizms/wiki/Prizm
 * http://lodcloud.tw.rpi.edu/RDFAlerts
 * http://provenanceweb.org/RDFAlerts
 * http://jefferson.tw.rpi.edu/RDFAlerts
+* http://hub.tw.rpi.edu/RDFAlerts
 
 ### Mar 2014
 
