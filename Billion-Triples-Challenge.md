@@ -33,9 +33,10 @@ btc-2009-chunk-000.gz starts out as `S P O C`:
 datatyped literals look like:
 
 ```
-<http://ajft.org/2004/10/07/208-0861_img.jpg> <http://www.w3.org/2000/10/swap/pim/exif#dateTime> "2004-10-07T07:36:51+1000" <http://ajft.org/rdf/ajft.rdf> .
-<http://ajft.org/2004/10/15/208-0868_img.jpg> <http://www.w3.org/2000/10/swap/pim/exif#dateTime> "2004-10-15T20:57:52+1000" <http://ajft.org/2004/10/15/208-0868_img.rdf> .
-<http://ajft.org/2004/10/15/208-0868_img.jpg> <http://www.w3.org/2000/10/swap/pim/exif#dateTime> "2004-10-15T20:57:52+1000" <http://ajft.org/rdf/ajft.rdf> .
+<http://140.203.154.158:8081/browse/PLUGIN-9> <http://baetle.googlecode.com/svn/ns/#due_date> "2008-06-01T23:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <http://140.203.154.158:8081/RDFDump/RDFDump.rdf> .
+<http://140.203.154.158:8081/browse/PLUGIN-9> <http://baetle.googlecode.com/svn/ns/#updated> "2008-05-30T11:44:17Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <http://140.203.154.158:8081/RDFDump/RDFDump.rdf> .
+<http://140.203.154.158:8081/browse/PLUGIN-9> <http://purl.org/dc/terms/created> "2008-05-30T11:44:17Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <http://140.203.154.158:8081/RDFDump/RDFDump.rdf> .
+<http://140.203.154.158:8083/browse/RDFBUG-6> <http://baetle.googlecode.com/svn/ns/#created> "2008-06-16T16:01:51Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <http://140.203.154.158:8083/RDFDump/RDFDump.rdf> .
 ```
 #### Questions
 
