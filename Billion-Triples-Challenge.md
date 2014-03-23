@@ -14,8 +14,10 @@
     * also has 302/303 redirects
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * also has 302/303 redirects
-* 2009, 1.4 BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
+* 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * btc-2009-chunk-000.gz: 202MB => 2.4GB (x 116 chunks = 275GB)
+* 2008, 450 MQ / 160GB (uncompressed)
+* annually to 2003, but not available.
 
 ##### 2009 BTC
 
