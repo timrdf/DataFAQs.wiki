@@ -59,6 +59,8 @@ We can get the context occurrences with `gunzip -c ../source/*.gz | awk '{print 
 <http://www.hyphen.info/rdf/csukData/edinburgh/EdinburghPublications7.rdf>
 ```
 
+`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | head | java edu.rpi.tw.string.uri.TldManager +@ > counts.csv 2> errors.txt`
+
 #### Questions
 
 * How many contexts (i.e. dereferenced URIs)?
