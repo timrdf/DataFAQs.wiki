@@ -23,7 +23,7 @@
 * 2008, 450 MQ / 160GB (uncompressed)
 * annually to 2003, but not available.
 
-##### 2009 BTC
+#### N-Quads format
 
 btc-2009-chunk-000.gz starts out as `S P O C`:
 ```
@@ -47,6 +47,8 @@ datatyped literals look like `S P O^^D C`:
 <http://140.203.154.158:8081/browse/PLUGIN-9> <http://purl.org/dc/terms/created> "2008-05-30T11:44:17Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <http://140.203.154.158:8081/RDFDump/RDFDump.rdf> .
 <http://140.203.154.158:8083/browse/RDFBUG-6> <http://baetle.googlecode.com/svn/ns/#created> "2008-06-16T16:01:51Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> <http://140.203.154.158:8083/RDFDump/RDFDump.rdf> .
 ```
+
+#### Contexts
 
 We can get the context occurrences with `gunzip -c ../source/*.gz | awk '{print $(NF-1)}' | gzip > c.gz` and `gunzip -c manual/c.gz | head`:
 
@@ -87,6 +89,8 @@ hi5.com 23745914
 kanzaki.com 22843734
 rdfabout.com 17691303
 ```
+
+#### URI Treemap
 
 `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.data.uri.bte.CharTreeEntry - > char_tree.csv`
 
