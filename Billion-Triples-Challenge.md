@@ -61,7 +61,7 @@ datatyped literals look like `S P O^^D C`:
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * Crawled 129,500 domains (top: dbpedia.org with 251,672,363 triples)
 
-We can get the context occurrences with `gunzip -c ../source/*.gz | awk '{print $(NF-1)}' | gzip > c.gz` and `gunzip -c manual/c.gz | head`:
+We can get the context occurrences by stripping away the SPO with `gunzip -c ../source/*.gz | awk '{print $(NF-1)}' | gzip > c.gz` and `gunzip -c manual/c.gz | head`:
 
 ```
 <http://www.hyphen.info/rdf/csukData/edinburgh/EdinburghPublications4.rdf>
