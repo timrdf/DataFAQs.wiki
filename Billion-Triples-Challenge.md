@@ -119,6 +119,45 @@ http://www.hyphen.info/rdf/18.xml 37
 
 Break out into a tree with `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry + > char_tree.pretty`
 
+```
+bash-3.2$ cat source/contexts.csv 
+ftp://darthmouth.edu/files/blah1.csv
+ftp://darthmouth.edu/files/blah2.csv
+mailto:ivan@w3c.org
+mailto:tim@w3c.org
+http://www.hyphen.info/rdf/30.xml
+http://www.hyphen.info/rdf/26.xml
+http://www.hyphen.info/rdf/20.xml
+http://www.hyphen.info/rdf/20.xml
+http://www.hyphen.info/rdf/40.xml
+http://www.hyphen.info/rdf/40.xml
+http://www.hyphen.info/rdf/40.xml
+http://www.hyphen.info/rdf/40
+http://www.hyphen.info/rdf/40
+http://www.christiansurfers.net/feed.aspx
+http://www.hyphen.info/rdf/35.xml
+http://www.hyphen.info/rdf/18.xml
+bash-3.2$ cat source/contexts.csv | java mil.afrl.rrs.ifsb.bte.CharTreeEntry +
+ftp://darthmouth.edu/files/blah _/2
+ 1.csv 1
+ 2.csv 1
+mailto: _/2
+ ivan@w3c.org 1
+ tim@w3c.org 1
+http://www. _/12
+ hyphen.info/rdf/ _/11
+  3 _/2
+   0.xml 1
+   5.xml 1
+  2 _/3
+   6.xml 1
+   0.xml 2
+  40 2/3
+   .xml 3
+  18.xml 1
+ christiansurfers.net/feed.aspx 1
+```
+
 #### Questions
 
 
