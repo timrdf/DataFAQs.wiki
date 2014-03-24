@@ -63,7 +63,30 @@ We can get the context occurrences with `gunzip -c ../source/*.gz | awk '{print 
 <http://www.hyphen.info/rdf/csukData/edinburgh/EdinburghPublications7.rdf>
 ```
 
-`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | head | java edu.rpi.tw.string.uri.TldManager + > counts.csv 2> /dev/null`
+`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | head | java edu.rpi.tw.string.uri.TldManager + > counts.csv 2> /dev/null` gives unsorted:
+
+```
+$ head -3 counts.csv
+deambulando.com 9
+hodgepodgekitchen.blogspot.com 210
+omaralarabi.blogspot.com 225
+```
+
+`cat counts.csv | sort -u | sort -k 2 -n -r > counts-sorted.csv`
+
+```
+bash-3.2$ head counts-sorted.csv 
+dbpedia.org 251672363
+livejournal.com 133266746
+rkbexplorer.com 94739389
+geonames.org 84896760
+mybloglog.com 61339034
+sioc-project.org 51552171
+qdos.com 23970898
+hi5.com 23745914
+kanzaki.com 22843734
+rdfabout.com 17691303
+```
 
 #### Questions
 
