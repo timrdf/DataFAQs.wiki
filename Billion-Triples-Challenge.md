@@ -16,6 +16,7 @@
     * Crawled 790 domains (top: hi5.com with 1,367,024,669)
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * also has 302/303 redirects
+    * Crawled 18,596 domains (top:)
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * btc-2009-chunk-000.gz: 202MB => 2.4GB (x 116 chunks = 275GB)
     * Crawled 129,500 domains (top: dbpedia.org 251,672,363)
