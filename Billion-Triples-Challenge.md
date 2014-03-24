@@ -120,7 +120,7 @@ http://www.hyphen.info/rdf/18.xml 37
 Break out into a tree with `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry + > char_tree.pretty`
 
 ```
-bash-3.2$ cat source/contexts.csv 
+$ cat source/contexts.csv 
 ftp://darthmouth.edu/files/blah1.csv
 ftp://darthmouth.edu/files/blah2.csv
 mailto:ivan@w3c.org
@@ -137,7 +137,8 @@ http://www.hyphen.info/rdf/40
 http://www.christiansurfers.net/feed.aspx
 http://www.hyphen.info/rdf/35.xml
 http://www.hyphen.info/rdf/18.xml
-bash-3.2$ cat source/contexts.csv | java mil.afrl.rrs.ifsb.bte.CharTreeEntry +
+
+$ cat source/contexts.csv | java mil.afrl.rrs.ifsb.bte.CharTreeEntry +
 ftp://darthmouth.edu/files/blah _/2
  1.csv 1
  2.csv 1
