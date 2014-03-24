@@ -107,7 +107,7 @@ rdfabout.com 17691303
 `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.data.uri.bte.CharTreeEntry - > char_tree.csv`
 
 ```
-bash-3.2$ cat char_tree.csv | sort -k 2 -n -r
+$ cat char_tree.csv | sort -k 2 -n -r
 http://www.hyphen.info/rdf/30.xml 182
 http://www.hyphen.info/rdf/26.xml 126
 http://www.hyphen.info/rdf/20.xml 86
