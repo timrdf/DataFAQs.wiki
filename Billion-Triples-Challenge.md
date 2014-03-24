@@ -13,7 +13,7 @@
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * also has squid access log ([format](http://wiki.squid-cache.org/Features/LogFormat))
     * also has 302/303 redirects
-    * Crawled 790 domains (top: hi5.com with 1,367,024,669 URL requests)
+    * Crawled 790 domains (top: hi5.com with 1,367,024,669 triples)
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * also has 302/303 redirects
     * Crawled 18,596 domains (top: kaufkauf.net with 1,616,059,815 triples)
