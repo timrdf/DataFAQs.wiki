@@ -20,6 +20,7 @@
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * btc-2009-chunk-000.gz: 202MB => 2.4GB (x 116 chunks = 275GB)
 * 2008, 450 MQ / 160GB (uncompressed)
+    * Not readily available; as reported in Andreas' thesis.
 * annually to 2003, but not available.
 
 #### N-Quads format
