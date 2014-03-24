@@ -84,7 +84,7 @@ hodgepodgekitchen.blogspot.com 210
 omaralarabi.blogspot.com 225
 ```
 
-`cat counts.csv | sort -u | sort -k 2 -n -r > counts-sorted.csv`
+`cat counts.csv | sort -u | sort -k 2 -n -r > counts-sorted.csv` sorts by number of occurrences:
 
 ```
 bash-3.2$ head counts-sorted.csv 
