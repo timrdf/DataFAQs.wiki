@@ -104,9 +104,7 @@ rdfabout.com 17691303
 
 #### URI Treemap
 
-`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry - > char_tree.csv`
-
-`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry + > char_tree.pretty`
+Find out how many triples come from each URL request with `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry - > char_tree.csv`
 
 ```
 $ cat char_tree.csv | sort -k 2 -n -r
@@ -118,6 +116,8 @@ http://www.christiansurfers.net/feed.aspx 48
 http://www.hyphen.info/rdf/35.xml 38
 http://www.hyphen.info/rdf/18.xml 37
 ```
+
+Break out into a tree with `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry + > char_tree.pretty`
 
 #### Questions
 
