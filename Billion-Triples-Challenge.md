@@ -89,7 +89,7 @@ omaralarabi.blogspot.com 225
 `cat counts.csv | sort -u | sort -k 2 -n -r > counts-sorted.csv` sorts by number of occurrences:
 
 ```
-bash-3.2$ head counts-sorted.csv 
+$ head counts-sorted.csv 
 dbpedia.org 251672363
 livejournal.com 133266746
 rkbexplorer.com 94739389
