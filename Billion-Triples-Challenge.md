@@ -104,7 +104,7 @@ rdfabout.com 17691303
 
 #### URI Treemap
 
-Find out how many triples come from each URL request with `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry - > char_tree.csv`
+Find out how many triples come from each URL request with [vsr](https://github.com/timrdf/vsr/wiki)'s `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry - > char_tree.csv`
 
 ```
 $ cat char_tree.csv | sort -k 2 -n -r
