@@ -8,7 +8,10 @@
 
 * 2014, in progress ([crawl announcement](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html), [challenge site](http://challenge.semanticweb.org/2014/))
 * 2013 - (There was no 2013 crawl, confirmed by [Andreas Harth](http://harth.org/andreas/) on 22 March 2014)
-* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
+* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/))
+    * be careful, file names collide!
+    * also has squid access log ([format](http://wiki.squid-cache.org/Features/LogFormat))
+    * also has 302/303 redirects
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * also has squid access log ([format](http://wiki.squid-cache.org/Features/LogFormat))
     * also has 302/303 redirects
