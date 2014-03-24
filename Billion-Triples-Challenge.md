@@ -104,7 +104,9 @@ rdfabout.com 17691303
 
 #### URI Treemap
 
-`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.data.uri.bte.CharTreeEntry - > char_tree.csv`
+`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry - > char_tree.csv`
+
+`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry + > char_tree.pretty`
 
 ```
 $ cat char_tree.csv | sort -k 2 -n -r
