@@ -88,6 +88,8 @@ kanzaki.com 22843734
 rdfabout.com 17691303
 ```
 
+`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.data.uri.bte.CharTreeEntry - > char_tree.csv`
+
 #### Questions
 
 * How many contexts (i.e. dereferenced URIs)?
