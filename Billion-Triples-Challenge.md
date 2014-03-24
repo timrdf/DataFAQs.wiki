@@ -117,8 +117,6 @@ http://www.hyphen.info/rdf/18.xml 37
 
 #### Questions
 
-* How many contexts (i.e. dereferenced URIs)?
-    * `gunzip -c ../source/*.gz | awk '{print $(NF-1)}' | gzip > c.gz`
 
 ### What is next
 
