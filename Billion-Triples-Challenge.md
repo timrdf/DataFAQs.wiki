@@ -9,17 +9,13 @@
 * 2014, in progress ([crawl announcement](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html), [challenge site](http://challenge.semanticweb.org/2014/))
 * 2013 - (There was no 2013 crawl, confirmed by [Andreas Harth](http://harth.org/andreas/) on 22 March 2014)
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
-    * Crawled 837 domains (top: data.gov.uk with 751,352,061 triples)
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * also has squid access log ([format](http://wiki.squid-cache.org/Features/LogFormat))
     * also has 302/303 redirects
-    * Crawled 790 domains (top: hi5.com with 1,367,024,669 triples)
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * also has 302/303 redirects
-    * Crawled 18,596 domains (top: kaufkauf.net with 1,616,059,815 triples)
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * btc-2009-chunk-000.gz: 202MB => 2.4GB (x 116 chunks = 275GB)
-    * Crawled 129,500 domains (top: dbpedia.org with 251,672,363 triples)
 * 2008, 450 MQ / 160GB (uncompressed)
 * annually to 2003, but not available.
 
@@ -49,6 +45,17 @@ datatyped literals look like `S P O^^D C`:
 ```
 
 #### Contexts
+
+* 2014, in progress
+* 2013 - (There was no 2013 crawl)
+* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
+    * Crawled 837 domains (top: data.gov.uk with 751,352,061 triples)
+* 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
+    * Crawled 790 domains (top: hi5.com with 1,367,024,669 triples)
+* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
+    * Crawled 18,596 domains (top: kaufkauf.net with 1,616,059,815 triples)
+* 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
+    * Crawled 129,500 domains (top: dbpedia.org with 251,672,363 triples)
 
 We can get the context occurrences with `gunzip -c ../source/*.gz | awk '{print $(NF-1)}' | gzip > c.gz` and `gunzip -c manual/c.gz | head`:
 
