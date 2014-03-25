@@ -203,6 +203,21 @@ $ cat source/contexts.csv | java edu.rpi.tw.string.uri.TldManager -3 | head -7
 <http://christiansurfers.net> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/twc/vocab/between-the-edges/PayLevelDomain> .
 
 $ cat source/contexts.csv | java edu.rpi.tw.string.uri.TldManager -3 | tdbloader --loc=manual/contexts.tdb -
+
+$ cat manual/plds.rq 
+prefix bte: <http://purl.org/twc/vocab/between-the-edges/>
+select distinct ?domain ?pld
+where {
+   ?domain bte:pld ?pld
+}
+
+$ tdbquery --loc=manual/contexts.tdb --query=manual/plds.rq 
+---------------------------------------------------------------------
+| domain                            | pld                           |
+=====================================================================
+| <http://www.hyphen.info>          | <http://hyphen.info>          |
+| <http://www.christiansurfers.net> | <http://christiansurfers.net> |
+---------------------------------------------------------------------
 ```
 
 #### Questions
