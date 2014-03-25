@@ -5,7 +5,7 @@
 
 ### What we will cover
 
-This page describes how the BTE vocabulary used.
+This page describes how the BTE vocabulary is used.
 
 ### Let's get to it
 
