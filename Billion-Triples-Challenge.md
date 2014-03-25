@@ -269,7 +269,7 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * 4+ BT 373MB
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
-    * `3,358,556,031 triples loaded in 29,998.14 seconds [Rate: 111,958.81 per second]` (11GB)
+    * `Completed: 3,358,556,031 triples loaded in 29,998.14 seconds [Rate: 111,958.81 per second]` (11GB)
 
 #### Questions
 
