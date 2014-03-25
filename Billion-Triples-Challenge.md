@@ -218,6 +218,42 @@ $ tdbquery --loc=manual/contexts.tdb --query=manual/plds.rq
 | <http://www.hyphen.info>          | <http://hyphen.info>          |
 | <http://www.christiansurfers.net> | <http://christiansurfers.net> |
 ---------------------------------------------------------------------
+
+$ cat source/contexts.csv | java edu.rpi.tw.string.uri.TldManager -=3 | tdbloader --loc=manual/contexts.tdb -
+
+$ cat manual/pld-counts.rq 
+prefix bte: <http://purl.org/twc/vocab/between-the-edges/>
+select ?pld (count(distinct *) as ?count)
+where {
+   ?url bte:root ?domain .
+                 ?domain bte:pld ?pld
+}
+group by ?pld
+
+$ cat source/
+.svn/         contexts.csv  
+
+$ cat source/contexts.csv | sort -u
+ftp://darthmouth.edu/files/blah1.csv
+ftp://darthmouth.edu/files/blah2.csv
+http://www.christiansurfers.net/feed.aspx
+http://www.hyphen.info/rdf/18.xml
+http://www.hyphen.info/rdf/20.xml
+http://www.hyphen.info/rdf/26.xml
+http://www.hyphen.info/rdf/30.xml
+http://www.hyphen.info/rdf/35.xml
+http://www.hyphen.info/rdf/40
+http://www.hyphen.info/rdf/40.xml
+mailto:ivan@w3c.org
+mailto:tim@w3c.org
+
+$ tdbquery --loc=manual/contexts.tdb --query=manual/pld-counts.rq 
+-----------------------------------------
+| pld                           | count |
+=========================================
+| <http://christiansurfers.net> | 1     |
+| <http://hyphen.info>          | 7     |
+-----------------------------------------
 ```
 
 #### Questions
