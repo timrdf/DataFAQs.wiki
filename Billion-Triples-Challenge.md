@@ -172,6 +172,8 @@ bte:pld rdfs:subPropertyOf bte:broader .
 
 Lean on TDB to handle the disk packing beyond memory. [tdbloader](http://jena.apache.org/documentation/tdb/commands.html#tdbloader) accepts N-TRIPLEs on stdin (e.g. `rapper -g -o ntriples manual/contexts.ttl | tdbloader --loc=b -`)
 
+`gunzip -c ../c.gz | sed 's/^<//;s/>$//' | head | java edu.rpi.tw.string.uri.TldManager +3`
+
 #### Questions
 
 
