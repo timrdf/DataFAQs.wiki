@@ -190,8 +190,9 @@ Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Bill
 
 ### CharTree
 
+Introduce for analyzing the [Billion Triple Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge).
 
-The number of triples found in the only RPI contexts in [BTC 2012](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge):
+For example, the following CharTree shows the number of triples found in the only RPI contexts in [BTC 2012](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge):
 
 ```
 http:// _/2241
