@@ -31,7 +31,7 @@ $ cat uris.ttl
 <http://www.hyphen.info/rdf/35.xml> a rdfs:Resource .
 <http://www.hyphen.info/rdf/18.xml> a rdfs:Resource .
 
-$python /path/to/DataFAQs/services/sadi/faqt/naming/between-the-edges.py uris.ttl text/turtle
+$ python /path/to/DataFAQs/services/sadi/faqt/naming/between-the-edges.py uris.ttl text/turtle
 @prefix bte: <http://purl.org/twc/vocab/between-the-edges/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
