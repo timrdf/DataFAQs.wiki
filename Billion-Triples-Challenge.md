@@ -160,7 +160,7 @@ http://www. _/12
 ```
 
 ```
-<http://www.hyphen.info/rdf/40.xml> bte:?? <http://www.hyphen.info> .
+<http://www.hyphen.info/rdf/40.xml> bte:root <http://www.hyphen.info> .
 <http://www.hyphen.info> bte:pld <http://hyphen.info>
 <http://hyphen.info> a bte:PayLevelDomain .
 ```
