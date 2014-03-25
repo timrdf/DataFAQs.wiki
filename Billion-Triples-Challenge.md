@@ -159,6 +159,8 @@ http://www. _/12
  christiansurfers.net/feed.aspx 1
 ```
 
+#### Partition Contexts by PLD and domain
+
 We need to divvy up the URIs by PLD and domains, so that we can run CharTree without blowing memory.
 
 With input `http://www.hyphen.info/rdf/40.xml`, produce the following description in N-TRIPLES (extends the [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) vocab):
@@ -255,6 +257,19 @@ $ tdbquery --loc=manual/contexts.tdb --query=manual/pld-counts.rq
 | <http://hyphen.info>          | 7     |
 -----------------------------------------
 ```
+
+The "three triples per context" triples loaded in:
+
+* 2014, in progress
+* 2013 - (There was no 2013 crawl)
+* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
+    * ?
+* 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
+    * ?
+* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
+    * ?
+* 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
+    * 3,358,556,031 triples loaded in 29,998.14 seconds [Rate: 111,958.81 per second]
 
 #### Questions
 
