@@ -9,7 +9,7 @@ This page describes how the BTE vocabulary is used.
 
 ### Let's get to it
 
-* [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) implements some of the characteristics.
+* [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) implements some of the characteristics. [sample-inputs](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/naming/between-the-edges-materials/sample-inputs)
 
 ```
 $ cat uris.ttl 
