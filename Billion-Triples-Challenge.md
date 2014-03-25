@@ -174,6 +174,37 @@ Lean on TDB to handle the disk packing beyond memory. [tdbloader](http://jena.ap
 
 `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | head | java edu.rpi.tw.string.uri.TldManager +3`
 
+```
+$ cat source/contexts.csv 
+ftp://darthmouth.edu/files/blah1.csv
+ftp://darthmouth.edu/files/blah2.csv
+mailto:ivan@w3c.org
+mailto:tim@w3c.org
+http://www.hyphen.info/rdf/30.xml
+http://www.hyphen.info/rdf/26.xml
+http://www.hyphen.info/rdf/20.xml
+http://www.hyphen.info/rdf/20.xml
+http://www.hyphen.info/rdf/40.xml
+http://www.hyphen.info/rdf/40.xml
+http://www.hyphen.info/rdf/40.xml
+http://www.hyphen.info/rdf/40
+http://www.hyphen.info/rdf/40
+http://www.christiansurfers.net/feed.aspx
+http://www.hyphen.info/rdf/35.xml
+http://www.hyphen.info/rdf/18.xml
+
+$ cat source/contexts.csv | java edu.rpi.tw.string.uri.TldManager -3 | head -7
+<http://www.hyphen.info/rdf/30.xml> <http://purl.org/twc/vocab/between-the-edges/root> <http://www.hyphen.info> .
+<http://www.hyphen.info> <http://purl.org/twc/vocab/between-the-edges/pld> <http://hyphen.info> .
+<http://hyphen.info> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/twc/vocab/between-the-edges/PayLevelDomain> .
+
+<http://www.christiansurfers.net/feed.aspx> <http://purl.org/twc/vocab/between-the-edges/root> <http://www.christiansurfers.net> .
+<http://www.christiansurfers.net> <http://purl.org/twc/vocab/between-the-edges/pld> <http://christiansurfers.net> .
+<http://christiansurfers.net> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/twc/vocab/between-the-edges/PayLevelDomain> .
+
+$ cat source/contexts.csv | java edu.rpi.tw.string.uri.TldManager -3 | tdbloader --loc=manual/contexts.tdb -
+```
+
 #### Questions
 
 
