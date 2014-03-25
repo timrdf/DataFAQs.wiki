@@ -159,6 +159,9 @@ http://www. _/12
  christiansurfers.net/feed.aspx 1
 ```
 
+We need to divvy up the URIs by PLD and domains, so that we can run CharTree without blowing memory.
+
+With input `http://www.hyphen.info/rdf/40.xml`, produce the following description in N-TRIPLES:
 ```
 <http://www.hyphen.info/rdf/40.xml> bte:root <http://www.hyphen.info> .
 <http://www.hyphen.info> bte:pld <http://hyphen.info>
@@ -166,6 +169,8 @@ http://www. _/12
 ```
 
 bte:pld rdfs:subPropertyOf bte:broader .
+
+`rapper -g -o ntriples manual/contexts.ttl | tdbloader --loc=b -`
 
 #### Questions
 
