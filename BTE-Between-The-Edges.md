@@ -5,6 +5,8 @@
 
 ### What we will cover
 
+This page describes how the BTE vocabulary used.
+
 ### Let's get to it
 
 * [between-the-edges.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py) implements some of the characteristics.
