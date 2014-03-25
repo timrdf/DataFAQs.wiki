@@ -155,3 +155,35 @@ $ python /path/to/DataFAQs/services/sadi/faqt/naming/between-the-edges.py uris.t
     bte:depth 1 ;
     bte:step "rdf" .
 ```
+
+#### bte:root
+
+```
+<http://www.hyphen.info/rdf/40.xml> bte:root <http://www.hyphen.info> .
+<http://www.hyphen.info> bte:pld <http://hyphen.info>
+<http://hyphen.info> a bte:PayLevelDomain .
+```
+
+Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge)
+
+#### bte:pld
+
+subproperty of bte:braoder
+
+```
+<http://www.hyphen.info/rdf/40.xml> bte:root <http://www.hyphen.info> .
+<http://www.hyphen.info> bte:pld <http://hyphen.info>
+<http://hyphen.info> a bte:PayLevelDomain .
+```
+
+Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge)
+
+#### bte:PayLevelDomain
+
+```
+<http://www.hyphen.info/rdf/40.xml> bte:root <http://www.hyphen.info> .
+<http://www.hyphen.info> bte:pld <http://hyphen.info>
+<http://hyphen.info> a bte:PayLevelDomain .
+```
+
+Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge)
