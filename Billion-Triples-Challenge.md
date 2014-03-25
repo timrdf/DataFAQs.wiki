@@ -159,6 +159,14 @@ http://www. _/12
  christiansurfers.net/feed.aspx 1
 ```
 
+```
+<http://www.hyphen.info/rdf/40.xml> bte:?? <http://www.hyphen.info> .
+<http://www.hyphen.info> bte:pld <http://hyphen.info>
+<http://hyphen.info> a bte:PayLevelDomain .
+```
+
+bte:pld rdfs:subPropertyOf bte:broader .
+
 #### Questions
 
 
