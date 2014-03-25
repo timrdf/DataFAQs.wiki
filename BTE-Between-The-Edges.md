@@ -187,3 +187,25 @@ Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Bill
 ```
 
 Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge)
+
+### CharTree
+
+
+The number of triples found in the only RPI contexts in [BTC 2012](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge):
+
+```
+http:// _/2241
+ www.cs.rpi.edu/~ _/1952
+  ta _/100
+   yloj/DOCS/foaf.rdf 42
+   oj2/sw/foaf.rdf 58
+  hendler/foaf.rdf 1167
+  dingl/foaf.rdf 342
+  weavej3/ _/333
+   foaf.rdf 106
+   papers.rdf 227
+  ankesh/foaf.rdf 10
+ tw.rpi.edu/ _/289
+  weblog/feed/rdf/ 120
+  instances/EricRozell.rdf 169
+```
