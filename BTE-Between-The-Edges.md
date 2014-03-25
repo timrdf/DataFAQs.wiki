@@ -1,3 +1,148 @@
 * For an intro, see [Characterizing a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs) at VSR wiki.
 * https://github.com/timrdf/DataFAQs/wiki/Use-Case:-DOIs-among-LOD is using some of this vocab.
 * https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/naming/between-the-edges.py implements some of the characteristics.
+
+```
+$ cat uris.ttl 
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+<ftp://darthmouth.edu/files/blah1.csv> a rdfs:Resource .
+<ftp://darthmouth.edu/files/blah2.csv> a rdfs:Resource .
+<mailto:ivan@w3c.org> a rdfs:Resource .
+<mailto:tim@w3c.org> a rdfs:Resource .
+<http://www.hyphen.info/rdf/30.xml> a rdfs:Resource .
+<http://www.hyphen.info/rdf/26.xml> a rdfs:Resource .
+<http://www.hyphen.info/rdf/20.xml> a rdfs:Resource .
+<http://www.hyphen.info/rdf/20.xml> a rdfs:Resource .
+<http://www.hyphen.info/rdf/40.xml> a rdfs:Resource .
+<http://www.hyphen.info/rdf/40.xml> a rdfs:Resource .
+<http://www.hyphen.info/rdf/40.xml> a rdfs:Resource .
+<http://www.hyphen.info/rdf/40> a rdfs:Resource .
+<http://www.hyphen.info/rdf/40> a rdfs:Resource .
+<http://www.christiansurfers.net/feed.aspx> a rdfs:Resource .
+<http://www.hyphen.info/rdf/35.xml> a rdfs:Resource .
+<http://www.hyphen.info/rdf/18.xml> a rdfs:Resource .
+
+$python /path/to/DataFAQs/services/sadi/faqt/naming/between-the-edges.py uris.ttl text/turtle
+@prefix bte: <http://purl.org/twc/vocab/between-the-edges/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<ftp://darthmouth.edu/files/blah1.csv> a bte:RDFNode ;
+    bte:length 36 ;
+    bte:netloc "darthmouth.edu" ;
+    bte:path "/files/blah1.csv" ;
+    bte:scheme "ftp" .
+
+<ftp://darthmouth.edu/files/blah2.csv> a bte:RDFNode ;
+    bte:length 36 ;
+    bte:netloc "darthmouth.edu" ;
+    bte:path "/files/blah2.csv" ;
+    bte:scheme "ftp" .
+
+<http://www.christiansurfers.net/feed.aspx> a bte:Node,
+        bte:RDFNode ;
+    bte:broader <http://www.christiansurfers.net> ;
+    bte:depth 1 ;
+    bte:extension ".aspx" ;
+    bte:length 41 ;
+    bte:netloc "www.christiansurfers.net" ;
+    bte:path "/feed.aspx" ;
+    bte:scheme "http" ;
+    bte:step "feed.aspx" .
+
+<http://www.hyphen.info/rdf/18.xml> a bte:Node,
+        bte:RDFNode ;
+    bte:broader <http://www.hyphen.info/rdf> ;
+    bte:depth 2 ;
+    bte:extension ".xml" ;
+    bte:length 33 ;
+    bte:netloc "www.hyphen.info" ;
+    bte:path "/rdf/18.xml" ;
+    bte:scheme "http" ;
+    bte:step "18.xml" .
+
+<http://www.hyphen.info/rdf/20.xml> a bte:Node,
+        bte:RDFNode ;
+    bte:broader <http://www.hyphen.info/rdf> ;
+    bte:depth 2 ;
+    bte:extension ".xml" ;
+    bte:length 33 ;
+    bte:netloc "www.hyphen.info" ;
+    bte:path "/rdf/20.xml" ;
+    bte:scheme "http" ;
+    bte:step "20.xml" .
+
+<http://www.hyphen.info/rdf/26.xml> a bte:Node,
+        bte:RDFNode ;
+    bte:broader <http://www.hyphen.info/rdf> ;
+    bte:depth 2 ;
+    bte:extension ".xml" ;
+    bte:length 33 ;
+    bte:netloc "www.hyphen.info" ;
+    bte:path "/rdf/26.xml" ;
+    bte:scheme "http" ;
+    bte:step "26.xml" .
+
+<http://www.hyphen.info/rdf/30.xml> a bte:Node,
+        bte:RDFNode ;
+    bte:broader <http://www.hyphen.info/rdf> ;
+    bte:depth 2 ;
+    bte:extension ".xml" ;
+    bte:length 33 ;
+    bte:netloc "www.hyphen.info" ;
+    bte:path "/rdf/30.xml" ;
+    bte:scheme "http" ;
+    bte:step "30.xml" .
+
+<http://www.hyphen.info/rdf/35.xml> a bte:Node,
+        bte:RDFNode ;
+    bte:broader <http://www.hyphen.info/rdf> ;
+    bte:depth 2 ;
+    bte:extension ".xml" ;
+    bte:length 33 ;
+    bte:netloc "www.hyphen.info" ;
+    bte:path "/rdf/35.xml" ;
+    bte:scheme "http" ;
+    bte:step "35.xml" .
+
+<http://www.hyphen.info/rdf/40> a bte:Node,
+        bte:RDFNode ;
+    bte:broader <http://www.hyphen.info/rdf> ;
+    bte:depth 2 ;
+    bte:length 29 ;
+    bte:netloc "www.hyphen.info" ;
+    bte:path "/rdf/40" ;
+    bte:scheme "http" ;
+    bte:step "40" .
+
+<http://www.hyphen.info/rdf/40.xml> a bte:Node,
+        bte:RDFNode ;
+    bte:broader <http://www.hyphen.info/rdf> ;
+    bte:depth 2 ;
+    bte:extension ".xml" ;
+    bte:length 33 ;
+    bte:netloc "www.hyphen.info" ;
+    bte:path "/rdf/40.xml" ;
+    bte:scheme "http" ;
+    bte:step "40.xml" .
+
+<mailto:ivan@w3c.org> a bte:RDFNode ;
+    bte:length 19 ;
+    bte:path "ivan@w3c.org" ;
+    bte:scheme "mailto" .
+
+<mailto:tim@w3c.org> a bte:RDFNode ;
+    bte:length 18 ;
+    bte:path "tim@w3c.org" ;
+    bte:scheme "mailto" .
+
+<http://www.christiansurfers.net> a bte:Node ;
+    bte:depth 0 .
+
+<http://www.hyphen.info> a bte:Node ;
+    bte:depth 0 .
+
+<http://www.hyphen.info/rdf> a bte:Node ;
+    bte:broader <http://www.hyphen.info> ;
+    bte:depth 1 ;
+    bte:step "rdf" .
+```
