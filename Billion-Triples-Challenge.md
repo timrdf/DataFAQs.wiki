@@ -258,7 +258,7 @@ $ tdbquery --loc=manual/contexts.tdb --query=manual/pld-counts.rq
 -----------------------------------------
 ```
 
-The "three triples per context" triples loaded in:
+The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` loaded in:
 
 * 2014, in progress
 * 2013 - (There was no 2013 crawl)
