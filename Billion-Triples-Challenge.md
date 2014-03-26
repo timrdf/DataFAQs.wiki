@@ -110,7 +110,7 @@ rdfabout.com 17691303
 
 #### URI Treemap
 
-Find out how many triples come from each URL request with [vsr](https://github.com/timrdf/vsr/wiki)'s `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry - > char_tree.csv`
+Find out how many triples come from each URL request with [vsr](https://github.com/timrdf/vsr/wiki)'s `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java $BTE_PACKAGE.CharTreeEntry - > char_tree.csv`
 
 ```
 $ cat char_tree.csv | sort -k 2 -n -r
@@ -123,7 +123,7 @@ http://www.hyphen.info/rdf/35.xml 38
 http://www.hyphen.info/rdf/18.xml 37
 ```
 
-Break out into a tree with `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java edu.rpi.tw.string.chartree.CharTreeEntry + > char_tree.pretty`
+Break out into a tree with `gunzip -c ../c.gz | sed 's/^<//;s/>$//' | java $BTE_PACKAGE.CharTreeEntry + > char_tree.pretty`
 
 ```
 $ cat source/contexts.csv 
@@ -144,7 +144,7 @@ http://www.christiansurfers.net/feed.aspx
 http://www.hyphen.info/rdf/35.xml
 http://www.hyphen.info/rdf/18.xml
 
-$ cat source/contexts.csv | java mil.afrl.rrs.ifsb.bte.CharTreeEntry +
+$ cat source/contexts.csv | java $BTE_PACKAGE.CharTreeEntry +
 ftp://darthmouth.edu/files/blah _/2
  1.csv 1
  2.csv 1
