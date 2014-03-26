@@ -433,6 +433,10 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
 
 (number of URIs queries ran out of memory)
 
+```
+tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-domain.rq | awk '{if(NR>1){print}}' | java $BTE_PACKAGE.CharTreeEntry +
+```
+
 #### Questions
 
 * What does the CharTree look like for properties (`$2`), classes  (`$2=rdf:type $3`), or instances (`$1 || uri($3) && !$2=rdf:type`)?
