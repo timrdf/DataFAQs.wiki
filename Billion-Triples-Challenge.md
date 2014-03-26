@@ -279,7 +279,7 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
     * 443,530 domains from 18,575 Pay Level Domains.
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * `Completed: 3,358,556,031 triples loaded in 29,998.14 seconds [Rate: 111,958.81 per second]` (11GB)
-    * ? domains from 129,400 Pay Level Domains.
+    * 685,057 domains from 129,400 Pay Level Domains.
 
 #### Questions
 
