@@ -283,7 +283,7 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
 
 ##### PLD, Domain, Context breakdown
 
-2012 PLDs and number of domains:
+2012 PLDs and number of domains (pld-sizes.rq):
 
 ```
 | <http://soton.ac.uk>                    | 7       |
@@ -294,7 +294,7 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
 | <http://livejournal.com>                | 106675  |
 ```
 
-2011 PLDs and number of domains:
+2011 PLDs and number of domains (pld-sizes.rq):
 
 ```
 | <http://data.gov.uk>                                | 7       |
@@ -307,7 +307,7 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
 | <http://livejournal.com>                            | 232764  |
 ```
 
-2010 PLDs and number of domains:
+2010 PLDs and number of domains (pld-sizes.rq):
 
 ```
 | <http://sub.jp>                                             | 49      |
@@ -374,7 +374,7 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
 | <http://vox.com>                                            | 176828  |
 ```
 
-2009 PLDs and number of domains:
+2009 PLDs and number of domains (pld-sizes.rq):
 
 ```
 | <http://shinobi.jp>                                                   | 310     |
