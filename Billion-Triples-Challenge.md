@@ -54,6 +54,8 @@ datatyped literals look like `S P O^^D C`:
 
 #### Contexts
 
+The fourth element of N-QUADs is the *context*, which is the URI from which the `S P O` came when it was dereferenced. Here's a summary, then we describe how we got it.
+
 * 2014, in progress
 * 2013 - (There was no 2013 crawl)
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
