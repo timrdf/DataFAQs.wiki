@@ -59,13 +59,13 @@ The fourth element of N-QUADs is the *context*, which is the URI from which the 
 * 2014, in progress
 * 2013 - (There was no 2013 crawl)
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
-    * Crawled 837 domains (TODO: PLDs?) (top: data.gov.uk with 751,352,061 triples)
+    * Crawled 837 PLDs (top: data.gov.uk with 751,352,061 triples)
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
-    * Crawled 790 domains (TODO: PLDs?) (top: hi5.com with 1,367,024,669 triples)
+    * Crawled 790 PLDs (top: hi5.com with 1,367,024,669 triples)
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
-    * Crawled 18,596 domains (TODO: PLDs?) (top: kaufkauf.net with 1,616,059,815 triples)
+    * Crawled 18,596 PLDs (top: kaufkauf.net with 1,616,059,815 triples)
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
-    * Crawled 129,500 domains (TODO: PLDs?) (top: dbpedia.org with 251,672,363 triples)
+    * Crawled 129,500 PLDs (top: dbpedia.org with 251,672,363 triples)
 
 We can get the context occurrences by stripping away the SPO with `gunzip -c ../source/*.gz | awk '{print $(NF-1)}' | gzip > c.gz`:
 
