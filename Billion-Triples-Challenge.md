@@ -273,7 +273,7 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
 
 #### Questions
 
-* What does the CharTree look like for property (`$2`) classes  (`$2=rdf:type $3`) or instances (`$1 || uri($3) && !$2=rdf:type`)?
+* What does the CharTree look like for properties (`$2`), classes  (`$2=rdf:type $3`), or instances (`$1 || uri($3) && !$2=rdf:type`)?
 
 ### What is next
 
