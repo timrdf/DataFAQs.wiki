@@ -281,6 +281,154 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
     * `Completed: 3,358,556,031 triples loaded in 29,998.14 seconds [Rate: 111,958.81 per second]` (11GB)
     * 685,057 domains from 129,400 Pay Level Domains.
 
+##### PLD, Domain, Context breakdown
+
+2012 PLDs and number of domains:
+
+```
+| <http://soton.ac.uk>                    | 7       |
+| <http://daisycha.in>                    | 13      |
+| <http://sourceforge.net>                | 18      |
+| <http://weblog.com.pt>                  | 75      |
+| <http://status.net>                     | 262     |
+| <http://livejournal.com>                | 106675  |
+```
+
+2011 PLDs and number of domains:
+
+```
+| <http://data.gov.uk>                                | 7       |
+| <http://blogiem.lv>                                 | 11      |
+| <http://cz.cc>                                      | 20      |
+| <http://daisycha.in>                                | 26      |
+| <http://sapo.cv>                                    | 36      |
+| <http://status.net>                                 | 800     |
+| <http://sapo.pt>                                    | 5486    |
+| <http://livejournal.com>                            | 232764  |
+```
+
+2010 PLDs and number of domains:
+
+```
+| <http://sub.jp>                                             | 49      |
+| <http://covblogs.com>                                       | 54      |
+| <http://libdems.org.uk>                                     | 54      |
+| <http://php.net>                                            | 56      |
+| <http://sfr.fr>                                             | 58      |
+| <http://indymedia.org>                                      | 61      |
+| <http://kataweb.it>                                         | 62      |
+| <http://craigslist.org>                                     | 63      |
+| <http://chattablogs.com>                                    | 65      |
+| <http://a-thera.jp>                                         | 69      |
+| <http://so-net.ne.jp>                                       | 76      |
+| <http://weblogs.jp>                                         | 76      |
+| <http://over-blog.net>                                      | 80      |
+| <http://main.jp>                                            | 84      |
+| <http://virginradioblog.fr>                                 | 84      |
+| <http://269g.net>                                           | 86      |
+| <http://sakura.ne.jp>                                       | 86      |
+| <http://antville.org>                                       | 88      |
+| <http://blogalia.com>                                       | 88      |
+| <http://psychologies.com>                                   | 91      |
+| <http://sourceforge.net>                                    | 91      |
+| <http://typepad.jp>                                         | 91      |
+| <http://dreamlog.jp>                                        | 98      |
+| <http://mu.nu>                                              | 100     |
+| <http://weblogs.us>                                         | 111     |
+| <http://typepad.fr>                                         | 131     |
+| <http://xrea.com>                                           | 131     |
+| <http://sblo.jp>                                            | 146     |
+| <http://jugem.jp>                                           | 149     |
+| <http://blogbus.com>                                        | 172     |
+| <http://mo-blog.jp>                                         | 204     |
+| <http://no-blog.jp>                                         | 208     |
+| <http://googlecode.com>                                     | 221     |
+| <http://moe-nifty.com>                                      | 257     |
+| <http://webry.info>                                         | 288     |
+| <http://txt-nifty.com>                                      | 299     |
+| <http://noblog.net>                                         | 328     |
+| <http://de-blog.jp>                                         | 367     |
+| <http://blogger.de>                                         | 377     |
+| <http://web-log.nl>                                         | 443     |
+| <http://twoday.net>                                         | 454     |
+| <http://tea-nifty.com>                                      | 542     |
+| <http://way-nifty.com>                                      | 554     |
+| <http://weblog.com.pt>                                      | 680     |
+| <http://blogzine.jp>                                        | 842     |
+| <http://blogiem.lv>                                         | 855     |
+| <http://air-nifty.com>                                      | 876     |
+| <http://livedoor.biz>                                       | 1029    |
+| <http://blogs.com>                                          | 1149    |
+| <http://over-blog.com>                                      | 1159    |
+| <http://ocn.ne.jp>                                          | 1472    |
+| <http://nikki-k.jp>                                         | 1533    |
+| <http://deai.com>                                           | 2067    |
+| <http://drecom.jp>                                          | 2522    |
+| <http://joueb.com>                                          | 3281    |
+| <http://cocolog-nifty.com>                                  | 3480    |
+| <http://seesaa.net>                                         | 4402    |
+| <http://typepad.com>                                        | 6053    |
+| <http://sapo.pt>                                            | 6822    |
+| <http://deadjournal.com>                                    | 75696   |
+| <http://livejournal.com>                                    | 122343  |
+| <http://vox.com>                                            | 176828  |
+```
+
+2009 PLDs and number of domains:
+
+```
+| <http://shinobi.jp>                                                   | 310     |
+| <http://txt-nifty.com>                                                | 325     |
+| <http://naturum.ne.jp>                                                | 354     |
+| <http://drecom.jp>                                                    | 369     |
+| <http://craigslist.org>                                               | 391     |
+| <http://269g.net>                                                     | 392     |
+| <http://photobucket.com>                                              | 394     |
+| <http://blogger.de>                                                   | 395     |
+| <http://free.fr>                                                      | 444     |
+| <http://blogspirit.com>                                               | 458     |
+| <http://virginradioblog.fr>                                           | 461     |
+| <http://weblog.com.pt>                                                | 486     |
+| <http://blogbus.com>                                                  | 489     |
+| <http://zenfolio.com>                                                 | 494     |
+| <http://multiply.com>                                                 | 518     |
+| <http://sblo.jp>                                                      | 530     |
+| <http://blogzine.jp>                                                  | 575     |
+| <http://tea-nifty.com>                                                | 582     |
+| <http://way-nifty.com>                                                | 588     |
+| <http://ti-da.net>                                                    | 678     |
+| <http://hautetfort.com>                                               | 681     |
+| <http://imiaru.net>                                                   | 827     |
+| <http://jaiku.com>                                                    | 841     |
+| <http://tumblr.com>                                                   | 846     |
+| <http://blogiem.lv>                                                   | 852     |
+| <http://ocn.ne.jp>                                                    | 958     |
+| <http://air-nifty.com>                                                | 984     |
+| <http://blogstream.com>                                               | 986     |
+| <http://livedoor.biz>                                                 | 1008    |
+| <http://nikki-k.jp>                                                   | 1248    |
+| <http://mindsay.com>                                                  | 1331    |
+| <http://carate.org>                                                   | 1606    |
+| <http://blogonline.ru>                                                | 1780    |
+| <http://blogs.com>                                                    | 1961    |
+| <http://twoday.net>                                                   | 2339    |
+| <http://over-blog.com>                                                | 2423    |
+| <http://webry.info>                                                   | 2529    |
+| <http://wordpress.com>                                                | 2534    |
+| <http://joueb.com>                                                    | 3300    |
+| <http://cocolog-nifty.com>                                            | 4227    |
+| <http://dotnode.com>                                                  | 4800    |
+| <http://web-log.nl>                                                   | 5264    |
+| <http://seesaa.net>                                                   | 5924    |
+| <http://sapo.pt>                                                      | 7624    |
+| <http://typepad.com>                                                  | 10358   |
+| <http://live.com>                                                     | 13708   |
+| <http://deadjournal.com>                                              | 26195   |
+| <http://ya.ru>                                                        | 44815   |
+| <http://vox.com>                                                      | 118682  |
+| <http://livejournal.com>                                              | 249020  |
+```
+
 #### Questions
 
 * What does the CharTree look like for properties (`$2`), classes  (`$2=rdf:type $3`), or instances (`$1 || uri($3) && !$2=rdf:type`)?
