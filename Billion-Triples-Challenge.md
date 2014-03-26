@@ -8,6 +8,8 @@ This page describes my first foray into the Billion Triples Challenge crawls. It
 
 #### Data (i.e. '[givens](http://books.google.com/books/about/Raw_Data_Is_an_Oxymoron.html?id=oARaHF4D6h0C)')
 
+Four crawls are available, a fifth is being done as we speak (Mar 2014).
+
 * 2014, in progress ([crawl announcement](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html), [challenge site](http://challenge.semanticweb.org/2014/))
 * 2013 - (There was no 2013 crawl, confirmed by [Andreas Harth](http://harth.org/andreas/) on 22 March 2014)
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/))
