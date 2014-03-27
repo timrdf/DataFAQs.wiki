@@ -437,6 +437,10 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
 tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-domain.rq | awk '{if(NR>1){print}}' | java $BTE_PACKAGE.CharTreeEntry +
 ```
 
+#### Vocabulary
+
+`find ../source -name "btc-*-chunk*.gz" | xargs -n 1 p-and-c.sh -u | gzip > v.gz; gunzip -c v.gz | sort -u | gzip > v-u.gz; mv v-u.gz v.gz` will get a list of properties and classes appearing in the crawl.
+
 #### Questions
 
 * What does the CharTree look like for properties (`$2`), classes  (`$2=rdf:type $3`), or instances (`$1 || uri($3) && !$2=rdf:type`)?
