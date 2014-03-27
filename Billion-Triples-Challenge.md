@@ -439,7 +439,23 @@ tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-doma
 
 #### Vocabulary
 
-`find ../source -name "btc-*-chunk*.gz" | xargs -n 1 p-and-c.sh -u | gzip > v.gz; gunzip -c v.gz | sort -u | gzip > v-u.gz; mv v-u.gz v.gz` will get a list of properties and classes appearing in the crawl.
+* 2014, in progress
+* 2013 - (There was no 2013 crawl)
+* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
+    *  TODO properties and classes.
+* 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
+    *  TODO properties and classes.
+* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
+    * TODO properties and classes.
+* 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
+    * 417,643 properties and classes.
+
+The following will get a list of properties and classes appearing in the crawl.
+```
+$ find ../source -name "btc-*-chunk*.gz" | xargs -n 1 p-and-c.sh -u | gzip > v.gz
+$ gunzip -c v.gz | sort -u | gzip > v-u.gz; 
+$ mv v-u.gz v.gz
+```
 
 #### Questions
 
