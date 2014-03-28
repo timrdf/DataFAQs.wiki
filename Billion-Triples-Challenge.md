@@ -10,22 +10,22 @@ This page describes my first foray into the Billion Triples Challenge crawls. It
 
 Four crawls are available, a fifth is being done as we speak (Mar 2014).
 
-* 2014, in progress ([crawl announcement](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html), [challenge site](http://challenge.semanticweb.org/2014/))
-* 2013 - (There was no 2013 crawl, confirmed by [Andreas Harth](http://harth.org/andreas/) on 22 March 2014)
-* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/))
-    * be careful, **file names collide!**
-    * also has squid access log
+* annually to 2003, but not available.
+* 2008, 450 MQ / 160GB (uncompressed)
+    * Not readily available; as reported in Andreas' thesis.
+* 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
+    * btc-2009-chunk-000.gz: 202MB => 2.4GB (x 116 chunks = 275GB)
+* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * also has 302/303 redirects
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * also has squid access log ([format](http://wiki.squid-cache.org/Features/LogFormat))
     * also has 302/303 redirects
-* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
+* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/))
+    * be careful, **file names collide!**
+    * also has squid access log
     * also has 302/303 redirects
-* 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
-    * btc-2009-chunk-000.gz: 202MB => 2.4GB (x 116 chunks = 275GB)
-* 2008, 450 MQ / 160GB (uncompressed)
-    * Not readily available; as reported in Andreas' thesis.
-* annually to 2003, but not available.
+* 2013 - (There was no 2013 crawl, confirmed by [Andreas Harth](http://harth.org/andreas/) on 22 March 2014)
+* 2014, in progress ([crawl announcement](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html), [challenge site](http://challenge.semanticweb.org/2014/))
 
 ##### N-Quads format
 
@@ -56,24 +56,24 @@ datatyped literals look like `S P O^^D C`:
 
 The fourth element of N-QUADs is the *context*, which is the URI from which the `S P O` came when it was dereferenced. Here's a summary, then we describe how we got it.
 
-* 2014, in progress
-* 2013 - (There was no 2013 crawl)
-* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
-    * 431 MB gz context occurrences (i.e. duplicates)
-    * Crawled **1,436,545,545** quad statements from TODO contexts within **108,010** domains within **837** PLDs
-    * Top PLD: data.gov.uk with 751,352,061 triples
-* 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
-    * 648 MB gz context occurrences (i.e. duplicates)
-    * Crawled **2,168,395,469** quad statements from TODO contexts within **240,053** domains within **790** PLDs
-    * Top PLD: hi5.com with 1,367,024,669 triples
-* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
-    * 820 MB gz context occurrences (i.e. duplicates)
-    * Crawled **3,171,793,030** quad statements from TODO contexts within **443,530** domains within **18,596** PLDs
-    * Top PLD: kaufkauf.net with 1,616,059,815 triples
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * 3.2 GB gz context occurrences (i.e. duplicates)
     * Crawled **1,151,383,272** quad statements from TODO contexts within **685,630** domains within **129,500** PLDs 
     * Top PLD: dbpedia.org with 251,672,363 triples
+* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
+    * 820 MB gz context occurrences (i.e. duplicates)
+    * Crawled **3,171,793,030** quad statements from TODO contexts within **443,530** domains within **18,596** PLDs
+    * Top PLD: kaufkauf.net with 1,616,059,815 triples
+* 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
+    * 648 MB gz context occurrences (i.e. duplicates)
+    * Crawled **2,168,395,469** quad statements from TODO contexts within **240,053** domains within **790** PLDs
+    * Top PLD: hi5.com with 1,367,024,669 triples
+* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
+    * 431 MB gz context occurrences (i.e. duplicates)
+    * Crawled **1,436,545,545** quad statements from TODO contexts within **108,010** domains within **837** PLDs
+    * Top PLD: data.gov.uk with 751,352,061 triples
+* 2013 - (There was no 2013 crawl)
+* 2014, in progress
 
 We can get the context occurrences by stripping away the SPO with `gunzip -c ../source/*.gz | awk '{print $(NF-1)}' | gzip > c.gz`:
 
