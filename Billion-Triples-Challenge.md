@@ -59,7 +59,7 @@ The fourth element of N-QUADs is the *context*, which is the URI from which the 
 * 2014, in progress
 * 2013 - (There was no 2013 crawl)
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
-    * Crawled 1,436,545,545 contexts within TODO domains within 837 PLDs (top: data.gov.uk with 751,352,061 triples)
+    * Crawled 1,436,545,545 contexts within 108,010 domains within 837 PLDs (top: data.gov.uk with 751,352,061 triples)
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * Crawled 2,168,395,469 contexts within TODO domains within 790 PLDs (top: hi5.com with 1,367,024,669 triples)
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
