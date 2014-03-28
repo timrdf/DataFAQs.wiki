@@ -64,11 +64,11 @@ The fourth element of N-QUADs is the *context*, which is the URI from which the 
     * Top PLD: data.gov.uk with 751,352,061 triples
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * 648 MB gz context occurrences (i.e. duplicates)
-    * Crawled 2,168,395,469 quad statements from TODO contexts within TODO domains within 790 PLDs
+    * Crawled 2,168,395,469 quad statements from TODO contexts within 240,053 domains within 790 PLDs
     * Top PLD: hi5.com with 1,367,024,669 triples
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * 820 MB gz context occurrences (i.e. duplicates)
-    * Crawled 3,171,793,030 quad statements from TODO contexts within TODO domains within 18,596 PLDs
+    * Crawled 3,171,793,030 quad statements from TODO contexts within 443,530 domains within 18,596 PLDs
     * Top PLD: kaufkauf.net with 1,616,059,815 triples
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * 3.2 GB gz context occurrences (i.e. duplicates)
