@@ -452,7 +452,7 @@ tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-doma
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * TODO properties and classes.
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
-    * 417,643 properties and classes.
+    * 417,643 properties and classes (2.5M gz).
 
 The following will get a list of properties and classes appearing in the crawl.
 ```
