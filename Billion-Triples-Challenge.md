@@ -456,7 +456,7 @@ tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-doma
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     *  TODO properties and classes.
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
-    * **TODO** term occurrences of **TODO** terms from **TODO** domains within **TODO** Pay Level Domains.
+    * **1,687,203,330** term occurrences of **TODO** terms from **TODO** domains within **TODO** Pay Level Domains.
 * 2013 - (There was no 2013 crawl)
 * 2014, in progress
 
