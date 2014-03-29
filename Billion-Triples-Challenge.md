@@ -1,6 +1,6 @@
 ### What is first
 
-*  [NxParser](https://www.w3.org/2001/sw/wiki/NxParser) is a nice tool that's easy to use and is pretty fast.
+*  [NxParser](https://www.w3.org/2001/sw/wiki/NxParser) is a nice tool that's easy to use and is faster than using awk to extract portions of N-QUADS files.
 
 ### What we will cover
 
