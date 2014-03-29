@@ -454,7 +454,7 @@ tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-doma
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * **TODO** term occurrences of **TODO** terms from **TODO** domains within **TODO** Pay Level Domains.
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
-    * **2,607,749,504** term occurrences of **264,693** terms from **449** domains within **339** Pay Level Domains.
+    * **2,607,749,504** term occurrences of **264,693** terms from **449** domains within **369** Pay Level Domains.
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
     * **1,687,203,330** term occurrences of **363,330** terms from **363** domains within **282** Pay Level Domains.
 * 2013 - (There was no 2013 crawl)
