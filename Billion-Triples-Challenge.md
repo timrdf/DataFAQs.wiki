@@ -182,7 +182,7 @@ We need to divvy up the URIs by PLD and domains, so that we can run CharTree wit
 With input `http://www.hyphen.info/rdf/40.xml`, produce the following description in N-TRIPLES (extends the [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) vocab):
 ```
 <http://www.hyphen.info/rdf/40.xml> bte:root <http://www.hyphen.info> .
-<http://www.hyphen.info>            bte:pld <http://hyphen.info>
+<http://www.hyphen.info>            bte:pld  <http://hyphen.info>
 <http://hyphen.info>              a bte:PayLevelDomain .
 ```
 
