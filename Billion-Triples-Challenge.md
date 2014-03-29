@@ -448,7 +448,7 @@ tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-doma
 #### Vocabulary
 
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
-    * 417,643 properties and classes (2.5M gz).
+    * **1,294,664,049** term occurrences of **395,448** terms from **TODO** domains within **TODO** Pay Level Domains.
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * TODO properties and classes.
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
