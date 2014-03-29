@@ -1,5 +1,7 @@
 ### What is first
 
+*  [NxParser](https://www.w3.org/2001/sw/wiki/NxParser) is a nice tool that's easy to use and is pretty fast.
+
 ### What we will cover
 
 This page describes my first foray into the Billion Triples Challenge crawls. It's some preliminaries to compare Prizms' results to the rest of Linked Data that was created using other methods.
