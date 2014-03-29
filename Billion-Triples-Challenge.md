@@ -458,11 +458,17 @@ tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-doma
 * 2013 - (There was no 2013 crawl)
 * 2014, in progress
 
-The following will get a list of properties and classes appearing in the crawl.
+The following will get a list of properties and classes appearing in the crawl. 
 ```
 $ find ../source -name "btc-*-chunk*.gz" | xargs -n 1 p-and-c.sh -u | gzip > v.gz
 $ gunzip -c v.gz | sort -u | gzip > v-u.gz; 
 $ mv v-u.gz v.gz
+```
+
+But, it's a bit slow so we'll use our extension of NxParser to extract the vocabulary terms (properties and classes):
+
+```
+gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - v | gzip > v.gz
 ```
 
 #### Questions
