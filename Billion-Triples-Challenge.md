@@ -465,7 +465,7 @@ $ gunzip -c v.gz | sort -u | gzip > v-u.gz;
 $ mv v-u.gz v.gz
 ```
 
-But, it's a bit slow so we'll use our extension of NxParser to extract the vocabulary terms (properties and classes):
+But, it's a bit slow so we'll use our extension of [NxParser](https://www.w3.org/2001/sw/wiki/NxParser) to extract the vocabulary terms (properties and classes):
 
 ```
 gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - v | gzip > v.gz
