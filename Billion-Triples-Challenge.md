@@ -454,10 +454,13 @@ tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-doma
     * `Completed: 3,882,742,407 triples loaded in 16,545.61 seconds [Rate: 234,669.00 per second]`
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * **3,729,056,540** term occurrences of **261,877** terms from **1,424** domains within **984** Pay Level Domains.
+    * `Completed: 11,185,401,378 triples loaded in 51,584.10 seconds [Rate: 216,838.16 per second]`
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * **2,607,749,504** term occurrences of **264,693** terms from **449** domains within **369** Pay Level Domains.
+    * `Completed: 7,823,235,765 triples loaded in 38,776.07 seconds [Rate: 201,754.20 per second]`
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
     * **1,687,203,330** term occurrences of **363,330** terms from **363** domains within **282** Pay Level Domains.
+    * `Completed: 5,060,828,772 triples loaded in 27,811.35 seconds [Rate: 181,969.89 per second]`
 * 2013 - (There was no 2013 crawl)
 * 2014, in progress
 
