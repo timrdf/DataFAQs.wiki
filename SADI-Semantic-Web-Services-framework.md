@@ -432,6 +432,7 @@ Resolved:
 * http://restdesc.org/
 * <http://www.w3.org/mid/08AE3015BD5DF149951910A5E851F010B7B918@MAIL-02.io-informatics.com>
 * http://www.w3.org/mid/EFA3516724DFF7419395367D7ADCE633286B3424FF@DCPWVMBXC1VS2.mdanderson.edu
+* Hydra RDF is a vocabulary to describe Web APIs http://www.hydra-cg.com/spec/latest/core/ http://www.markus-lanthaler.com/research/hydra-a-vocabulary-for-hypermedia-driven-web-apis.pdf
 
 ### What's next?
 
