@@ -477,6 +477,17 @@ But, it's a bit slow so we'll use our extension of [NxParser](https://www.w3.org
 gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - v | gzip > v.gz
 ```
 
+#### Nodes
+
+* 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
+    * `Completed: 4,081,066,527 triples loaded in 31,625.84 seconds [Rate: 129,042.13 per second]`
+* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
+* 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
+    * `Completed: 3,513,684,279 triples loaded in 27,394.40 seconds [Rate: 128,262.89 per second]`
+* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
+* 2013 - (There was no 2013 crawl)
+* 2014, in progress
+
 #### Questions
 
 * What does the CharTree look like for properties (`$2`), classes  (`$2=rdf:type $3`), or instances (`$1 || uri($3) && !$2=rdf:type`)?
