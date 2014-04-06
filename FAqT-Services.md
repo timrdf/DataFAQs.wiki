@@ -1,12 +1,20 @@
-This page describes different FAqT Services
+### What is first
 
-### lift-ckan
+* [FAqT Service]
+
+### What we will cover
+
+This page describes different FAqT Services.
+
+### Let's get to it
+
+#### lift-ckan
 
 Python: [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py)
 
 Java: [edu.rpi.tw.data.quality.sadi.ckan.LiftCKAN](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/ckan/LiftCKAN.java)
 
-### wikipedia-2-dbpedia
+#### wikipedia-2-dbpedia
 
 DBPedia URI from Wikipedia page URL
 
@@ -33,7 +41,7 @@ mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceClass=edu.rpi.
 
 Deployed at http://datafaqstest.tw.rpi.edu/sadi-services/wikipedia-2-dbpedia
 
-### search-lov-v1
+#### search-lov-v1
 
 Linked Open Vocabularies offers an API that is documented at http://lov.okfn.org/dataset/lov/apidoc/. For example,
 http://lov.okfn.org/dataset/lov/api/v1/search?q=Movie returns 
@@ -197,7 +205,7 @@ We'll need to [[GSON]] the JSON response into a Java object.
 
 Call the service with `curl -H "Content-Type: application/rdf+xml" -d @movie.ttl.rdf http://localhost:8080/sadi-services/search-lov-v1`
 
-### datasets-by-ckan-sparql-endpoint
+#### datasets-by-ckan-sparql-endpoint
 
 e.g. [Buil-Aranda et al.](http://vmwebsrv01.deri.ie/sites/default/files/publications/paperiswc.pdf) used http://datahub.io/api/2/search/resource?format=api/sparql&all_fields=1&limit=10000 to find all SPARQL endpoints listed on datahub.io
 
@@ -263,7 +271,7 @@ Create the SADI service:
 mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceClass=edu.rpi.tw.data.quality.sadi.faqt.discovery.endpoints.CKANSPARQLEndpoints -DinputClass=http://www.w3.org/ns/prov#Entity -DoutputClass=http://www.w3.org/ns/prov#Entity -DcontactEmail=lebot@rpi.edu -DserviceName=ckan-list-sparql-endpoints -DserviceDescription="Returns a list of the SPARQL endpoints listed in the given CKAN instance."
 ```
 
-### sameas-org
+#### sameas-org
 
 ```
 mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service -DserviceClass=edu.rpi.tw.data.linking.sameas.SameAsDotOrg -DinputClass=http://www.w3.org/2000/01/rdf-schema#Resource -DoutputClass=http://www.w3.org/2000/01/rdf-schema#Resource -DcontactEmail=lebot@rpi.edu -DserviceName=sameas-org -DserviceDescription="Returns owl:sameAs for the given URIs, based on sameas.org."
@@ -273,11 +281,11 @@ http://stackoverflow.com/questions/18252458/use-apache-jena-to-get-rdf-from-url
 
 Preliminaries at https://github.com/timrdf/DataFAQs/wiki/sameas.org-store-datafaqs
 
-### point-in-country
+#### point-in-country
 
 edu.rpi.tw.data.geo.PointInCountry
 
-### git2prov
+#### git2prov
 
 http://git2prov.org ([Tom's page](http://users.ugent.be/~tdenies/Git2PROV/?)) will return a PROV description of the commits in a Git repository. Give it `https:` URLs, not `git@` URLs.
 
