@@ -1,5 +1,10 @@
 This page describes different FAqT Services
 
+### lift-ckan
+
+Python: [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py)
+
+Java: [edu.rpi.tw.data.quality.sadi.ckan.LiftCKAN](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/ckan/LiftCKAN.java)
 
 ### wikipedia-2-dbpedia
 
