@@ -1,6 +1,6 @@
 ### What is first
 
-* [FAqT Service]
+* [[FAqT Service]]
 
 ### What we will cover
 
