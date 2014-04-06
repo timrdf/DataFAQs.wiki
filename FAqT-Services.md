@@ -17,6 +17,7 @@ The lift-ckan service accepts a CKAN dataset URI and returns a VoID description.
 
 Uses:
 * [Finding Linksets among Linked Data Bubbles](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Finding-Linksets-among-Linked-Data-Bubbles)
+* Also discussed at [[FAqT Service for CKAN Datasets]].
 
 #### wikipedia-2-dbpedia
 
