@@ -22,6 +22,8 @@ lift-ckan running on port 9225. Invoke it with:
 curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9225/lift-ckan
 ```
 
+The SADI Java implementation demands RDF/XML, so we have to dumb down our syntax to call it.
+
 Uses:
 * [Finding Linksets among Linked Data Bubbles](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Finding-Linksets-among-Linked-Data-Bubbles)
 * Also discussed at [[FAqT Service for CKAN Datasets]].
