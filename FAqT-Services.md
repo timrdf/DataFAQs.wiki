@@ -22,7 +22,23 @@ lift-ckan running on port 9225. Invoke it with:
 curl -H "Content-Type: text/turtle" -d @my.ttl http://localhost:9225/lift-ckan
 ```
 
-The SADI Java implementation demands RDF/XML, so we have to dumb down our syntax to call it.
+The SADI Java implementation demands RDF/XML, so we have to dumb down our syntax to call it:
+
+```
+$ cat manual/elviajero.ttl
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+@prefix prov:     <http://www.w3.org/ns/prov#> .
+
+<http://datahub.io/dataset/elviajero> a datafaqs:CKANDataset .
+
+$ rapper -i turtle -o rdfxml manual/elviajero.ttl > manual/elviajero.ttl.rdf
+rapper: Parsing URI file:///home/lebot/prizms/lodcloud/data/source/us/lod-tag/version/2014-Apr-06/manual/elviajero.ttl with parser turtle
+rapper: Serializing with serializer rdfxml
+rapper: Parsing returned 1 triple
+
+$ curl -d @manual/elviajero.ttl.rdf http://lodcloud.tw.rpi.edu/sadi-services/lift-ckan
+```
 
 Uses:
 * [Finding Linksets among Linked Data Bubbles](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Finding-Linksets-among-Linked-Data-Bubbles)
