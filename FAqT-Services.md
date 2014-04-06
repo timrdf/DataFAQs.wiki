@@ -15,6 +15,9 @@ The lift-ckan service accepts a CKAN dataset URI and returns a VoID description.
 * The (older, less reliable) Python implementation ([lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py)) deploys on [Prizms Nodes](https://github.com/timrdf/prizms/wiki/Prizms-Nodes) at [/services/sadi/ckan/lift-ckan.py](http://lodcloud.tw.rpi.edu/services/sadi/ckan/lift-ckan).
 * The (newer, more reliable) Java implementation ([edu.rpi.tw.data.quality.sadi.ckan.LiftCKAN](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/ckan/LiftCKAN.java)) deploys on [Prizms Nodes](https://github.com/timrdf/prizms/wiki/Prizms-Nodes) at [/sadi-services/lift-ckan](http://lodcloud.tw.rpi.edu/sadi-services/lift-ckan).
 
+Uses:
+* [Finding Linksets among Linked Data Bubbles](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Finding-Linksets-among-Linked-Data-Bubbles)
+
 #### wikipedia-2-dbpedia
 
 DBPedia URI from Wikipedia page URL
