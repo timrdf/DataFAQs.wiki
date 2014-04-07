@@ -43,7 +43,7 @@ $ curl -d @manual/elviajero.ttl.rdf http://lodcloud.tw.rpi.edu/sadi-services/lif
 Uses:
 * [Finding Linksets among Linked Data Bubbles](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Finding-Linksets-among-Linked-Data-Bubbles)
 * Also discussed at [[FAqT Service for CKAN Datasets]].
-* Java implementation discussed at [SADI Semantic Web Services framework, SADI using Java take 2](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2]
+* Java implementation discussed at [SADI Semantic Web Services framework, SADI using Java take 2](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2)
 
 #### wikipedia-2-dbpedia
 
