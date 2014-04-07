@@ -1,6 +1,7 @@
 ### What is first
 
 * [[FAqT Service]]
+* [[DataFAQs Core Services]] for selecting datasets and FAqT Services, and adding descriptions to datasets.
 * [[FAqT Service for CKAN Datasets]] is a page about a FAqT Services developed to work with CKAN.
 
 ### What we will cover
