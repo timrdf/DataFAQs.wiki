@@ -3,6 +3,7 @@
 * [[Getting started]]
 * [[CKAN]], if you're writing a service that uses their API.
 * [[Installing DataFAQs]], to extend the faqt service (python) superclass.
+* [[DataFAQs Core Services]] for selecting datasets and FAqT Services, and adding descriptions to datasets.
 
 ### What we'll cover
 
