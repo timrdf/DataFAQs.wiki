@@ -11,7 +11,7 @@ Conceptually, this is exactly what we need to achieve our Linked Open __meta__Da
 
 ### What we will cover
 
-The organization of a FAqT Brick was designed independently of [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), but the organization "[SDV organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)" principles that csv2rdf4lod-automation fosters is compelling within practical applications, so this page explores how a FAqT Brick can live within a [data conversion root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root). As a concrete example, we'll figure out how to use the https://github.com/timrdf/lodcloud project to reproduce http://www.licensius.com/blog/lodlicenses.
+The organization of a FAqT Brick was designed independently of [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), but the organization "[SDV organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)" principles that csv2rdf4lod-automation fosters is compelling within practical applications, so this page explores how a FAqT Brick can live within a [data conversion root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root). As a concrete example, we'll figure out how to use the https://github.com/timrdf/lodcloud project to reproduce http://oeg-dev.dia.fi.upm.es/licensius/blog/?q=lodlicenses.
 
 ### Let's get to it
 
