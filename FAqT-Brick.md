@@ -530,3 +530,4 @@ curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://we
 
 * [[DataFAQs Core Services]] which provide the configuration for a FAqT Brick.
 * [[FAqT Brick Explorer]] provides a web application that lets users see the evaluation results in a FAqT Brick.
+* [[Situating a FAqT Brick into csv2rdf4lod automation]]
