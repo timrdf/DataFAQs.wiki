@@ -173,6 +173,10 @@ If you don't care, set it with `/dev/null`; if you want to poke around, use `exp
 This environment variable is accessed by the superclass of all [[FAqT Service]]s, i.e., [[faqt.python package]] ([faqt.py](https://github.com/timrdf/DataFAQs/blob/master/packages/faqt.python/faqt/faqt.py#L65)) to provide PROV-O assertions about the services.
 * `DATAFAQS_PROVENANCE_CODE_PAGE_BASE` is the base URI for the **page** about the source code (as opposed to the **source code** itself). Used in [[faqt.python package]] to provide PROV-O assertions about the services.
 
+### DATAFAQS_EVALUATION_TIMEOUT
+
+Used in df-epoch.sh to limit how long we wait for an evaluation.
+
 ### CSV2RDF4LOD_HOME
 
 ### TDBROOT
