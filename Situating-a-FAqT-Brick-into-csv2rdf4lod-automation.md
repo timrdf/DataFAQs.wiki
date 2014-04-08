@@ -1,5 +1,7 @@
 ### What is first
 
+* csv2rdf4lod-automation's [SDV organization](https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization)
+
 The [[FAqT Brick]] page talks about how to specify and execute an analysis with:
 * A set of evaluation services
 * A set of datasets to evaluate
