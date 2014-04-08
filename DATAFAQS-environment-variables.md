@@ -175,7 +175,7 @@ This environment variable is accessed by the superclass of all [[FAqT Service]]s
 
 ### DATAFAQS_EVALUATION_TIMEOUT
 
-Used in df-epoch.sh ([here](https://github.com/timrdf/DataFAQs/blob/master/bin/df-epoch.sh#L807)) to limit how long we wait for an evaluation.
+Used ([in df-epoch.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-epoch.sh#L807)) to limit how long we wait for an evaluation.
 
 ### CSV2RDF4LOD_HOME
 
