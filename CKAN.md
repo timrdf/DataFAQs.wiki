@@ -636,7 +636,7 @@ Unsubscribe: http://lists.okfn.org/mailman/options/ckan-dev
 
 There are services for hosted instances of CKAN and deployment on your own services at http://ckan.org/services/hosted-slas/ and http://ckan.org/services/deployment/.
 
-The instructions at http://docs.ckan.org/en/1117-start-new-test-suite/install-from-source.html well-written, and one was able to get a local CKAN instance running on my Ubuntu-based laptop in about 15 minutes
+The instructions at http://docs.ckan.org/en/1117-start-new-test-suite/install-from-source.html well-written, and one was able to get a local CKAN instance running on my Ubuntu-based laptop in about 15 minutes. (Apr 2014)
 
 #### Harvesters
 
