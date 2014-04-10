@@ -634,6 +634,8 @@ http://lists.okfn.org/mailman/listinfo/ckan-dev
 Unsubscribe: http://lists.okfn.org/mailman/options/ckan-dev
 ```
 
+There are services for hosted instances of CKAN and deployment on your own services at http://ckan.org/services/hosted-slas/ and http://ckan.org/services/deployment/.
+
 #### Harvesters
 
 Hi Stephen,
