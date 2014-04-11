@@ -9,6 +9,7 @@ This page describes my first foray into the Billion Triples Challenge crawls. It
 Processing preliminaries:
 
 * [Data i.e. "givens"](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#data-ie-givens) from Andreas Harth.
+* A peek at the [n-quads](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#n-quads-format)
 
 We break down URI occurrences in the N-Quads into sets:
 
