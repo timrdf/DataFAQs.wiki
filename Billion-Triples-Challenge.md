@@ -9,8 +9,7 @@ This page describes my first foray into the Billion Triples Challenge crawls. It
 
 Processing preliminaries:
 
-* [Data i.e. "givens"](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#data-ie-givens) from Andreas Harth.
-* A peek at the [n-quads](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#n-quads-format) provided.
+* [Data i.e. "givens"](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#data-ie-givens) from Andreas Harth, with a peek at the [n-quads](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#n-quads-format) provided.
 * Splitting N-Quads into different URI sets with [SplitNVC](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#splitnvc).
 * [URI Treemap](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#uri-treemap).
 * Partitioning URI sets by [domain and Pay Level Domain](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#partition-contexts-by-pld-and-domain).
