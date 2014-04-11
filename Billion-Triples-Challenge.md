@@ -17,8 +17,8 @@ Processing preliminaries:
 We break down URI occurrences in the N-Quads into sets:
 
 * [Contexts](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#contexts)
-* [Vocabulary](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#vocabulary)
-* [Nodes](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#nodes)
+* [Vocabulary](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#vocabulary) (both properties and classes)
+* [Nodes](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#nodes) (subjects and non-class, URI objects)
 
 ### Let's get to it
 
