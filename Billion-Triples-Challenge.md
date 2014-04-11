@@ -1,6 +1,7 @@
 ### What is first
 
 *  [NxParser](https://www.w3.org/2001/sw/wiki/NxParser) is a nice tool that's easy to use and is faster than using awk to extract portions of N-QUADS files.
+* Our earlier notes on [Characterizing a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs) comes in handy in our exploration.
 
 ### What we will cover
 
@@ -507,5 +508,4 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
 
 ### What is next
 
-* [Characterizing a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs)
 * Sindice's 2011 crawl ~250GB compressed crawls: http://data.sindice.com/trec2011/
