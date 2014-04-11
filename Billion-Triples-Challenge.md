@@ -6,6 +6,9 @@
 
 This page describes my first foray into the Billion Triples Challenge crawls. It's some preliminaries to compare Prizms' results to the rest of Linked Data that was created using other methods.
 
+Processing preliminaries:
+
+
 We break down URI occurrences in the N-Quads into sets:
 
 * [Contexts](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#contexts)
