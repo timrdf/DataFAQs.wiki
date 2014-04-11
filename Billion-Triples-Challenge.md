@@ -8,6 +8,7 @@ This page describes my first foray into the Billion Triples Challenge crawls. It
 
 We break down URI occurrences into sets:
 
+* [Contexts](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#contexts)
 * [Nodes](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#nodes)
 
 ### Let's get to it
