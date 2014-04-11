@@ -1,7 +1,7 @@
 ### What is first
 
 *  [NxParser](https://www.w3.org/2001/sw/wiki/NxParser) is a nice tool that's easy to use and is faster than using awk to extract portions of N-QUADS files.
-* Our earlier notes on [Characterizing a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs) comes in handy in our exploration.
+* Our earlier notes on [characterizing a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs) comes in handy in our exploration.
 
 ### What we will cover
 
