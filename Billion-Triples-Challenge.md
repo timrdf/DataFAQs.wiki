@@ -28,7 +28,7 @@ Four crawls are available, a fifth is being done as we speak (Mar 2014).
 
 * annually to 2003, but not available.
 * 2008, 450 MQ / 160GB (uncompressed)
-    * Not readily available; as reported in Andreas' thesis.
+    * As reported in Andreas' thesis; not readily available.
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * btc-2009-chunk-000.gz: 202MB => 2.4GB (x 116 chunks = 275GB)
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
