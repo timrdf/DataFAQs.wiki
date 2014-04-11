@@ -6,6 +6,10 @@
 
 This page describes my first foray into the Billion Triples Challenge crawls. It's some preliminaries to compare Prizms' results to the rest of Linked Data that was created using other methods.
 
+We break down URI occurrences into sets:
+
+* [Nodes](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#nodes)
+
 ### Let's get to it
 
 #### Data (i.e. '[givens](http://books.google.com/books/about/Raw_Data_Is_an_Oxymoron.html?id=oARaHF4D6h0C)')
