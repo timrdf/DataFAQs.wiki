@@ -485,6 +485,8 @@ $ gunzip -c v.gz | sort -u | gzip > v-u.gz;
 $ mv v-u.gz v.gz
 ```
 
+##### SplitNVC
+
 But, it's a bit slow so we'll use our extension of [NxParser](https://www.w3.org/2001/sw/wiki/NxParser) to extract the vocabulary terms (properties and classes):
 
 ```
