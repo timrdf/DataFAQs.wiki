@@ -10,6 +10,7 @@ Processing preliminaries:
 
 * [Data i.e. "givens"](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#data-ie-givens) from Andreas Harth.
 * A peek at the [n-quads](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#n-quads-format) provided.
+* [URI Treemap](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#uri-treemap)
 
 We break down URI occurrences in the N-Quads into sets:
 
