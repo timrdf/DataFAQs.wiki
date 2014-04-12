@@ -191,7 +191,15 @@ http://www. _/12
 
 #### Partition Contexts by PLD and domain
 
-We need to divvy up the URIs by PLD and domains, so that we can run CharTree without blowing memory.
+We can divvy up the URIs by PLD and domains.
+
+```
+cat my-uris | java edu.rpi.tw.string.NameFactory --domain-of -
+http://www.w3.org
+http://www.w3.org
+http://www.w3.org
+http://www.w3.org
+```
 
 With input `http://www.hyphen.info/rdf/40.xml`, produce the following description in N-TRIPLES (extends the [Between The Edges](https://github.com/timrdf/DataFAQs/wiki/BTE-Between-The-Edges) vocab):
 ```
