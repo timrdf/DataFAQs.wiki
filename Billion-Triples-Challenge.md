@@ -524,7 +524,7 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
     * **143,280,777** class occurrences of **278,210** classes from **1,039** domains within **754** Pay Level Domains.
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
-    * **557,263,510** class occurrences of **166,663** classes from **1084** domains within **15** Pay Level Domains.
+    * **557,263,510** class occurrences of **166,663** classes from **1084** domains within **767** Pay Level Domains.
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * **439,354,035** class occurrences of **215,927** classes from **348** domains within **288** Pay Level Domains.
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
