@@ -17,7 +17,7 @@ Processing preliminaries:
 We break down URI occurrences in the N-Quads into sets:
 
 * [Contexts](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#contexts)
-* [Vocabulary](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#vocabulary) (both properties and classes)
+* [Vocabulary](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#vocabulary) (both [properties](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#properties) and [classes](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#classes))
 * [Nodes](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#nodes) (subjects and non-class, URI objects)
 
 ### Let's get to it
@@ -492,6 +492,19 @@ But, it's a bit slow so we'll use our extension of [NxParser](https://www.w3.org
 ```
 gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - v | gzip > v.gz
 ```
+
+##### Properties
+
+* 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
+    * **1,151,383,272** property occurrences of **?** properties from **?** domains within **?** Pay Level Domains.
+    * `Completed: 3,882,742,407 triples loaded in 16,545.61 seconds [Rate: 234,669.00 per second]`
+* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
+* 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
+* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
+* 2013 - (There was no 2013 crawl)
+* 2014, in progress
+
+##### Classes
 
 #### Nodes
 
