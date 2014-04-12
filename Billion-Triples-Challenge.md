@@ -509,7 +509,7 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
-    * ***1,436,545,545*** property occurrences of **57,854** properties from **?** domains within **?** Pay Level Domains.
+    * ***1,436,545,545*** property occurrences of **57,854** properties from **335** domains within **261** Pay Level Domains.
 * 2013 - (There was no 2013 crawl)
 * 2014, in progress
 
