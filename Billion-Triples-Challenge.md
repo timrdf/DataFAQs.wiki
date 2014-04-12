@@ -502,6 +502,10 @@ But, it's a bit slow so we'll use our extension of [NxParser](https://www.w3.org
 gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - v | gzip > v.gz
 ```
 
+<a href="https://raw.githubusercontent.com/timrdf/DataFAQs/master/doc/diagrams/SplitNVC.pdf">
+<img src="https://raw.githubusercontent.com/timrdf/DataFAQs/master/doc/diagrams/SplitNVC.png" alt="Splitting an N-Quads file into different occurrence-sets"/>
+</a>
+
 ##### Properties
 
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
