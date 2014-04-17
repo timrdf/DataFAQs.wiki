@@ -539,6 +539,7 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
     * `Completed: 4,081,066,527 triples loaded in 31,625.84 seconds [Rate: 129,042.13 per second]`
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
     * **3,544,468,281** URI node occurrences 7.0 GB gz
+    * 590 MB stringtree gz
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * **1,171,513,984** URI node occurrences in 4.7 GB gz
     * `Completed: 3,513,684,279 triples loaded in 27,394.40 seconds [Rate: 128,262.89 per second]`
