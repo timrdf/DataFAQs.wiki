@@ -535,15 +535,15 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
 #### Nodes
 
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
-    * **1,415,452,155** URI node occurrences 
+    * **1,415,452,155** URI node occurrences in 4.2 GB gz
     * `Completed: 4,081,066,527 triples loaded in 31,625.84 seconds [Rate: 129,042.13 per second]`
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
-    * **3,544,468,281** URI node occurrences
+    * **3,544,468,281** URI node occurrences 7.0 GB gz
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
-    * **1,171,513,984** URI node occurrences
+    * **1,171,513,984** URI node occurrences in 4.7 GB gz
     * `Completed: 3,513,684,279 triples loaded in 27,394.40 seconds [Rate: 128,262.89 per second]`
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
-    * **1,578,702,577** URI node occurrences
+    * **1,578,702,577** URI node occurrences in 3.4 GB gz
 * 2013 - (There was no 2013 crawl)
 * 2014, in progress
 
