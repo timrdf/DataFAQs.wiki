@@ -84,6 +84,39 @@ http://www.data.gov/blog/under-hood-open-data-engine
 
 Paul Houle used wikipedia visit histories to measure importance in dbpedia, reported on the [dbpedia list](http://sourceforge.net/mailarchive/message.php?msg_id=31978520).
 
+##### Sebastian
+
+Dear all,
+I would like to wish you a Happy Easter. At the same time, I have an issue, which concerns LOD and data on the web in general.
+
+As a community, we have all contributed to this image: http://lod-cloud.net/versions/2011-09-19/lod-cloud.html  (which is now three years old)
+You can see a lot of eggs on it, but the meta data (the chicken) is:
+- inaccurate
+- out-dated
+- infeasible to maintain manually 
+(this is my opinion. I find it hard to belief that we will start updating triple and link counts manually)
+
+Here one pertinent example:
+http://datahub.io/dataset/dbpedia
+-> (this is still linking to DBpedia 3.5.1)
+
+
+Following the foundation of the DBpedia Association we would like to start to solve this problem with the help of a new group called DataIDUnit (http://wiki.dbpedia.org/coop/DataIDUnit) using "rough consensus and working code" as their codex: http://wiki.dbpedia.org/coop/
+
+The first goal will be to find some good existing vocabularies and then provide a working version for DBpedia.
+A student from Leipzig (Markus Freudenberg) will implement a "push DataId to Datahub via its API" feature.
+This will help us describe the chicken better, that laid all these eggs. 
+
+Happy Easter, all feedback is welcome, we hope not to duplicate efforts.
+Sebastian
+
+
+-- 
+Sebastian Hellmann
+AKSW/NLP2RDF research group
+DBpedia Association
+Insitute for Applied Informatics (InfAI) 
+
 ### Surveys
 
 Jul 15 2013
