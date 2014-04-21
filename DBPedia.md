@@ -4,6 +4,7 @@
 * Example for how to specify an infobox mapping: http://mappings.dbpedia.org/index.php/Main_Page#Mapping_Example
 * Mapping Guide: http://mappings.dbpedia.org/index.php/Mapping_Guide
 * Yet another overview: http://wiki.dbpedia.org/Ontology39?v=g9b
+Users/lebot/afrl/utilities/git/github/pull-wikis.sh
 
 #### 20 March 2014
 
@@ -115,3 +116,6 @@ for the latest updates you can refer to live.dbpedia.org (might be unresponsive 
 
 -Dimitris
 
+### Lookup service
+
+http://lookup.dbpedia.org/
