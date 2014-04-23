@@ -550,6 +550,16 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
 * 2013 - (There was no 2013 crawl)
 * 2014, in progress
 
+### Authority Matrices
+
+* 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
+* 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
+* 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
+    * 367,075 edges in the PLD-based authority matrix; only 1,249 edges with weight > 1,000.
+* 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
+* 2013 - (There was no 2013 crawl)
+* 2014, in progress
+
 ### What is next
 
 * Sindice's 2011 crawl ~250GB compressed crawls: http://data.sindice.com/trec2011/
