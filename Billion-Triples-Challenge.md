@@ -558,8 +558,9 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
 
 * 2009, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2009/))
 * 2010, 3.2BQ / 27GB ([page](http://km.aifb.kit.edu/projects/btc-2010/))
+    * 9,567 of the 699,757 edges in the PLD-based authority matrix have occurrences > 1,000.
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
-    * 367,075 edges in the PLD-based authority matrix; only 1,249 edges with weight > 1,000.
+    * 1,249 edges of the 367,075 edges in the PLD-based authority matrix have occurrences > 1,000.
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
 * 2013 - (There was no 2013 crawl)
 * 2014, in progress
