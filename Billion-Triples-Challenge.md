@@ -20,6 +20,10 @@ We break down URI occurrences in the N-Quads into sets:
 * [Vocabulary](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#vocabulary) (both [properties](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#properties) and [classes](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#classes))
 * [Nodes](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#nodes) (subjects and non-class, URI objects)
 
+Holistic analyses:
+
+* [Authority Matrices](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#authority-matrices)
+
 ### Let's get to it
 
 #### Data (i.e. '[givens](http://books.google.com/books/about/Raw_Data_Is_an_Oxymoron.html?id=oARaHF4D6h0C)')
