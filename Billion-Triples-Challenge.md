@@ -564,6 +564,7 @@ If the PLD doesn't reference W3C, then it isn't worth considering. That would me
 * 2011, 2BQ / 20GB ([page](http://km.aifb.kit.edu/projects/btc-2011/))
     * 1,249 edges of the 367,075 edges in the PLD-based authority matrix have occurrences > 1,000.
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
+    * 2,616 edges of the 2,014,273 edges in the PLD-based authority matrix have occurrences > 1,000.
 * 2013 - (There was no 2013 crawl)
 * 2014, ([in progress](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html))
 
