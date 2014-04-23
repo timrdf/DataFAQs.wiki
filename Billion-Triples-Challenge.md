@@ -93,7 +93,7 @@ The fourth element of N-QUADs is the *context*, which is the URI from which the 
     * Crawled **1,436,545,545** quad statements from **9,258,355** contexts within **108,010** domains within **837** PLDs
     * Top PLD: data.gov.uk with 751,352,061 triples
 * 2013 - (There was no 2013 crawl)
-* 2014, in progress
+* 2014, ([in progress](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html))
 
 We can get the context occurrences by stripping away the SPO with `gunzip -c ../source/*.gz | awk '{print $(NF-1)}' | gzip > c.gz`:
 
@@ -315,7 +315,7 @@ The "three triples per context" triples from `edu.rpi.tw.string.uri.TldManager` 
     * `Completed: 4,203,389,676 triples loaded in 35,219.66 seconds [Rate: 119,347.80 per second]` (2.3GB)
     * **8,959,126** contexts from **108,007** domains from **829** Pay Level Domains.
 * 2013 - (There was no 2013 crawl)
-* 2014, in progress
+* 2014, ([in progress](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html))
 
 ##### PLD, Domain, Context breakdown
 
@@ -488,7 +488,7 @@ tdbquery --loc=c.tdb --results CSV --query=../../../../btc-2009/src/uris-in-doma
     * **1,687,203,330** term occurrences of **363,330** terms from **363** domains within **282** Pay Level Domains.
     * `Completed: 5,060,828,772 triples loaded in 27,811.35 seconds [Rate: 181,969.89 per second]`
 * 2013 - (There was no 2013 crawl)
-* 2014, in progress
+* 2014, ([in progress](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html))
 
 
 ##### SplitNVC
@@ -521,7 +521,7 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
     * **1,436,545,545** property occurrences (triples) of **57,854** properties from **335** domains within **261** Pay Level Domains.
 * 2013 - (There was no 2013 crawl)
-* 2014, in progress
+* 2014, ([in progress](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html))
 
 ##### Classes
 
@@ -534,7 +534,7 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
 * 2012, 1.4BQ / 17GB ([page](http://km.aifb.kit.edu/projects/btc-2012/)) -- be careful, file names collide!
     * **250,657,785** class occurrences of **305,021** classes from **254** domains within **193** Pay Level Domains.
 * 2013 - (There was no 2013 crawl)
-* 2014, in progress
+* 2014, ([in progress](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html))
 
 #### Nodes
 
@@ -552,7 +552,7 @@ gunzip -c ../source/*-data-*.gz | java edu.rpi.tw.data.rdf.io.nquads.SplitNVC - 
     * **1,578,702,577** URI node occurrences in 3.4 GB gz
     * 450 MB stringtree gz
 * 2013 - (There was no 2013 crawl)
-* 2014, in progress
+* 2014, ([in progress](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html))
 
 ### Authority Matrices
 
