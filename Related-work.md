@@ -5,6 +5,9 @@
 
 ### Discussions 
 
+daQ, an Ontology for Dataset Quality Information at http://events.linkeddata.org/ldow2014/papers/ldow2014_paper_09.pdf, by Jeremy Debattista et al.
+
+
 Analytics data of data.gov.uk: http://data.gov.uk/data/site-usage.  They collect similar data with Google Analytics for the Swiss open data data portal, but currently it's not clear if this is going to published and how. Additionally they setup logging on Amazon S3 for all the primary data that is hosted there. They it's important to not just look at the site statistics, but also at the downloads of the primary data. Typically a developer of an app or visualization is using the portal one time to find the link to the interesting data. From that point on, she might only use the direct link, thus not showing up anymore in the logs of the portal. Stefan Oderbolz 22 Jan ckan-discuss
 
 
