@@ -1,6 +1,6 @@
 ### How to map Wikipedia to DBPedia
 
-For example, http://en.wikipedia.org/wiki/GOES_7 uses the infobox "spaceflight" (click "[edit](http://en.wikipedia.org/w/index.php?title=GOES_7&action=edit)" and see `{{Infobox spaceflight`), which is defined at [Template:Infobox_spaceflight](http://en.wikipedia.org/wiki/Template:Infobox_spaceflight).
+For example, http://en.wikipedia.org/wiki/GOES_7 uses the "spaceflight" infobox (click "[edit](http://en.wikipedia.org/w/index.php?title=GOES_7&action=edit)" and see `{{Infobox spaceflight`), which is defined at [Template:Infobox_spaceflight](http://en.wikipedia.org/wiki/Template:Infobox_spaceflight).
 
 ## dbp vs. dbo
  
