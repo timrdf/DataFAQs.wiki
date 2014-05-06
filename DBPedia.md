@@ -6,6 +6,7 @@ DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://db
 
 ### DBPedia's Mapping documentation
 
+* http://mappings.dbpedia.org/index.php/How_to_edit_DBpedia_Mappings
 * https://github.com/dbpedia/extraction-framework/tree/master/core/doc/mapping_language kind of old (as of May 2014) but the basic mapping function didn't change.
 * The following chrome extension can be used for easier mappings https://github.com/dbpedia/mappings_chrome_extension
     * Make sure to enable "Developer mode" in chrome://extensions to enable the "Load unpacked extension" option. Then you point to your local clone of https://github.com/dbpedia/mappings_chrome_extension.git.
