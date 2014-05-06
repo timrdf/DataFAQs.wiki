@@ -9,7 +9,7 @@ DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://db
 * http://mappings.dbpedia.org/index.php/How_to_edit_DBpedia_Mappings
 * https://github.com/dbpedia/extraction-framework/tree/master/core/doc/mapping_language kind of old (as of May 2014) but the basic mapping function didn't change.
 * The following chrome extension can be used for easier mappings https://github.com/dbpedia/mappings_chrome_extension
-    * Make sure to enable "Developer mode" in chrome://extensions to enable the "Load unpacked extension" option. Then you point to your local clone of https://github.com/dbpedia/mappings_chrome_extension.git. Then, as the README says, go to http://mappings.dbpedia.org/server/statistics/en/?show=100000 and "edit" one. (Ours wasn't there).
+    * Make sure to enable "Developer mode" in chrome://extensions to enable the "Load unpacked extension" option. Then you point to your local clone of https://github.com/dbpedia/mappings_chrome_extension.git. Then, as the [README](https://github.com/dbpedia/mappings_chrome_extension/blob/master/README.md) says, go to http://mappings.dbpedia.org/server/statistics/en/?show=100000 and "edit" one. (Ours wasn't there).
 * http://mappings.dbpedia.org/index.php/Mapping_Guide provides tips and conventions, but is NOT introductory.
 
 ## dbp vs. dbo
