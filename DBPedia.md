@@ -2,7 +2,7 @@
 
 For example, http://en.wikipedia.org/wiki/GOES_7 uses the "spaceflight" infobox. This can be determined by clicking the page's "[edit](http://en.wikipedia.org/w/index.php?title=GOES_7&action=edit)" tab to see `{{Infobox spaceflight` in the source code. That infobox is defined at [Template:Infobox_spaceflight](http://en.wikipedia.org/wiki/Template:Infobox_spaceflight) and Wikipedians use it to describe satellites. When viewing the infobox at http://en.wikipedia.org/wiki/GOES_7, you can see the COSPAR ID is 1987-022A. We'll track that property-value through the DBPedia's mapping.
 
-DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://dbpedia.org/resource/GOES_7. Resolving DBPedia's URI shows
+DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://dbpedia.org/resource/GOES_7. Resolving DBPedia's URI shows `dbpprop:cosparId 1987 (xsd:integer)`.
 
 ## dbp vs. dbo
  
