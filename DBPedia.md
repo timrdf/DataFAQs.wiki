@@ -1,3 +1,7 @@
+### How to map Wikipedia to DBPedia
+
+For example, http://en.wikipedia.org/wiki/GOES_7 uses the infobox "spaceflight" (click "edit" and see `{{Infobox spaceflight`), which is defined at [Template:Infobox_spaceflight](http://en.wikipedia.org/wiki/Template:Infobox_spaceflight).
+
 ## dbp vs. dbo
  
 * About how infoboxes are parsed (dbp vs. dbo): http://wiki.dbpedia.org/Datasets?v=bli#h338-10
@@ -124,6 +128,3 @@ the service is working as expected. The results are ordered by RefCount (i.e., h
 
 Try http://lookup.dbpedia.org/api/search.asmx/KeywordSearch?QueryString=building&MaxHits=100, and you will find what you are looking for.
 
-### How to map Wikipedia to DBPedia
-
-For example, http://en.wikipedia.org/wiki/GOES_7 uses the infobox "spaceflight" (click "edit" and see `{{Infobox spaceflight`).
