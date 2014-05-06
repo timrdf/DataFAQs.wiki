@@ -1,8 +1,14 @@
-### How to map Wikipedia to DBPedia
+## How to map Wikipedia to DBPedia
 
 For example, http://en.wikipedia.org/wiki/GOES_7 uses the "spaceflight" infobox. This can be determined by clicking the page's "[edit](http://en.wikipedia.org/w/index.php?title=GOES_7&action=edit)" tab to see `{{Infobox spaceflight` in the source code. That infobox is defined at [Template:Infobox_spaceflight](http://en.wikipedia.org/wiki/Template:Infobox_spaceflight) and Wikipedians use it to describe satellites. When viewing the infobox at http://en.wikipedia.org/wiki/GOES_7, you can see the COSPAR ID is 1987-022A. We'll track that property-value through the DBPedia's mapping.
 
 DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://dbpedia.org/resource/GOES_7. Resolving DBPedia's URI shows `dbpprop:cosparId 1987 (xsd:integer)`. The property's URI is http://dbpedia.org/property/cosparId, which doesn't really resolve to anything useful. DBPedia's mapping is controlled by editing http://mappings.dbpedia.org/index.php/Mapping_en:Infobox_spaceflight.
+
+### DBPedia's Mapping documentation
+
+* https://github.com/dbpedia/extraction-framework/tree/master/core/doc/mapping_language kind of old (as of May 2014) but the basic mapping function didn't change.
+* The following chrome extension can be used for easier mappings https://github.com/dbpedia/mappings_chrome_extension
+* http://mappings.dbpedia.org/index.php/Mapping_Guide provides tips and conventions, but is NOT introductory.
 
 ## dbp vs. dbo
  
