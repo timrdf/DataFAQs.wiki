@@ -4,6 +4,8 @@ For example, http://en.wikipedia.org/wiki/GOES_7 uses the "spaceflight" infobox.
 
 DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://dbpedia.org/resource/GOES_7 (this [greasemonkey script](http://semanticweb.fau.edu/?p=151) can help jump the gap from Wikipedia to DBPedia). Resolving DBPedia's URI shows `dbpprop:cosparId 1987 (xsd:integer)`. The property's URI is http://dbpedia.org/property/cosparId, which doesn't really resolve to anything useful. DBPedia's mapping is controlled by editing http://mappings.dbpedia.org/index.php/Mapping_en:Infobox_spaceflight. To control the mapping, edit the page to put an occurrence of the http://mappings.dbpedia.org/index.php/Template:TemplateMapping.
 
+TODO: http://mappings.dbpedia.org/index.php/OntologyProperty:CosparId
+
 ### DBPedia's Mapping documentation
 
 * http://mappings.dbpedia.org/index.php/How_to_edit_DBpedia_Mappings
