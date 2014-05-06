@@ -2,7 +2,7 @@
 
 For example, http://en.wikipedia.org/wiki/GOES_7 uses the "spaceflight" infobox. This can be determined by clicking the page's "[edit](http://en.wikipedia.org/w/index.php?title=GOES_7&action=edit)" tab to see `{{Infobox spaceflight` in the source code. That infobox is defined at [Template:Infobox_spaceflight](http://en.wikipedia.org/wiki/Template:Infobox_spaceflight) and Wikipedians use it to describe satellites. When viewing the infobox at http://en.wikipedia.org/wiki/GOES_7, you can see the COSPAR ID is 1987-022A. We'll track that property-value through the DBPedia's mapping.
 
-DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://dbpedia.org/resource/GOES_7 (this [greasemonkey script](http://semanticweb.fau.edu/?p=151) can help jump the gap from Wikipedia to DBPedia). Resolving DBPedia's URI shows `dbpprop:cosparId 1987 (xsd:integer)`. The property's URI is http://dbpedia.org/property/cosparId, which doesn't really resolve to anything useful. DBPedia's mapping is controlled by editing http://mappings.dbpedia.org/index.php/Mapping_en:Infobox_spaceflight.
+DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://dbpedia.org/resource/GOES_7 (this [greasemonkey script](http://semanticweb.fau.edu/?p=151) can help jump the gap from Wikipedia to DBPedia). Resolving DBPedia's URI shows `dbpprop:cosparId 1987 (xsd:integer)`. The property's URI is http://dbpedia.org/property/cosparId, which doesn't really resolve to anything useful. DBPedia's mapping is controlled by editing http://mappings.dbpedia.org/index.php/Mapping_en:Infobox_spaceflight. To control the mapping, edit the page to put an occurrence of the http://mappings.dbpedia.org/index.php/Template:TemplateMapping.
 
 ### DBPedia's Mapping documentation
 
