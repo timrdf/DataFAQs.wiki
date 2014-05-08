@@ -4,7 +4,7 @@ For example, http://en.wikipedia.org/wiki/GOES_7 uses the "spaceflight" infobox.
 
 DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://dbpedia.org/resource/GOES_7 (this [greasemonkey script](http://semanticweb.fau.edu/?p=151) can help jump the gap from Wikipedia to DBPedia). Resolving DBPedia's URI shows `dbpprop:cosparId 1987 (xsd:integer)`. The property's URI is http://dbpedia.org/property/cosparId, which doesn't really resolve to anything useful. DBPedia's mapping is controlled by editing http://mappings.dbpedia.org/index.php/Mapping_en:Infobox_spaceflight. To control the mapping, edit the page to put an occurrence of the http://mappings.dbpedia.org/index.php/Template:TemplateMapping.
 
-TODO: http://mappings.dbpedia.org/index.php/OntologyProperty:CosparId
+TODO: http://mappings.dbpedia.org/index.php/OntologyProperty:CosparId. Keep an eye on "[What links here](http://mappings.dbpedia.org/index.php/Special:WhatLinksHere/OntologyProperty:CosparId)" from a property page, so you know which other infobox mappings map to the DBPedia property.
 
 Classes can be added to the DBPedia ontology by putting a [Class template](http://mappings.dbpedia.org/index.php/Template:Class) into e.g. http://mappings.dbpedia.org/index.php/OntologyClass:ArtificialSatellite (for http://dbpedia.org/ontology/ArtificialSatellite).
 
