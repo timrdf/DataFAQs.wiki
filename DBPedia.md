@@ -6,6 +6,8 @@ DBPedia's corresponding URI for http://en.wikipedia.org/wiki/GOES_7 is http://db
 
 TODO: http://mappings.dbpedia.org/index.php/OntologyProperty:CosparId
 
+Classes can be added to the DBPedia ontology by creating a [Class template](http://mappings.dbpedia.org/index.php/Template:Class) into e.g. http://mappings.dbpedia.org/index.php/OntologyClass:ArtificialSatellite (for http://dbpedia.org/ontology/ArtificialSatellite).
+
 ### DBPedia's Mapping documentation
 
 * http://mappings.dbpedia.org/index.php/How_to_edit_DBpedia_Mappings
