@@ -8,6 +8,8 @@ TODO: http://mappings.dbpedia.org/index.php/OntologyProperty:CosparId. Keep an e
 
 Classes can be added to the DBPedia ontology by putting a [Class template](http://mappings.dbpedia.org/index.php/Template:Class) into e.g. http://mappings.dbpedia.org/index.php/OntologyClass:ArtificialSatellite (for http://dbpedia.org/ontology/ArtificialSatellite).
 
+http://live.dbpedia.org/statistics/ can be used for some confidence that things aren't dead.
+
 ### DBPedia's Mapping documentation
 
 * http://mappings.dbpedia.org/index.php/How_to_edit_DBpedia_Mappings
@@ -141,4 +143,3 @@ http://lookup.dbpedia.org/
 the service is working as expected. The results are ordered by RefCount (i.e., how often the respective Wikipedia article is linked from another one) in descending order. By default, the service returns the top 5 results, and http://dbpedia.org/resource/Building is simply not among those.
 
 Try http://lookup.dbpedia.org/api/search.asmx/KeywordSearch?QueryString=building&MaxHits=100, and you will find what you are looking for.
-
