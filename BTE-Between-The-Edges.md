@@ -188,7 +188,7 @@ Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Bill
 
 Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge)
 
-### CharTree
+### PrefixTree
 
 Introduced for analyzing the [Billion Triple Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge).
 
