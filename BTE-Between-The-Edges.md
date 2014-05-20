@@ -193,7 +193,7 @@ Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Bill
 
 Introduced for analyzing the [Billion Triple Challenge](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge).
 
-For example, the following PrefixTree shows the number of triples found in the only RPI contexts in [BTC 2012](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge). The URI for this file format is `http://purl.org/twc/vocab/between-the-edges/format/PrefixTree`.
+For example, the following PrefixTree shows the number of triples found in the only RPI contexts in [BTC 2012](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge). The URI for this file format is `http://purl.org/twc/vocab/between-the-edges/PrefixTree`.
 
 ```
 http:// _/2241
