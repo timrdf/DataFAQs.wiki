@@ -2,7 +2,7 @@
 
 * [Characterizing a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs) discusses the motivation for BTE.
 * [Use Case: DOIs among LOD](https://github.com/timrdf/DataFAQs/wiki/Use-Case:-DOIs-among-LOD) uses some of this vocab.
-* The RDFS/OWL [vocabulary](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary).
+* The RDFS/OWL [vocabulary](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary) for the terms used.
 
 ### What we will cover
 
