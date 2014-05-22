@@ -572,6 +572,7 @@ still been updated as we haven't branched the next release yet)
 * [Open Data and the Academy: An Evaluation of CKAN for Research Data Management](https://docs.google.com/document/d/1j-LlplRIF_rpIqwB9aUyTYU6nBa9Juyg1x8KBmp4PbE/edit)
 * Relationships among datasets: https://github.com/okfn/ckan/wiki/Dataset-relationships
 * http://docs.ckan.org/en/latest/contributing.html#writing-documentation
+* http://ckan.org/2014/05/22/introducing-the-technical-team-and-contributing-to-the-ckan-code/
 
 * http://ckan.org/2013/07/01/new-look-datahub/
 ```
