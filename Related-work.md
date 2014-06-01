@@ -149,6 +149,17 @@ A lot of open data isn't openly licensed: http://thomaslevine.com/!/open-data-li
 
 ### Tools
 
+http://www.ddialliance.org/
+* DDI-RDF Discovery (Disco): Disco is designed to support the
+discovery of microdata sets and related metadata using RDF
+technologies in the Web of Linked Data.
+* Physical Data Description (PHDD): PHDD describes existing data in
+rectangular format and CSV format (character-separated values).
+* Extended Knowledge Organization System (XKOS): XKOS leverages the
+Simple Knowledge Organization System (SKOS) for managing statistical
+classifications and concept management systems, since SKOS is widely
+used.
+
 https://github.com/AKSW/RDFUnit
 
 QALD-4, the fourth in a series of evaluation
