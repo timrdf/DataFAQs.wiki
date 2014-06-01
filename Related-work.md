@@ -409,6 +409,8 @@ Fikes, R. & Rice, J. The Stanford KSL Knowledge Base Merging Critical Component 
 
 ### Sort
 
+http://trustingwebdata.org/davide.html
+
 <http://openorg.ecs.soton.ac.uk/wiki/Namespace#Linked_Open_Data> for
 referring to Timber's 5-star scheme came up in Edinburg last May.
 
