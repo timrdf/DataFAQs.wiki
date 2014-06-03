@@ -149,6 +149,8 @@ A lot of open data isn't openly licensed: http://thomaslevine.com/!/open-data-li
 
 ### Tools
 
+http://www.melissadata.com/index.htm
+
 http://www.ddialliance.org/
 * DDI-RDF Discovery (Disco): Disco is designed to support the
 discovery of microdata sets and related metadata using RDF
