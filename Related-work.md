@@ -5,6 +5,8 @@
 
 ### Discussions 
 
+https://notebooks.dataone.org/citsci-data/understanding-data-quality-mechanism-week-2/
+
 daQ, an Ontology for Dataset Quality Information at http://events.linkeddata.org/ldow2014/papers/ldow2014_paper_09.pdf, by Jeremy Debattista et al.
 
 
