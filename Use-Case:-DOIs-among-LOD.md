@@ -2,6 +2,7 @@
 
 * [[Getting started]]
 * We did some DOI work at [vivohack11](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-vivohack11).
+* http://www.doi2bib.org/
 
 ### What we will cover
 
