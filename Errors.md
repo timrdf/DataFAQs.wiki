@@ -344,6 +344,12 @@ http://twistedmatrix.com/trac/wiki/Downloads
 sudo apt-get install python-twisted
 ```
 
+#### libraptor2.so.0
+
+```
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
+```
+
 ### What's next
 
 * [[Prototype deployment details]] walks through how to install DataFAQs.
