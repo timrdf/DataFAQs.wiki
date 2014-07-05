@@ -528,6 +528,28 @@ curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://we
 
 #### Showing how we find out about a dataset
 
+All of the files used to find out about a dataset:
+
+```
+ls __PIVOT_epoch/2014-07-04/__PIVOT_dataset/thedatahub.org/dataset/dbpedia
+
+augmentation-1.rdf
+dataset.ttl
+get-augmentation-1.sh
+get-reference-0.sh
+get-reference-1.sh
+get-references-1.sh
+post.meta.ttl
+post.nt
+post.nt.rdf
+post.nt.sd_name
+post.nt.ttl
+reference-0.rdf
+reference-1.rdf
+references-1.ttl
+references.csv
+```
+
 ```
 for get in __PIVOT_epoch/2014-07-04/__PIVOT_dataset/thedatahub.org/dataset/dbpedia/
 get*.sh; do 
