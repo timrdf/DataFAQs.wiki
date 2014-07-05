@@ -360,7 +360,7 @@ After dropping `target/sadi-services.war` into a tomcat `webapps/` directory, ht
 
 ### SADI using Java take 2
 
-Reimplementing [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py), from `projects/DataFAQs/github/DataFAQs/src/java/sadi-services`:
+Reimplementing [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py), from `projects/DataFAQs/github/DataFAQs/src/java/sadi-services`, run the mvn "generate-service" target like below. You can edit [create-new-sadi-java-file](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/create-new-sadi-java-file) and just source it.
 
 ```
 mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service /
