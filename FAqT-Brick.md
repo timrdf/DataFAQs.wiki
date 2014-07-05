@@ -537,6 +537,29 @@ get*.sh; do
 done
 ```
 
+returns something like:
+
+```
+============ get-augmentation-1.sh ============
+curl -s -H 'Content-Type: application/rdf+xml' -d @post.nt.rdf http://aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/lift-ckan > augmentation-1
+============================================
+
+
+============ get-reference-0.sh ============
+curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://thedatahub.org/dataset/dbpedia > reference-0
+============================================
+
+
+============ get-reference-1.sh ============
+curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://dbpedia.org/void/Dataset > reference-1
+============================================
+
+
+============ get-references-1.sh ============
+curl -s -H 'Content-Type: text/turtle' -d @dataset.ttl http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/augment-datasets/with-preferred-uri-and-ckan-meta-void > references-1
+============================================
+```
+
 ### What's next
 
 * [[DataFAQs Core Services]] which provide the configuration for a FAqT Brick.
