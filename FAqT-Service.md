@@ -15,6 +15,8 @@ A **FAqT Service** is a [SADI](SADI Semantic Web Services framework) service tha
 
 ### How to create a FAqT service
 
+(This is for python, but we [switched to Java](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-java-take-2) because python kept falling over on unicode issues).
+
 * 0) First, git clone your fork of [git://github.com/timrdf/DataFAQs.git](https://github.com/timrdf/DataFAQs), which creates a directory `DataFAQs` on your local system.
 
 * 1) Decide the **local name** and **relative path** of the service that you want to create.
