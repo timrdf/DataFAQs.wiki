@@ -360,7 +360,7 @@ After dropping `target/sadi-services.war` into a tomcat `webapps/` directory, ht
 
 ### SADI using Java take 2
 
-Reimplementing [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py), from `DataFAQs/src/eclipse_workspace/sadi-services`:
+Reimplementing [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py), from `projects/DataFAQs/github/DataFAQs/src/java/sadi-services`:
 
 ```
 mvn ca.wilkinsonlab.sadi:sadi-generator:generate-service /
