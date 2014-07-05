@@ -8,6 +8,8 @@ This page describes how to invoke a new FAqT Brick epoch, i.e. run an analyses b
 
 ### Let's get to it
 
+A diagram illustrating the directory conventions, the data flow, and the data element overlaps is available as [OmniGraffle](https://github.com/timrdf/DataFAQs/blob/master/doc/faqt-brick/faqt-brick-directory-convention.graffle) or [PDF](https://github.com/timrdf/DataFAQs/blob/master/doc/faqt-brick/faqt-brick-directory-convention.graffle.pdf).
+
 A FAqT brick contains the materials created when using [[FAqT Service]]s to analyze a set of datasets. A FAqT brick starts as a directory structure whose contents are then loaded into a SPARQL endpoint. Each time an analysis is performed, a new *slice* is added to the brick for the current time frame, or *epoch*. The three dimensions of a FAqT brick are *dataset*, *evaluation service*, and *epoch*, as illustrated below.
 
 <center>
