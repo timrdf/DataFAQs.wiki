@@ -526,7 +526,16 @@ bash-3.2$ cat __PIVOT_epoch/2013-04-14/__PIVOT_dataset//thedatahub.org/dataset/w
 curl -s -L -H "Accept: application/rdf+xml, text/rdf;q=0.6, */*;q=0.1" http://webenemasuno.linkeddata.es/metadata > reference-1
 ```
 
+#### Showing how we find out about a dataset
 
+```
+for get in __PIVOT_epoch/2014-07-04/__PIVOT_dataset/thedatahub.org/dataset/dbpedia/
+get*.sh; do 
+   echo "============ `basename $get` ============"; 
+   cat $get; echo '============================================'; 
+   echo; echo;
+done
+```
 
 ### What's next
 
