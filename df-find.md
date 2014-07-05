@@ -46,6 +46,14 @@ df-find.sh in <epoch> invalid evaluations [and CLEAR]
 ```
 
 #### datasets
+
+```
+lodcloud@lodcloud:~/prizms/lodcloud/data/source/datahub-io/lodcloud-group/version/faqt-brick$ df-find.sh in __PIVOT_epoch/2014-07-05 datasets
+__PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-roma/dataset.ttl
+__PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/southampton-ecs-eprints/dataset.ttl
+__PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-ecs/dataset.ttl
+```
+
 #### invalid dataset descriptions
 #### dataset evaluations
 #### dataset evaluation requests
