@@ -175,6 +175,8 @@ Sample input 1 ([thedatahub-datafaqs.ttl](https://github.com/timrdf/DataFAQs/blo
 
 [services/sadi/core/select-datasets/by-ckan-group](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-group.py) is deployed at http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/by-ckan-group and returns the list of datasets that are in a CKAN group at thedatahub.org. The first example below receives the datasets in the "datafaqs" group on ckan.org, while the second receives the datasets in the "lodcloud" group (the one that produces the [Linked Data diagram](http://richard.cyganiak.de/2007/10/lod/)).
 
+[edu.rpi.tw.data.quality.sadi.faqt.core.select.datasets.ByCKANGroup](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/faqt/core/select/datasets/ByCKANGroup.java) is deployed at TODO and does the same as above.
+
 `curl -H "Content-type: text/turtle" -d ' <http://ckan.net/group/datafaqs> a <http://purl.org/twc/vocab/datafaqs#CKANGroup> .'  http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/core/select-datasets/by-ckan-group` gives:
 
 Sample output 1:
