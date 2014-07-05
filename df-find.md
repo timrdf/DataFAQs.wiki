@@ -45,10 +45,12 @@ df-find.sh in <epoch> invalid evaluations [and CLEAR]
    [and CLEAR] - remove ALL files within the evaluation directory (i.e. request.sh, evaluation*).
 ```
 
+at `lodcloud@lodcloud:~/prizms/lodcloud/data/source/datahub-io/lodcloud-group/version/faqt-brick`
+
 #### datasets
 
 ```
-lodcloud@lodcloud:~/prizms/lodcloud/data/source/datahub-io/lodcloud-group/version/faqt-brick$ df-find.sh in __PIVOT_epoch/2014-07-05 datasets
+$ df-find.sh in __PIVOT_epoch/2014-07-05 datasets
 __PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-roma/dataset.ttl
 __PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/southampton-ecs-eprints/dataset.ttl
 __PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-ecs/dataset.ttl
