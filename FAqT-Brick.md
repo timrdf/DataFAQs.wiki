@@ -507,6 +507,8 @@ sparql.tw.rpi.edu/services/datafaqs/faqt/void-triples/__PIVOT_dataset/thedatahub
 
 ### Finding Dataset Descriptions that were not valid RDF
 
+(note: see [[df-find]] for a more complete and encapsulated way to find invalid results, etc.)
+
 The following command will list the files returned that were not valid RDF.
 
 ```
