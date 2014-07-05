@@ -1,3 +1,11 @@
+### What is first
+
+### What we will cover
+
+### Let's get to it
+
+#### Overview
+
 ```
 df-find.sh --help
 
@@ -36,3 +44,12 @@ df-find.sh in <epoch> invalid evaluations [and CLEAR]
    e.g. __PIVOT_faqt/lodcloud.tw.rpi.edu/sadi-services/named-graphs/__PIVOT_dataset/datahub.io/dataset/radatana/__PIVOT_epoch/2014-04-07/evaluation
    [and CLEAR] - remove ALL files within the evaluation directory (i.e. request.sh, evaluation*).
 ```
+
+#### datasets
+#### invalid dataset descriptions
+#### dataset evaluations
+#### dataset evaluation requests
+#### datasets evaluated
+#### incomplete evaluations
+#### valid evaluations
+#### invalid evaluations [and CLEAR]
