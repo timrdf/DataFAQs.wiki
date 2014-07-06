@@ -10,6 +10,8 @@ This page describes how to use the [ckanclient](http://pypi.python.org/pypi/ckan
 
 ### Let's get to it!
 
+#### Python
+
 The following services implement how to communicate to a CKAN instance for every resource processed:
 
 * [by-ckan-installation.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-installation.py#L106) parses the URI to get the base:
@@ -59,4 +61,7 @@ For example, the following input will lead the FAqT Service to call `http://hub.
    ...
 ```
 
+#### Java
+
+Java FAqT services can extend [edu.rpi.tw.data.ckan.CKANReader](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/ckan/CKANReader.java).
 ### What is next
