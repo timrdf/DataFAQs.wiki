@@ -2,6 +2,7 @@
 
 ### What we will cover
 
+This pages describes how to use [df-find.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-find.sh) to list different portions of a [[FAqT Brick]] epoch directory structure.
 ### Let's get to it
 
 #### Overview
