@@ -553,8 +553,7 @@ references.csv
 ```
 
 ```
-for get in __PIVOT_epoch/2014-07-04/__PIVOT_dataset/thedatahub.org/dataset/dbpedia/
-get*.sh; do 
+for get in __PIVOT_epoch/2014-07-04/__PIVOT_dataset/thedatahub.org/dataset/dbpedia/get*.sh; do 
    echo "============ `basename $get` ============"; 
    cat $get; echo '============================================'; 
    echo; echo;
