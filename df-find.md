@@ -77,6 +77,22 @@ rapper: Failed to parse file __PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io
 rapper: Parsing returned 103 triples
 ```
 #### dataset evaluations
+
+```
+$ df-find.sh in __PIVOT_epoch/2014-07-05 dataset evaluations
+__PIVOT_faqt/aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/named-graphs/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-roma/__PIVOT_epoch/2014-07-05
+__PIVOT_faqt/aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/named-graphs/__PIVOT_dataset/datahub.io/dataset/southampton-ecs-eprints/__PIVOT_epoch/2014-07-05
+__PIVOT_faqt/aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/named-graphs/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-ecs/__PIVOT_epoch/2014-07-05
+```
+
+and see what is one of the directories:
+
+```
+$ ls __PIVOT_faqt/aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/named-graph
+s/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-roma/__PIVOT_epoch/2014-07-05
+evaluation.meta.rdf  evaluation.rdf  evaluation.rdf.sd_name  request.sh
+```
+
 #### dataset evaluation requests
 #### datasets evaluated
 #### incomplete evaluations
