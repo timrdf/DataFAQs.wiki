@@ -57,6 +57,25 @@ __PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-ecs/dat
 ```
 
 #### invalid dataset descriptions
+
+```
+$ df-find.sh in __PIVOT_epoch/2014-07-05 invalid dataset descriptions
+__PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-roma/augmentation-1
+__PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/linked-open-data-of-ecology/reference-1
+__PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/pokepedia-fr/augmentation-1
+```
+
+And, see that one of them is invalid:
+
+```
+$ rapper -g -c __PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-roma/augmentation-1
+rapper: Parsing URI file:///home/lodcloud/prizms/lodcloud/data/source/datahub-io/lodcloud-group/version/faqt-brick/__PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-roma/augmentation-1 with parser guess
+rapper: Guessed parser name 'rdfxml'
+rapper: Error -  - XML parser error: Input is not proper UTF-8, indicate encoding !
+Bytes: 0xE0 0x20 0x64 0x65
+rapper: Failed to parse file __PIVOT_epoch/2014-07-05/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-roma/augmentation-1 guess content
+rapper: Parsing returned 103 triples
+```
 #### dataset evaluations
 #### dataset evaluation requests
 #### datasets evaluated
