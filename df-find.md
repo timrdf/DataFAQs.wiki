@@ -100,3 +100,7 @@ evaluation.meta.rdf  evaluation.rdf  evaluation.rdf.sd_name  request.sh
 #### incomplete evaluations
 #### valid evaluations
 #### invalid evaluations [and CLEAR]
+
+### What is next
+
+* [Showing how we find out about a dataset](https://github.com/timrdf/DataFAQs/wiki/FAqT-Brick#showing-how-we-find-out-about-a-dataset)
