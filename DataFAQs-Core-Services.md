@@ -224,6 +224,9 @@ Sample output 2:
 
 ### select-datasets/by-ckan-tag (4/5)
 
+(java version: [edu.rpi.tw.data.quality.sadi.faqt.core.select.datasets.ByCKANTag](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/faqt/core/select/datasets/ByCKANTag.java))
+
+
 Sample input 1 ([ckan-lod.ttl](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/core/select-datasets/by-ckan-tag-materials/sample-inputs/ckan-lod.ttl)):
 
 ```
