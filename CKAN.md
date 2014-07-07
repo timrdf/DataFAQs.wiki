@@ -573,6 +573,7 @@ still been updated as we haven't branched the next release yet)
 * Relationships among datasets: https://github.com/okfn/ckan/wiki/Dataset-relationships
 * http://docs.ckan.org/en/latest/contributing.html#writing-documentation
 * http://ckan.org/2014/05/22/introducing-the-technical-team-and-contributing-to-the-ckan-code/
+* https://github.com/ckan/ckan/wiki/CKAN-hosting-guidelines
 
 * http://ckan.org/2013/07/01/new-look-datahub/
 ```
