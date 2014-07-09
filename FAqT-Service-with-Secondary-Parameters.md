@@ -23,10 +23,12 @@ The RDF above can be queried from within a FAqT Service with the following pytho
          print 'parameter! ' + binding[0]
 ```
 
-It is very odd that the owl:Class for secondary parameters is within the namespace for the hello world, but we're just following what they specify. Yes, it makes sense to have a new class of SecondaryParameters for each service, but they should be a subclass of some sadi:SecondaryParameters class...
+It is very odd that the owl:Class for secondary parameters is within the namespace for the hello world, but we're just following what they specify. Yes, it makes sense to have a new class of SecondaryParameters for each service, but they should be a subclass of some sadi:SecondaryParameters class ...
 
 ```
 @prefix hello: <http://sadiframework.org/examples/hello.owl#> .
 ```
+
+Actually, let's just define the super class that we'd like: http://purl.org/twc/vocab/datafaqs#SecondaryParameters (sorry, we'll go define it "later"...)
 
 ### What is next
