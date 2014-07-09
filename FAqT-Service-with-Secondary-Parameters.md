@@ -30,5 +30,6 @@ It is very odd that the owl:Class for secondary parameters is within the namespa
 ```
 
 Actually, let's just define the super class that we'd like: http://purl.org/twc/vocab/datafaqs#SecondaryParameters (sorry, we'll go define it "later"...)
+We need it for [LiftCKAN.java](https://github.com/timrdf/DataFAQs/blob/master/src/java/sadi-services/src/main/java/edu/rpi/tw/data/quality/sadi/ckan/LiftCKAN.java) to know what domain name to mint Linkset URIs into.
 
 ### What is next
