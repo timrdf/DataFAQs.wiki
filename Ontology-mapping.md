@@ -1,3 +1,5 @@
+Euzenat, J. and Shvaiko, P. (2007) Ontology Matching, Springer, Berlin.
+
 This latest post from Mike Bergman may be of interest. Note the
 particularly looong list of tools he classifies as "Not Apparently in
 Active Use..."
