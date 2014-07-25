@@ -354,6 +354,8 @@ thorough detail.
 
 ### Conferences and Workshops 
 
+http://www.semantics.cc/vocarnival
+
 http://www.semantic-web-journal.net/content/quality-assessment-methodologies-linked-open-data
 
 http://dataweb.medialab.ntua.gr/
