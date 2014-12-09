@@ -153,6 +153,13 @@ A lot of open data isn't openly licensed: http://thomaslevine.com/!/open-data-li
 
 ### Tools
 
+Luzzu - A Quality Assessment Framework for Linked Data [1], now available on
+Github (https://github.com/EIS-Bonn/Luzzu). Luzzu is a Quality Assessment Framework for Linked Open Datasets. It is a generic framework based on the Dataset Quality Ontology (daQ) [2,3], allowing users to define their own quality metrics. Luzzu is an integrated platform that: assesses Linked Data quality using a library of generic and user-provided domain specific quality metrics in a scalable manner; provides queryable quality metadata on the assessed datasets; assembles detailed quality reports on assessed datasets. Furthermore, the infrastructure: scales for the assessment of big datasets; can be easily extended by the users by creating their custom and
+domain-specific pluggable metrics, either by employing a novel
+declarative quality metric specification language or conventional
+imperative plugins; employs a comprehensive ontology framework for representing and
+exchanging all quality related information in the assessment workflow; implements quality-driven dataset ranking algorithms facilitating use-case driven discovery and retrieval. [1] http://eis-bonn.github.io/Luzzu/ [2] http://purl.org/eis/vocab/daq [3] http://eis-bonn.github.io/Luzzu/papers/semantics2014.pdf [4] http://eis-bonn.github.io/Luzzu/howto.html ​
+
 http://www.melissadata.com/index.htm
 
 http://www.ddialliance.org/
