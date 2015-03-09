@@ -12,11 +12,11 @@ While the general term **LOD cloud** describes all data connected according to [
 
 #### 2013 Feb, Apr, Jun, Jul 
 
-data/source/lodcloud-tw-rpi-edu/datahub-io-lod-listings/version/2013/doc/datahub.io-analysis-circa2013.graffle takes a retrospective look at the lodcloud surveys done across datafaqstest.tw.rpi.edu, ieeevis.tw.rpi.edu, lodcloud.tw.rpi.edu, https://github.com/timrdf/lodcloud, and the rangechart's use of the data.
+`data/source/lodcloud-tw-rpi-edu/datahub-io-lod-listings/version/2013/doc/datahub.io-analysis-circa2013.graffle` takes a retrospective look at the lodcloud surveys done across datafaqstest.tw.rpi.edu, ieeevis.tw.rpi.edu, lodcloud.tw.rpi.edu, https://github.com/timrdf/lodcloud, and the rangechart's use of the data.
 
 #### 2014 Jun 1-7th
 
-phd/projects/lodcloud/github/lodcloud/data/source/us/the-living-lod-cloud/version/2014-Jul-06/manual/both.nt.graffle recreates the typical diagram at http://lod-cloud.net
+`phd/projects/lodcloud/github/lodcloud/data/source/us/the-living-lod-cloud/version/2014-Jul-06/manual/both.nt.graffle` recreates the typical diagram at http://lod-cloud.net
 
 ### What's next
 
