@@ -44,7 +44,7 @@ Four crawls are available, a fifth is being done as we speak (Mar 2014).
     * be careful, **file names collide!**
     * also has squid access log
     * also has 302/303 redirects
-* 2013 - (There was no 2013 crawl, confirmed by [Andreas Harth](http://harth.org/andreas/) on 22 March 2014)
+* 2013 - (There was no 2013 crawl, confirmed by [Andreas Harth](http://harth.org/andreas/) via email on 22 March 2014)
 * 2014 - ([announced](http://lists.w3.org/Archives/Public/semantic-web/2014Feb/0055.html), [page](http://km.aifb.kit.edu/projects/btc-2014/), [challenge](http://challenge.semanticweb.org/2014/))
 
 ##### N-Quads format
