@@ -19,6 +19,7 @@ Technical notes on these surveys are at:
 * https://github.com/timrdf/lodcloud/wiki/Survey-0-2013-Apr-15-methods
 * https://github.com/timrdf/lodcloud/wiki/Survey-1-2013-Jun-22-methods
 * https://github.com/timrdf/lodcloud/wiki/Survey-2-2013-Jun-22-methods
+* https://github.com/timrdf/lodcloud/wiki/Dataset-us-survey-1-results
 
 #### 2014 Feb
 
