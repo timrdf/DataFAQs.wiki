@@ -26,6 +26,10 @@ This data supported the [ipaw2014 paper](https://github.com/timrdf/prizms/wiki/P
 
 Technical notes on this survey are at https://github.com/timrdf/lodcloud/wiki/Dataset-openlinksw-com-lod-cloud-cache-ns-prov
 
+#### 2014 April
+
+https://github.com/timrdf/lodcloud/wiki/Analysis:-lodcloud-wave-of-arrivals
+
 #### 2014 Jun 1-7th
 
 `phd/projects/lodcloud/github/lodcloud/data/source/us/the-living-lod-cloud/version/2014-Jul-06/manual/both.nt.graffle` recreates the typical diagram at http://lod-cloud.net
