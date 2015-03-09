@@ -14,6 +14,8 @@ While the general term **LOD cloud** describes all data connected according to [
 
 `data/source/lodcloud-tw-rpi-edu/datahub-io-lod-listings/version/2013/doc/datahub.io-analysis-circa2013.graffle` takes a retrospective look at the lodcloud surveys done across datafaqstest.tw.rpi.edu, ieeevis.tw.rpi.edu, lodcloud.tw.rpi.edu, https://github.com/timrdf/lodcloud, and the rangechart's use of the data. This data supported the [ipaw2014 paper](https://github.com/timrdf/prizms/wiki/Publication:-IPAW-2014).
 
+Technical notes on these surveys are at:
+
 * https://github.com/timrdf/lodcloud/wiki/Survey-0-2013-Apr-15-methods
 * https://github.com/timrdf/lodcloud/wiki/Survey-1-2013-Jun-22-methods
 * https://github.com/timrdf/lodcloud/wiki/Survey-2-2013-Jun-22-methods
@@ -22,7 +24,7 @@ While the general term **LOD cloud** describes all data connected according to [
 
 `phd/projects/lodcloud/github/lodcloud/data/source/us/the-living-lod-cloud/version/2014-Jul-06/manual/both.nt.graffle` recreates the typical diagram at http://lod-cloud.net
 
-* https://github.com/timrdf/lodcloud/wiki/Survey-3-2014-Jul-04
+Technical notes on these surveys are at https://github.com/timrdf/lodcloud/wiki/Survey-3-2014-Jul-04
 
 ### What's next
 
