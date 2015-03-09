@@ -28,4 +28,5 @@ Technical notes on these surveys are at https://github.com/timrdf/lodcloud/wiki/
 
 ### What's next
 
+* https://github.com/timrdf/lodcloud/wiki/LOD-Cloud-Diagram
 * [The LOD cloud is dead, long live the trusted LOD cloud](http://blog.semantic-web.at/2013/06/07/the-lod-cloud-is-dead-long-live-the-trusted-lod-cloud/)
