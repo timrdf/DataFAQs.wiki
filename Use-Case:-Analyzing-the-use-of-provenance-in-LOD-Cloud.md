@@ -8,3 +8,5 @@ How does the LOD Cloud use provenance?
 For a dataset that claims to have provenance, how do we find it? And if we find something that *looks* like provenance, how do we know we found everything that the tagger considered to be provenance?
 
 We could *ask* the contact person. How many of the 142 datasets have email contact info?
+
+Results published in [IPAW 2014](https://github.com/timrdf/prizms/wiki/Publication:-IPAW-2014).
