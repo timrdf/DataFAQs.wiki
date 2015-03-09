@@ -4,9 +4,19 @@
 
 ### What we'll cover
 
+The page lists pointers to (internal and published) results created from surveying the lodcloud at various times over the years.
+
 ### Let's get to it
 
 While the general term **LOD cloud** describes all data connected according to [TBL's LOD principles](http://www.w3.org/DesignIssues/LinkedData.html), *the* **LOD Cloud** is the subset whose sources are listed [on thedatahub.com](http://thedatahub.org/group/lodcloud) and described in [State of the LOD Cloud](http://www4.wiwiss.fu-berlin.de/lodcloud/state).
+
+#### 2013 Feb, Apr, Jun, Jul 
+
+data/source/lodcloud-tw-rpi-edu/datahub-io-lod-listings/version/2013/doc/datahub.io-analysis-circa2013.graffle takes a retrospective look at the lodcloud surveys done across datafaqstest.tw.rpi.edu, ieeevis.tw.rpi.edu, lodcloud.tw.rpi.edu, https://github.com/timrdf/lodcloud, and the rangechart's use of the data.
+
+#### 2014 Jun 1-7th
+
+phd/projects/lodcloud/github/lodcloud/data/source/us/the-living-lod-cloud/version/2014-Jul-06/manual/both.nt.graffle recreates the typical diagram at http://lod-cloud.net
 
 ### What's next
 
