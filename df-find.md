@@ -1,5 +1,7 @@
 ### What is first
 
+* This utility helps working with [[FAqT Brick]]s.
+
 ### What we will cover
 
 This pages describes how to use [df-find.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-find.sh) to list different portions of a [[FAqT Brick]] epoch directory structure, to determine the status of completion of an epoch, or to see how many descriptions or reports were invalid.
