@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-This pages describes how to use [df-find.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-find.sh) to list different portions of a [[FAqT Brick]] epoch directory structure, to determine the status of completion of an epoch, or to see how many descriptions or reports were invalid.
+This pages describes how to use [df-find.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-find.sh) to list different portions of a [[FAqT Brick]] epoch directory structure, to determine the status of completion of an epoch, or to see how many descriptions or reports were invalid. The directory convention that df-find works against is illustrated in [doc/faqt-brick-directory-convention.graffle.pdf](https://github.com/timrdf/DataFAQs/blob/master/doc/faqt-brick/faqt-brick-directory-convention.graffle.pdf?raw=true).
 
 ### Let's get to it
 
