@@ -1,5 +1,6 @@
 I can't afford to participate in the W3C [Data on the Web Best Practices Working Group](https://www.w3.org/2013/dwbp/wiki) (DWBP WG), so I'm keeping notes here to track what's going on.
 
+* Feb 24 2015 FPWD http://www.w3.org/blog/news/archives/4428
 * May 31 2014 https://www.w3.org/2013/dwbp/wiki/Data_quality_notes
 * May 2014 http://www.w3.org/2013/dwbp/wiki/Data_preservation
 * Mar 19 2014
