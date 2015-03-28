@@ -31,7 +31,7 @@ Using these aspects, we can create the URIs:
 * http://datafaqs.tw.rpi.edu/source/epa-gov/dataset/air-quality-system (an abstract dataset; union of versions)
 * http://datafaqs.tw.rpi.edu/source/epa-gov/dataset/air-quality-system/version/2013-Jan-01 (a concrete dataset of triples created from one retrieval of EPA's data files)
 
-A FAqT Brick in DataFAQs also uses three aspects, but they are different. They are also not strictly hierarchical like csv2rdf4lod is.
+A FAqT Brick in DataFAQs also uses three aspects, but they are different. Conceptually, they are also not strictly hierarchical like csv2rdf4lod is. Practically, the cube is decomposed into three hierarchies on the file system.
 
 * epoch - dataset
 * faqt - epoch
