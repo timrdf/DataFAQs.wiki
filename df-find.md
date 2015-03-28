@@ -89,7 +89,7 @@ __PIVOT_faqt/aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/named-graph
 __PIVOT_faqt/aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/named-graphs/__PIVOT_dataset/datahub.io/dataset/rkb-explorer-ecs/__PIVOT_epoch/2014-07-05
 ```
 
-and see what is one of the directories:
+and see what is in one of the directories:
 
 ```
 $ ls __PIVOT_faqt/aquarius.tw.rpi.edu/projects/datafaqstest/sadi-services/named-graph
