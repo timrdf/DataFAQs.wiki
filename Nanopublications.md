@@ -1,5 +1,6 @@
 http://www.openphacts.org/documents/publications/OpenPHACTS_Nanopublication_Guidlines_v1.8.1.pdf
 
+* Usage in [2015](https://www.researchgate.net/publication/280243142_Provenance-Centered_Dataset_of_Drug-Drug_Interactions)
 
 ```
 @prefix : <http://www.example.org/mynanopub/>.
