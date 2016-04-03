@@ -170,7 +170,7 @@ Used by [Billion Triples Challenge](https://github.com/timrdf/DataFAQs/wiki/Bill
 
 #### bte:pld
 
-subproperty of bte:braoder
+subproperty of bte:broader
 
 ```
 <http://www.hyphen.info/rdf/40.xml> bte:root <http://www.hyphen.info> .
