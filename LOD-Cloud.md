@@ -40,7 +40,7 @@ https://github.com/timrdf/lodcloud/wiki/Analysis:-lodcloud-wave-of-arrivals
 Technical notes on these surveys are at:
 
 * https://github.com/timrdf/lodcloud/wiki/Survey-3-2014-Jul-04
-* https://github.com/timrdf/lodcloud/wiki/Dataset-datahub-io-lodcloud-group
+* https://github.com/timrdf/lodcloud/wiki/Dataset-datahub-io-lodcloud-group describes the difference between 2014-07-04 and the fix two days later, 2014-07-06.
 
 ### What's next
 
