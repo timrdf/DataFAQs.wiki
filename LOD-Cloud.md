@@ -32,6 +32,7 @@ Technical notes on this survey are at https://github.com/timrdf/lodcloud/wiki/Da
 #### 2014 April
 
 https://github.com/timrdf/lodcloud/wiki/Analysis:-lodcloud-wave-of-arrivals
+discusses graph named http://purl.org/twc/lodcloud/source/datahub-io/dataset/lodcloud-group/version/2014-Apr-22
 
 #### 2014 Jun 1-7th
 
