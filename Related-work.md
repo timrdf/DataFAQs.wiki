@@ -453,3 +453,5 @@ Leo Obrst, Werner Ceusters, Inderjeet Mani, Steve Ray, Barry Smith in C. Baker a
 Chapter 6  http://ontology.buffalo.edu/smith/articles/EvaluationOfOntologies.pdf
 
 A SURVEY OF ONTOLOGY EVALUATION TECHNIQUES Janez Brank, Marko Grobelnik, Dunja Mladenić, http://eprints.pascal-network.org/archive/00001198/01/BrankEvaluationSiKDD2005.pdf
+
+Wilkinson [Evaluating FAIR Maturity Through a Scalable, Automated, Community-Governed Framework](https://www.researchgate.net/publication/333449842_Evaluating_FAIR_Maturity_Through_a_Scalable_Automated_Community-Governed_Framework) 2019
